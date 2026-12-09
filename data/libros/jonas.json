@@ -1,0 +1,66 @@
+{
+  "id": "jonas",
+  "nombre": "Jonás",
+  "autor": "Jonás (tradición)",
+  "capitulos": 4,
+  "abarca": "La historia del profeta que huyó de Dios y la salvación de Nínive",
+  "versiculo": { "texto": "La salvación es de Jehová.", "cita": "Jonás 2:9" },
+  "introduccion": [
+    "Jonás es diferente a los demás profetas: más que sus mensajes, cuenta su historia. Dios lo envía a predicar a Nínive, la capital de Asiria, el enemigo cruel de Israel.",
+    "Jonás no quiere ir, porque sabe que Dios es misericordioso y teme que perdone a sus enemigos.",
+    "Muestra que el amor de Dios alcanza a todas las naciones, incluso a las que nosotros no queremos que alcance."
+  ],
+  "partes": [
+    {
+      "titulo": "Jonás huye",
+      "capitulos": "1",
+      "parrafos": [
+        "Dios manda a Jonás a Nínive, pero él se sube a un barco hacia Tarsis, en la dirección contraria.",
+        "Dios envía una gran tempestad. Los marineros, asustados, echan suertes y la suerte cae sobre Jonás. Él admite que huye de Dios y les pide que lo arrojen al mar.",
+        "Al lanzarlo, el mar se calma, y los marineros temen a Jehová. Dios prepara un gran pez que se traga a Jonás, y él pasa tres días y tres noches en su vientre."
+      ],
+      "hechos": ["Jonás huye a Tarsis", "La tempestad", "Arrojado al mar", "El gran pez"]
+    },
+    {
+      "titulo": "La oración desde el pez",
+      "capitulos": "2",
+      "parrafos": [
+        "Desde el vientre del pez, Jonás ora a Dios. Describe cómo se hundía en lo profundo y cómo Dios oyó su clamor.",
+        "Termina declarando: \"La salvación es de Jehová\". Dios ordena al pez, y este vomita a Jonás en tierra."
+      ],
+      "hechos": ["Jonás ora", "La salvación es de Jehová", "El pez lo vomita en tierra"]
+    },
+    {
+      "titulo": "Nínive se arrepiente",
+      "capitulos": "3",
+      "parrafos": [
+        "Dios le habla por segunda vez, y esta vez Jonás obedece. Recorre Nínive anunciando: \"De aquí a cuarenta días Nínive será destruida\".",
+        "Los ninivitas creen a Dios. Desde el rey hasta el más pequeño ayunan y se visten de cilicio, y se apartan de su violencia. Dios ve su arrepentimiento y no los destruye."
+      ],
+      "hechos": ["Jonás predica en Nínive", "El rey y el pueblo ayunan", "Dios perdona a Nínive"]
+    },
+    {
+      "titulo": "El enojo de Jonás",
+      "capitulos": "4",
+      "parrafos": [
+        "Jonás se enoja muchísimo y dice que por eso había huido: sabía que Dios es clemente y piadoso. Pide morir.",
+        "Se sienta fuera de la ciudad, y Dios hace crecer una calabacera que le da sombra. Al día siguiente, un gusano la seca, y Jonás vuelve a enojarse.",
+        "Dios le pregunta: si tú tienes lástima de una planta que no hiciste crecer, ¿no tendré yo piedad de Nínive, donde hay más de 120.000 personas? El libro termina con esa pregunta abierta."
+      ],
+      "hechos": ["Jonás se enoja", "La calabacera y el gusano", "¿No tendré yo piedad de Nínive?"]
+    }
+  ],
+  "cierre": "Jonás termina con una pregunta que invita al lector a pensar en su propio corazón. Jesús usó la señal de Jonás para hablar de su muerte y resurrección.",
+  "temas": [
+    { "nombre": "No se puede huir de Dios", "descripcion": "Dios alcanza a Jonás donde quiera que vaya.", "donde": "Cap. 1" },
+    { "nombre": "Segunda oportunidad", "descripcion": "Dios vuelve a llamar a Jonás después de su desobediencia.", "donde": "Cap. 3" },
+    { "nombre": "Misericordia para todos", "descripcion": "Dios ama incluso a los enemigos de su pueblo.", "donde": "Caps. 3–4" },
+    { "nombre": "Arrepentimiento", "descripcion": "Un pueblo entero cambia al oír la palabra de Dios.", "donde": "Cap. 3" },
+    { "nombre": "El corazón del creyente", "descripcion": "Dios trata también con el enojo y los prejuicios de su siervo.", "donde": "Cap. 4" }
+  ],
+  "personajes": [
+    { "nombre": "Jonás", "tipo": "principal", "quien": "Profeta de Israel, hijo de Amitai", "hizo": "Huyó de Dios, fue tragado por un pez, predicó en Nínive y se enojó por su perdón.", "tambien": ["2 Reyes", "Mateo", "Lucas"] },
+    { "nombre": "Los marineros", "tipo": "secundario", "quien": "Tripulación del barco a Tarsis", "hizo": "Arrojaron a Jonás al mar y terminaron temiendo a Jehová." },
+    { "nombre": "El rey de Nínive", "tipo": "secundario", "quien": "Gobernante de la ciudad", "hizo": "Se humilló y ordenó a todos ayunar y arrepentirse." }
+  ]
+}

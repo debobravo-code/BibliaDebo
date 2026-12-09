@@ -1,0 +1,80 @@
+{
+  "id": "numeros",
+  "nombre": "Números",
+  "autor": "Moisés",
+  "capitulos": 36,
+  "abarca": "Los 40 años de Israel en el desierto, desde el Sinaí hasta las puertas de Canaán",
+  "versiculo": { "texto": "Jehová te bendiga, y te guarde; Jehová haga resplandecer su rostro sobre ti, y tenga de ti misericordia; Jehová alce sobre ti su rostro, y ponga en ti paz.", "cita": "Números 6:24-26" },
+  "introduccion": [
+    "Números recibe su nombre por los dos censos que se hacen del pueblo. En hebreo se llama \"En el desierto\", porque cuenta el largo viaje de Israel por el desierto.",
+    "Es la historia de una generación que vio los milagros de Dios pero no confió en Él, y por eso no pudo entrar a la tierra prometida. Dios, sin embargo, sigue fiel y prepara a una nueva generación.",
+    "El libro mezcla historias, leyes y listas, y enseña que la incredulidad trae consecuencias, pero que Dios nunca abandona sus promesas."
+  ],
+  "partes": [
+    {
+      "titulo": "Preparación en el Sinaí",
+      "capitulos": "1 al 10",
+      "parrafos": [
+        "Moisés cuenta a todos los hombres de 20 años en adelante que pueden ir a la guerra: son más de 600.000. Cada tribu recibe un lugar alrededor del tabernáculo, y los levitas se encargan de servir en él.",
+        "Dios da la ley del nazareo, que se apartaba para Dios por un tiempo, y la bendición que los sacerdotes debían pronunciar sobre el pueblo.",
+        "Se celebra la segunda Pascua. La nube sobre el tabernáculo indica cuándo acampar y cuándo avanzar. Al levantarse la nube, Israel sale del Sinaí."
+      ],
+      "hechos": ["Primer censo", "Orden del campamento", "La bendición sacerdotal", "Salida del Sinaí"]
+    },
+    {
+      "titulo": "Quejas y rebeldía",
+      "capitulos": "11 al 14",
+      "parrafos": [
+        "El pueblo se queja del maná y pide carne. Dios envía codornices, pero también una plaga sobre los codiciosos. Para ayudar a Moisés, Dios pone su Espíritu sobre setenta ancianos.",
+        "María y Aarón critican a Moisés. Dios defiende a su siervo y María queda con lepra por siete días, hasta que Moisés ora por ella.",
+        "Moisés envía doce espías a reconocer Canaán. Vuelven con frutos enormes, pero diez de ellos dicen que los habitantes son gigantes y que no podrán vencerlos. Solo Josué y Caleb confían en que Dios les dará la tierra.",
+        "El pueblo llora y quiere volver a Egipto. Dios decreta que esa generación vagará cuarenta años en el desierto hasta morir, y que solo Josué y Caleb entrarán. Un grupo intenta conquistar la tierra por su cuenta y es derrotado."
+      ],
+      "hechos": ["Las codornices", "María con lepra", "Los doce espías", "Josué y Caleb confían", "Castigo de 40 años"]
+    },
+    {
+      "titulo": "Los años en el desierto",
+      "capitulos": "15 al 21",
+      "parrafos": [
+        "Coré, Datán y Abiram se rebelan contra Moisés y Aarón. La tierra se abre y se los traga. Para confirmar a quién eligió como sacerdote, Dios hace que la vara de Aarón reverdezca, florezca y dé almendras.",
+        "Muere María. En Meriba el pueblo pide agua, y Moisés, enojado, golpea la roca en vez de hablarle como Dios mandó. El agua sale, pero por esa desobediencia Moisés y Aarón no entrarán a Canaán.",
+        "Edom no deja pasar a Israel. Aarón muere en el monte Hor y su hijo Eleazar lo reemplaza. El pueblo vuelve a quejarse y Dios envía serpientes venenosas. Moisés levanta una serpiente de bronce, y quien la mira con fe sobrevive.",
+        "Israel vence a Sehón, rey de los amorreos, y a Og, rey de Basán, y llega a las llanuras de Moab, frente a Jericó."
+      ],
+      "hechos": ["Rebelión de Coré", "La vara de Aarón florece", "Moisés golpea la roca", "Muerte de Aarón", "La serpiente de bronce"]
+    },
+    {
+      "titulo": "Balaam y la nueva generación",
+      "capitulos": "22 al 36",
+      "parrafos": [
+        "Balac, rey de Moab, contrata al adivino Balaam para maldecir a Israel. En el camino, su asna ve al ángel de Jehová y le habla. Balaam intenta maldecir tres veces, pero Dios solo le permite bendecir, y anuncia que saldrá \"estrella de Jacob\".",
+        "Luego muchos israelitas pecan con mujeres moabitas y adoran a Baal-peor. Viene una plaga que se detiene cuando Finees, nieto de Aarón, actúa con celo por Dios.",
+        "Se hace un segundo censo: de la generación anterior solo quedan Josué y Caleb. Las hijas de Zelofehad piden heredar la tierra de su padre y Dios les da la razón. Josué es nombrado sucesor de Moisés.",
+        "Israel vence a Madián y Balaam muere en la batalla. Las tribus de Rubén, Gad y media tribu de Manasés se quedan al este del Jordán. El libro termina con los límites de la tierra y las ciudades de refugio."
+      ],
+      "hechos": ["Balaam y su asna", "Balaam bendice a Israel", "Pecado en Baal-peor", "Segundo censo", "Josué sucesor de Moisés"]
+    }
+  ],
+  "cierre": "Números termina con la nueva generación acampada frente a la tierra prometida. En Deuteronomio, Moisés les habla por última vez antes de que crucen el Jordán.",
+  "temas": [
+    { "nombre": "La incredulidad", "descripcion": "No confiar en Dios hizo que toda una generación se quedara fuera de la tierra.", "donde": "Caps. 13–14" },
+    { "nombre": "La fidelidad de Dios", "descripcion": "Aunque el pueblo falla, Dios cumple sus promesas con la siguiente generación.", "donde": "Todo el libro" },
+    { "nombre": "Dios guía", "descripcion": "La nube y el fuego indican cuándo avanzar y cuándo esperar.", "donde": "Cap. 9" },
+    { "nombre": "Las quejas", "descripcion": "Quejarse contra Dios y sus líderes trae consecuencias serias.", "donde": "Caps. 11–21" },
+    { "nombre": "El liderazgo", "descripcion": "Moisés sufre críticas y rebeliones, y Dios lo respalda.", "donde": "Caps. 12, 16" },
+    { "nombre": "Mirar y vivir", "descripcion": "La serpiente de bronce anuncia a Cristo levantado en la cruz (Juan 3:14).", "donde": "Cap. 21" }
+  ],
+  "personajes": [
+    { "nombre": "Moisés", "tipo": "principal", "quien": "Líder de Israel", "hizo": "Guió al pueblo por el desierto e intercedió por él, pero no pudo entrar a Canaán por golpear la roca.", "tambien": ["Éxodo", "Deuteronomio", "Hebreos"] },
+    { "nombre": "Aarón", "tipo": "principal", "quien": "Sumo sacerdote", "hizo": "Criticó a Moisés junto a María, su vara floreció y murió en el monte Hor.", "tambien": ["Éxodo", "Levítico"] },
+    { "nombre": "Josué", "tipo": "principal", "quien": "Uno de los doce espías", "hizo": "Confió en Dios frente a Canaán y fue nombrado sucesor de Moisés.", "tambien": ["Deuteronomio", "Josué"] },
+    { "nombre": "Caleb", "tipo": "principal", "quien": "Espía de la tribu de Judá", "hizo": "Junto a Josué animó al pueblo a conquistar la tierra confiando en Dios.", "tambien": ["Josué", "Jueces"] },
+    { "nombre": "Balaam", "tipo": "principal", "quien": "Adivino contratado por Moab", "hizo": "Quiso maldecir a Israel, pero Dios lo obligó a bendecirlo. Su asna le habló.", "tambien": ["2 Pedro", "Judas", "Apocalipsis"] },
+    { "nombre": "María", "tipo": "secundario", "quien": "Hermana de Moisés", "hizo": "Criticó a Moisés, sufrió lepra y murió en Cades." },
+    { "nombre": "Coré", "tipo": "secundario", "quien": "Levita rebelde", "hizo": "Se rebeló contra Moisés y Aarón y fue tragado por la tierra junto a Datán y Abiram." },
+    { "nombre": "Balac", "tipo": "secundario", "quien": "Rey de Moab", "hizo": "Pagó a Balaam para que maldijera a Israel." },
+    { "nombre": "Finees", "tipo": "secundario", "quien": "Nieto de Aarón", "hizo": "Detuvo la plaga en Baal-peor actuando con celo por Dios." },
+    { "nombre": "Eleazar", "tipo": "secundario", "quien": "Hijo de Aarón", "hizo": "Sucedió a su padre como sumo sacerdote." },
+    { "nombre": "Las hijas de Zelofehad", "tipo": "secundario", "quien": "Cinco hermanas de la tribu de Manasés", "hizo": "Pidieron heredar la tierra de su padre y Dios les dio la razón." }
+  ]
+}

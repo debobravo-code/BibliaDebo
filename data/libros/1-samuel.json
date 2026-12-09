@@ -1,0 +1,92 @@
+{
+  "id": "1-samuel",
+  "nombre": "1 Samuel",
+  "autor": "Desconocido (tradición: Samuel, Natán y Gad)",
+  "capitulos": 31,
+  "abarca": "Desde el nacimiento de Samuel hasta la muerte del rey Saúl",
+  "versiculo": { "texto": "pues el hombre mira lo que está delante de sus ojos, pero Jehová mira el corazón.", "cita": "1 Samuel 16:7" },
+  "introduccion": [
+    "1 Samuel cuenta el paso de Israel de los jueces a los reyes. Tiene tres personajes centrales: Samuel, el último juez y profeta; Saúl, el primer rey; y David, el joven pastor elegido por Dios.",
+    "El pueblo pide un rey para ser como las demás naciones. Dios se lo concede, pero Saúl falla por desobedecer. Dios elige entonces a David, un hombre conforme a su corazón.",
+    "El libro enseña que Dios valora la obediencia y el corazón por encima de la apariencia."
+  ],
+  "partes": [
+    {
+      "titulo": "Samuel y el fin de Elí",
+      "capitulos": "1 al 7",
+      "parrafos": [
+        "Ana es estéril y sufre las burlas de la otra esposa de su marido Elcana. En el tabernáculo de Silo ora con angustia y promete que, si tiene un hijo, lo dedicará a Dios. Nace Samuel, y Ana lo entrega al sacerdote Elí. Luego eleva un cántico de alabanza.",
+        "Los hijos de Elí, Ofni y Finees, son sacerdotes corruptos. Una noche Dios llama al niño Samuel, que cree que es Elí. Al final responde \"Habla, porque tu siervo oye\", y Dios le anuncia el juicio sobre la casa de Elí.",
+        "Los filisteos derrotan a Israel y capturan el arca del pacto. Mueren Ofni y Finees, y al oír la noticia Elí cae y muere. El arca trae plagas a los filisteos, que terminan devolviéndola.",
+        "Samuel llama al pueblo a dejar los ídolos. En Mizpa, Dios da la victoria sobre los filisteos, y Samuel pone una piedra llamada Eben-ezer: \"hasta aquí nos ayudó Jehová\"."
+      ],
+      "hechos": ["La oración de Ana", "Dios llama a Samuel", "El arca capturada", "Muerte de Elí", "Eben-ezer"]
+    },
+    {
+      "titulo": "Saúl, el primer rey",
+      "capitulos": "8 al 15",
+      "parrafos": [
+        "Samuel envejece y sus hijos no son justos. El pueblo pide un rey como las demás naciones. Dios lo toma como un rechazo a Él, pero lo permite. Samuel unge a Saúl, un joven alto y apuesto de la tribu de Benjamín.",
+        "Saúl comienza bien y vence a los amonitas en Jabes de Galaad. Pero antes de una batalla contra los filisteos, cansado de esperar, ofrece él mismo el sacrificio que le correspondía a Samuel. Samuel le anuncia que su reino no durará.",
+        "Su hijo Jonatán, junto a su escudero, ataca solo una guarnición filistea y Dios da una gran victoria.",
+        "Dios manda destruir por completo a los amalecitas, pero Saúl perdona al rey Agag y lo mejor del ganado. Samuel le dice: \"el obedecer es mejor que los sacrificios\". Dios rechaza a Saúl como rey."
+      ],
+      "hechos": ["El pueblo pide rey", "Saúl ungido", "El sacrificio de Saúl", "La hazaña de Jonatán", "Saúl rechazado"]
+    },
+    {
+      "titulo": "David y Goliat",
+      "capitulos": "16 al 17",
+      "parrafos": [
+        "Dios envía a Samuel a Belén, a la casa de Isaí. Samuel cree que el elegido es el hijo mayor, pero Dios le dice que Él mira el corazón. El elegido es el menor, David, que cuidaba las ovejas. Samuel lo unge y el Espíritu de Dios viene sobre él.",
+        "Un espíritu malo atormenta a Saúl, y David es llamado a tocar el arpa para calmarlo.",
+        "El gigante filisteo Goliat desafía a Israel durante cuarenta días. David, aún joven, se ofrece a pelear confiando en Dios. Sin armadura, con una honda y una piedra, derriba a Goliat y le corta la cabeza."
+      ],
+      "hechos": ["David ungido", "David toca el arpa para Saúl", "David vence a Goliat"]
+    },
+    {
+      "titulo": "David perseguido por Saúl",
+      "capitulos": "18 al 27",
+      "parrafos": [
+        "Jonatán y David se hacen amigos íntimos y hacen un pacto. Las mujeres cantan \"Saúl hirió a sus miles, y David a sus diez miles\", y Saúl se llena de celos. Intenta matarlo varias veces. David se casa con Mical, hija de Saúl, que lo ayuda a escapar.",
+        "David huye. En Nob recibe pan y la espada de Goliat del sacerdote Ahimelec, y por eso Saúl manda matar a los sacerdotes. David reúne a unos 400 hombres en la cueva de Adulam.",
+        "Dos veces David tiene a Saúl en sus manos y no lo mata, porque es el ungido de Jehová. En En-gadi le corta un trozo del manto, y en el desierto de Zif le toma la lanza y la vasija de agua.",
+        "Muere Samuel. Abigail, esposa sabia del necio Nabal, evita que David se vengue. Al morir Nabal, David se casa con ella. Cansado de huir, David se refugia entre los filisteos en Siclag."
+      ],
+      "hechos": ["Amistad de David y Jonatán", "Los celos de Saúl", "David perdona a Saúl", "Muerte de Samuel", "Abigail"]
+    },
+    {
+      "titulo": "La muerte de Saúl",
+      "capitulos": "28 al 31",
+      "parrafos": [
+        "Ante el ejército filisteo, Saúl tiene miedo y Dios no le responde. Desesperado, consulta a una adivina en Endor, algo que él mismo había prohibido. Recibe el anuncio de su derrota.",
+        "Los amalecitas saquean Siclag y se llevan a las familias de David y sus hombres. David se fortalece en Dios, los persigue y recupera todo.",
+        "En el monte Gilboa los filisteos vencen a Israel. Mueren Jonatán y otros dos hijos de Saúl, y Saúl, herido, se arroja sobre su propia espada."
+      ],
+      "hechos": ["Saúl y la adivina de Endor", "David recupera Siclag", "Muerte de Saúl y Jonatán"]
+    }
+  ],
+  "cierre": "1 Samuel termina con la muerte de Saúl y deja abierto el camino para que David sea rey. 2 Samuel cuenta su reinado.",
+  "temas": [
+    { "nombre": "Dios mira el corazón", "descripcion": "Dios elige a David por su corazón, no por su apariencia.", "donde": "Cap. 16" },
+    { "nombre": "Obedecer es mejor", "descripcion": "Dios prefiere la obediencia antes que los rituales religiosos.", "donde": "Cap. 15" },
+    { "nombre": "La oración", "descripcion": "Ana derrama su alma ante Dios y Él responde.", "donde": "Caps. 1–2" },
+    { "nombre": "Fe ante gigantes", "descripcion": "David vence porque la batalla es de Jehová.", "donde": "Cap. 17" },
+    { "nombre": "Amistad fiel", "descripcion": "Jonatán ama a David y lo protege aun contra su propio padre.", "donde": "Caps. 18–20" },
+    { "nombre": "Respeto al ungido", "descripcion": "David no se venga y espera el tiempo de Dios.", "donde": "Caps. 24, 26" }
+  ],
+  "personajes": [
+    { "nombre": "Samuel", "tipo": "principal", "quien": "Último juez y profeta", "hizo": "Fue llamado de niño, guió a Israel y ungió a Saúl y a David como reyes.", "tambien": ["Hechos", "Hebreos"] },
+    { "nombre": "Saúl", "tipo": "principal", "quien": "Primer rey de Israel", "hizo": "Comenzó bien, pero desobedeció a Dios, persiguió a David y murió en el monte Gilboa.", "tambien": ["2 Samuel", "Hechos"] },
+    { "nombre": "David", "tipo": "principal", "quien": "Pastor de Belén, hijo de Isaí", "hizo": "Fue ungido rey, venció a Goliat y huyó de Saúl sin vengarse.", "tambien": ["2 Samuel", "Salmos", "Mateo", "Hechos"] },
+    { "nombre": "Jonatán", "tipo": "principal", "quien": "Hijo de Saúl", "hizo": "Fue valiente en batalla y el mejor amigo de David. Murió junto a su padre.", "tambien": ["2 Samuel"] },
+    { "nombre": "Ana", "tipo": "principal", "quien": "Madre de Samuel", "hizo": "Oró por un hijo, lo dedicó a Dios y le alabó con un cántico.", "tambien": [] },
+    { "nombre": "Elí", "tipo": "secundario", "quien": "Sacerdote de Silo", "hizo": "Crió a Samuel, pero no corrigió a sus hijos corruptos." },
+    { "nombre": "Goliat", "tipo": "secundario", "quien": "Gigante filisteo de Gat", "hizo": "Desafió a Israel y fue derribado por David con una honda." },
+    { "nombre": "Mical", "tipo": "secundario", "quien": "Hija de Saúl", "hizo": "Se casó con David y lo ayudó a escapar." },
+    { "nombre": "Abigail", "tipo": "secundario", "quien": "Esposa de Nabal", "hizo": "Con sabiduría evitó que David se vengara y luego se casó con él." },
+    { "nombre": "Isaí", "tipo": "secundario", "quien": "Padre de David", "hizo": "Presentó a sus hijos a Samuel en Belén." },
+    { "nombre": "Ofni y Finees", "tipo": "secundario", "quien": "Hijos de Elí", "hizo": "Fueron sacerdotes corruptos y murieron cuando se perdió el arca." },
+    { "nombre": "Agag", "tipo": "secundario", "quien": "Rey de Amalec", "hizo": "Saúl le perdonó la vida desobedeciendo a Dios." },
+    { "nombre": "La adivina de Endor", "tipo": "secundario", "quien": "Mujer que consultaba a los muertos", "hizo": "Fue consultada por Saúl antes de su última batalla." }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "deuteronomio",
+  "nombre": "Deuteronomio",
+  "autor": "Moisés",
+  "capitulos": 34,
+  "abarca": "Los últimos discursos de Moisés antes de que Israel entre a Canaán, y su muerte",
+  "versiculo": { "texto": "Oye, Israel: Jehová nuestro Dios, Jehová uno es. Y amarás a Jehová tu Dios de todo tu corazón, y de toda tu alma, y con todas tus fuerzas.", "cita": "Deuteronomio 6:4-5" },
+  "introduccion": [
+    "Deuteronomio significa \"segunda ley\". No es una ley nueva, sino la ley repetida y explicada por Moisés a la nueva generación que está por entrar a la tierra prometida.",
+    "Está formado por varios discursos que Moisés da en las llanuras de Moab, poco antes de morir. Recuerda lo que Dios hizo, repite los mandamientos y llama al pueblo a amar y obedecer a Dios de corazón.",
+    "Jesús citó este libro más que ningún otro de la ley. Con sus palabras respondió al diablo en las tentaciones del desierto."
+  ],
+  "partes": [
+    {
+      "titulo": "Recordando el camino",
+      "capitulos": "1 al 4",
+      "parrafos": [
+        "Moisés repasa la historia desde el monte Horeb: el nombramiento de jueces, el envío de los espías, la incredulidad del pueblo y los cuarenta años en el desierto.",
+        "Recuerda las victorias sobre Sehón y Og, y cómo esas tierras al este del Jordán se dieron a Rubén, Gad y media tribu de Manasés.",
+        "Les pide no olvidar lo que vieron, no hacer ídolos y obedecer a Dios, porque no hay otro Dios como Él."
+      ],
+      "hechos": ["Repaso del viaje", "Recuerdo de los espías", "Llamado a no hacer ídolos"]
+    },
+    {
+      "titulo": "El corazón de la ley",
+      "capitulos": "5 al 11",
+      "parrafos": [
+        "Moisés repite los Diez Mandamientos. Luego enseña el \"Oye, Israel\": hay un solo Dios, y hay que amarlo con todo el corazón, el alma y las fuerzas. Estas palabras debían enseñarse a los hijos en todo momento.",
+        "Advierte que, cuando tengan casas, viñas y abundancia, no se olviden de Dios. Recuerda que el hombre no vive solo de pan, sino de todo lo que sale de la boca de Dios.",
+        "Les aclara que Dios no los eligió por ser grandes o justos, sino por amor y por su promesa a los patriarcas. Les recuerda el becerro de oro como prueba de que dependen de la misericordia de Dios."
+      ],
+      "hechos": ["Los Diez Mandamientos repetidos", "Oye, Israel", "Enseñar a los hijos", "No olvidar a Dios en la abundancia"]
+    },
+    {
+      "titulo": "Leyes para vivir en la tierra",
+      "capitulos": "12 al 26",
+      "parrafos": [
+        "Dios elegirá un solo lugar para su adoración, y el pueblo debe destruir los altares de los ídolos cananeos. Hay que rechazar a los falsos profetas, aunque hagan señales.",
+        "Se dan leyes sobre alimentos, diezmos, perdón de deudas cada siete años, liberación de esclavos y las tres grandes fiestas anuales.",
+        "Se regulan los jueces, los futuros reyes, los sacerdotes y los profetas. Moisés anuncia que Dios levantará un profeta como él, a quien deberán oír (18:15).",
+        "Hay leyes sobre ciudades de refugio, la guerra, el matrimonio y la justicia diaria, con especial cuidado por el huérfano, la viuda y el extranjero. El pueblo debe ofrecer las primicias recordando que Dios lo sacó de Egipto."
+      ],
+      "hechos": ["Un solo lugar de adoración", "El año de perdón de deudas", "Un profeta como Moisés", "Cuidado del pobre y el extranjero"]
+    },
+    {
+      "titulo": "Bendiciones, maldiciones y la renovación del pacto",
+      "capitulos": "27 al 30",
+      "parrafos": [
+        "Al entrar a la tierra, el pueblo debía escribir la ley en piedras y proclamar bendiciones desde el monte Gerizim y maldiciones desde el monte Ebal.",
+        "Moisés detalla las bendiciones por obedecer y las maldiciones por desobedecer, incluido el exilio entre las naciones. Pero promete que, si se vuelven a Dios, Él los restaurará.",
+        "Finalmente pone ante ellos la vida y la muerte, la bendición y la maldición, y les dice: \"escoge, pues, la vida\"."
+      ],
+      "hechos": ["Gerizim y Ebal", "Bendiciones y maldiciones", "Escoge la vida"]
+    },
+    {
+      "titulo": "La despedida de Moisés",
+      "capitulos": "31 al 34",
+      "parrafos": [
+        "Moisés, con 120 años, presenta a Josué como nuevo líder y le dice que sea fuerte y valiente. Entrega la ley escrita a los sacerdotes para que se lea cada siete años.",
+        "Enseña al pueblo un cántico que recuerda la fidelidad de Dios y advierte sobre la infidelidad de Israel. Luego bendice a cada tribu.",
+        "Moisés sube al monte Nebo y Dios le muestra toda la tierra prometida. Muere allí y Dios mismo lo sepulta. Josué, lleno del espíritu de sabiduría, toma el mando. Nunca más se levantó un profeta como Moisés, a quien Dios conoció cara a cara."
+      ],
+      "hechos": ["Josué nuevo líder", "El cántico de Moisés", "Moisés ve la tierra desde Nebo", "Muerte de Moisés"]
+    }
+  ],
+  "cierre": "Deuteronomio cierra el Pentateuco con Israel a punto de cruzar el Jordán. El libro de Josué cuenta cómo el pueblo entra y conquista la tierra prometida.",
+  "temas": [
+    { "nombre": "Amar a Dios", "descripcion": "La obediencia nace de amar a Dios con todo el corazón, el alma y las fuerzas.", "donde": "Caps. 6, 10, 30" },
+    { "nombre": "Recordar", "descripcion": "Olvidar lo que Dios hizo lleva a la idolatría. Recordar mantiene la fe.", "donde": "Caps. 4, 8" },
+    { "nombre": "Obediencia y bendición", "descripcion": "Obedecer trae vida y bendición. Desobedecer trae castigo.", "donde": "Caps. 28–30" },
+    { "nombre": "Elegidos por amor", "descripcion": "Dios eligió a Israel por su amor, no por sus méritos.", "donde": "Caps. 7, 9" },
+    { "nombre": "Enseñar a los hijos", "descripcion": "La fe debe transmitirse en la casa, todos los días.", "donde": "Caps. 6, 11" },
+    { "nombre": "Justicia con el débil", "descripcion": "Dios defiende al huérfano, la viuda y el extranjero.", "donde": "Caps. 10, 24" }
+  ],
+  "personajes": [
+    { "nombre": "Moisés", "tipo": "principal", "quien": "Profeta y líder de Israel", "hizo": "Dio sus últimos discursos, repitió la ley, bendijo a las tribus y murió en el monte Nebo.", "tambien": ["Éxodo", "Números", "Mateo", "Hebreos"] },
+    { "nombre": "Josué", "tipo": "principal", "quien": "Sucesor de Moisés", "hizo": "Fue presentado ante el pueblo como su nuevo líder para conquistar la tierra.", "tambien": ["Números", "Josué"] },
+    { "nombre": "Caleb", "tipo": "secundario", "quien": "Espía fiel", "hizo": "Es recordado como el que siguió a Dios por completo." },
+    { "nombre": "Sehón y Og", "tipo": "secundario", "quien": "Reyes amorreos", "hizo": "Fueron vencidos por Israel antes de llegar al Jordán." }
+  ]
+}

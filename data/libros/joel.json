@@ -1,0 +1,45 @@
+{
+  "id": "joel",
+  "nombre": "Joel",
+  "autor": "Joel",
+  "capitulos": 3,
+  "abarca": "Una plaga de langostas como anuncio del día de Jehová",
+  "versiculo": { "texto": "Y después de esto derramaré mi Espíritu sobre toda carne, y profetizarán vuestros hijos y vuestras hijas.", "cita": "Joel 2:28" },
+  "introduccion": [
+    "Joel profetizó a Judá después de una terrible plaga de langostas que destruyó los cultivos. Usa esa catástrofe para hablar del \"día de Jehová\", un día de juicio que se acerca.",
+    "Llama al pueblo a arrepentirse de corazón, y promete que Dios restaurará lo perdido.",
+    "Es famoso por la promesa del derramamiento del Espíritu Santo, que el apóstol Pedro citó el día de Pentecostés."
+  ],
+  "partes": [
+    {
+      "titulo": "La plaga y el llamado",
+      "capitulos": "1 al 2:17",
+      "parrafos": [
+        "Joel describe una invasión de langostas que devoró todo: viñas, higueras, campos. No hay ofrendas para el templo y la gente está desesperada.",
+        "Compara la plaga con un ejército que viene en el día de Jehová, un día de oscuridad y temor.",
+        "Llama a todo el pueblo, desde ancianos hasta niños, a ayunar y llorar: \"Rasgad vuestro corazón, y no vuestros vestidos\", porque Dios es misericordioso y lento para la ira."
+      ],
+      "hechos": ["La plaga de langostas", "El día de Jehová", "Rasgad vuestro corazón"]
+    },
+    {
+      "titulo": "Restauración y Espíritu",
+      "capitulos": "2:18 al 3:21",
+      "parrafos": [
+        "Dios tiene compasión de su pueblo y promete: \"os restituiré los años que comió la oruga\". Volverán las lluvias y la abundancia.",
+        "Promete derramar su Espíritu sobre toda carne: hijos e hijas profetizarán, ancianos soñarán sueños y jóvenes verán visiones. Todo el que invoque el nombre de Jehová será salvo. Pedro anunció su cumplimiento en Pentecostés (Hechos 2).",
+        "Dios juzgará a las naciones en el valle de Josafat y habitará en Sion con su pueblo."
+      ],
+      "hechos": ["Restituiré los años perdidos", "Derramaré mi Espíritu", "Todo el que invoque será salvo", "Juicio de las naciones"]
+    }
+  ],
+  "cierre": "Joel une el juicio con la esperanza del Espíritu. Le sigue Amós, el profeta de la justicia.",
+  "temas": [
+    { "nombre": "El día de Jehová", "descripcion": "Un día de juicio para los rebeldes y salvación para los que se vuelven a Dios.", "donde": "Caps. 1–3" },
+    { "nombre": "Arrepentimiento sincero", "descripcion": "Dios busca un corazón quebrantado, no gestos externos.", "donde": "Cap. 2" },
+    { "nombre": "Restauración", "descripcion": "Dios puede devolver lo que se perdió.", "donde": "Cap. 2" },
+    { "nombre": "El Espíritu Santo", "descripcion": "Dios promete derramar su Espíritu sobre todos, cumplido en Pentecostés.", "donde": "Cap. 2" }
+  ],
+  "personajes": [
+    { "nombre": "Joel", "tipo": "principal", "quien": "Profeta, hijo de Petuel", "hizo": "Llamó al arrepentimiento y anunció el derramamiento del Espíritu.", "tambien": ["Hechos"] }
+  ]
+}

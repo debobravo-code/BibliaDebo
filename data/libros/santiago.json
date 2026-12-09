@@ -1,0 +1,70 @@
+{
+  "id": "santiago",
+  "nombre": "Santiago",
+  "autor": "Santiago (Jacobo), hermano del Señor",
+  "capitulos": 5,
+  "abarca": "Una carta práctica sobre cómo se ve la fe verdadera en la vida diaria",
+  "versiculo": { "texto": "Pero sed hacedores de la palabra, y no tan solamente oidores, engañándoos a vosotros mismos.", "cita": "Santiago 1:22" },
+  "introduccion": [
+    "Santiago, hermano de Jesús y líder de la iglesia en Jerusalén, escribió a los creyentes judíos dispersos por el mundo.",
+    "Es una carta muy práctica, parecida a Proverbios y al Sermón del Monte. Habla de las pruebas, la lengua, el trato a los pobres y la oración.",
+    "Su idea central es que la fe verdadera se demuestra con obras: una fe que no cambia la vida está muerta."
+  ],
+  "partes": [
+    {
+      "titulo": "Pruebas y la palabra",
+      "capitulos": "1",
+      "parrafos": [
+        "\"Tened por sumo gozo cuando os halléis en diversas pruebas\", porque la prueba de la fe produce paciencia. Si a alguno le falta sabiduría, pídala a Dios con fe, sin dudar.",
+        "La tentación no viene de Dios, sino de nuestros propios deseos. Toda buena dádiva viene de lo alto, del Padre de las luces.",
+        "Hay que ser pronto para oír, tardo para hablar y tardo para airarse. No basta oír la palabra, hay que hacerla. La religión pura es visitar a los huérfanos y las viudas y guardarse sin mancha del mundo."
+      ],
+      "hechos": ["Sumo gozo en las pruebas", "Pedir sabiduría", "Toda buena dádiva", "Pronto para oír", "Hacedores de la palabra"]
+    },
+    {
+      "titulo": "Fe y obras",
+      "capitulos": "2",
+      "parrafos": [
+        "No hay que hacer diferencias entre ricos y pobres en la iglesia. Dios eligió a los pobres para ser ricos en fe. La ley real es amar al prójimo como a uno mismo.",
+        "¿De qué sirve decir que se tiene fe si no hay obras? Si alguien no tiene ropa ni comida y solo se le dice \"id en paz\", eso no ayuda. \"La fe, si no tiene obras, es muerta en sí misma\".",
+        "Abraham mostró su fe al ofrecer a Isaac, y Rahab al recibir a los espías."
+      ],
+      "hechos": ["No hacer acepción de personas", "La fe sin obras es muerta", "Abraham y Rahab"]
+    },
+    {
+      "titulo": "La lengua y la sabiduría",
+      "capitulos": "3 al 4",
+      "parrafos": [
+        "La lengua es un miembro pequeño, pero como el timón de un barco o una chispa que incendia un bosque, puede causar grandes daños. Con ella bendecimos a Dios y maldecimos a las personas.",
+        "La sabiduría de lo alto es pura, pacífica, amable y llena de misericordia. Los pleitos nacen de los deseos que hay en nosotros.",
+        "\"Someteos, pues, a Dios; resistid al diablo, y huirá de vosotros. Acercaos a Dios, y él se acercará a vosotros\". En vez de presumir de los planes, hay que decir: \"Si el Señor quiere\"."
+      ],
+      "hechos": ["El poder de la lengua", "La sabiduría de lo alto", "Resistid al diablo", "Acercaos a Dios", "Si el Señor quiere"]
+    },
+    {
+      "titulo": "Paciencia y oración",
+      "capitulos": "5",
+      "parrafos": [
+        "Santiago advierte a los ricos que oprimen a sus trabajadores y acumulan riquezas.",
+        "Pide tener paciencia como el labrador que espera la lluvia, y como Job, hasta la venida del Señor.",
+        "Si alguno está enfermo, que llame a los ancianos de la iglesia para que oren por él ungiéndolo con aceite. \"La oración eficaz del justo puede mucho\", como la de Elías, que oró y no llovió."
+      ],
+      "hechos": ["Advertencia a los ricos", "La paciencia de Job", "Orar por los enfermos", "La oración del justo puede mucho"]
+    }
+  ],
+  "cierre": "Santiago muestra que la fe se vive. 1 Pedro anima a los creyentes que sufren.",
+  "temas": [
+    { "nombre": "Fe con obras", "descripcion": "La fe verdadera se demuestra en acciones.", "donde": "Cap. 2" },
+    { "nombre": "Las pruebas", "descripcion": "Las dificultades hacen crecer la fe.", "donde": "Cap. 1" },
+    { "nombre": "La lengua", "descripcion": "Las palabras tienen gran poder para bien o para mal.", "donde": "Cap. 3" },
+    { "nombre": "Justicia con los pobres", "descripcion": "Dios rechaza el favoritismo y la opresión.", "donde": "Caps. 2, 5" },
+    { "nombre": "La oración", "descripcion": "La oración del justo es poderosa.", "donde": "Caps. 1, 5" }
+  ],
+  "personajes": [
+    { "nombre": "Santiago", "tipo": "principal", "quien": "Hermano de Jesús, líder en Jerusalén", "hizo": "Escribió para enseñar una fe práctica.", "tambien": ["Hechos", "Gálatas"] },
+    { "nombre": "Abraham", "tipo": "secundario", "quien": "Padre de la fe", "hizo": "Mostró su fe con obras al ofrecer a Isaac." },
+    { "nombre": "Rahab", "tipo": "secundario", "quien": "Mujer de Jericó", "hizo": "Mostró su fe recibiendo a los espías." },
+    { "nombre": "Job", "tipo": "secundario", "quien": "Hombre paciente", "hizo": "Es ejemplo de paciencia en el sufrimiento." },
+    { "nombre": "Elías", "tipo": "secundario", "quien": "Profeta", "hizo": "Es ejemplo de la oración eficaz." }
+  ]
+}

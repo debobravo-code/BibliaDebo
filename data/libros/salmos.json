@@ -1,0 +1,83 @@
+{
+  "id": "salmos",
+  "nombre": "Salmos",
+  "autor": "Varios (David escribió cerca de la mitad)",
+  "capitulos": 150,
+  "abarca": "Cantos y oraciones de Israel escritos a lo largo de unos mil años",
+  "versiculo": { "texto": "Jehová es mi pastor; nada me faltará.", "cita": "Salmos 23:1" },
+  "introduccion": [
+    "Salmos es el libro de cantos y oraciones de Israel. Tiene 150 salmos que expresan toda clase de emociones: alegría, tristeza, miedo, enojo, arrepentimiento, gratitud y esperanza.",
+    "David escribió cerca de la mitad. Otros autores son Asaf, los hijos de Coré, Salomón y Moisés. Algunos no tienen autor conocido.",
+    "Está dividido en cinco libros, y cada uno termina con una alabanza. Es el libro del Antiguo Testamento más citado en el Nuevo, y muchos salmos anuncian al Mesías."
+  ],
+  "partes": [
+    {
+      "titulo": "Libro I",
+      "capitulos": "1 al 41",
+      "parrafos": [
+        "Comienza con el Salmo 1, que contrasta al hombre que medita en la ley de Dios, como árbol junto a corrientes de agua, con el malo, que es como paja. El Salmo 2 presenta al Rey ungido de Dios, el Mesías.",
+        "Casi todos son de David. Muchos son oraciones en medio del peligro, cuando huía de Saúl o de Absalón. El Salmo 8 se maravilla de la creación, el 19 dice que los cielos cuentan la gloria de Dios y el 22 comienza con \"Dios mío, Dios mío, ¿por qué me has desamparado?\", palabras que Jesús dijo en la cruz.",
+        "El Salmo 23 presenta a Dios como el buen pastor, y el 32 habla de la dicha del perdón."
+      ],
+      "hechos": ["Salmo 1: los dos caminos", "Salmo 22: el Mesías sufriente", "Salmo 23: el buen pastor", "Salmo 32: el perdón"]
+    },
+    {
+      "titulo": "Libro II",
+      "capitulos": "42 al 72",
+      "parrafos": [
+        "Comienza con los hijos de Coré: \"Como el ciervo brama por las corrientes de las aguas, así clama por ti, oh Dios, el alma mía\" (42). El Salmo 46 declara que Dios es nuestro amparo y fortaleza.",
+        "El Salmo 51 es la oración de arrepentimiento de David después de su pecado con Betsabé: \"Crea en mí, oh Dios, un corazón limpio\".",
+        "Termina con el Salmo 72, de Salomón, que pide un rey justo cuyo reino llegue a toda la tierra."
+      ],
+      "hechos": ["Salmo 42: sed de Dios", "Salmo 46: Dios nuestro amparo", "Salmo 51: corazón limpio", "Salmo 72: el rey justo"]
+    },
+    {
+      "titulo": "Libro III",
+      "capitulos": "73 al 89",
+      "parrafos": [
+        "Muchos son de Asaf. En el Salmo 73, Asaf casi pierde la fe al ver que los malos prosperan, hasta que entra al santuario de Dios y entiende su fin.",
+        "El Salmo 84 expresa el anhelo por la casa de Dios: \"Mejor es un día en tus atrios que mil fuera de ellos\".",
+        "Varios salmos lloran la destrucción de Jerusalén y preguntan por qué Dios parece haber olvidado su promesa a David (89)."
+      ],
+      "hechos": ["Salmo 73: la prosperidad de los malos", "Salmo 84: el anhelo de Dios", "Salmo 89: la promesa a David"]
+    },
+    {
+      "titulo": "Libro IV",
+      "capitulos": "90 al 106",
+      "parrafos": [
+        "Comienza con el Salmo 90, la única oración de Moisés: \"Enséñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría\".",
+        "El Salmo 91 habla de vivir bajo la protección del Altísimo. Los Salmos 93 al 100 celebran que Jehová reina, y el 100 invita a toda la tierra a cantar con alegría.",
+        "El Salmo 103 dice \"Bendice, alma mía, a Jehová\" y recuerda sus beneficios. Los últimos repasan la historia de Israel."
+      ],
+      "hechos": ["Salmo 90: la oración de Moisés", "Salmo 91: bajo su protección", "Salmo 100: cantad con alegría", "Salmo 103: bendice, alma mía"]
+    },
+    {
+      "titulo": "Libro V",
+      "capitulos": "107 al 150",
+      "parrafos": [
+        "El Salmo 110 anuncia al Rey sacerdote que se sienta a la diestra de Dios, y Jesús lo aplicó a sí mismo. El 119, el más largo de la Biblia, alaba la Palabra de Dios: \"Lámpara es a mis pies tu palabra\".",
+        "Los Salmos 120 al 134 son \"cánticos graduales\", que los peregrinos cantaban subiendo a Jerusalén, como el 121: \"Alzaré mis ojos a los montes\".",
+        "El Salmo 139 se maravilla de que Dios nos conoce por completo desde el vientre de nuestra madre. El libro termina con cinco salmos de alabanza, y el 150 cierra diciendo: \"Todo lo que respira alabe a JAH\"."
+      ],
+      "hechos": ["Salmo 110: el Rey sacerdote", "Salmo 119: la Palabra", "Salmo 121: mi socorro", "Salmo 139: Dios me conoce", "Salmo 150: todo lo que respira"]
+    }
+  ],
+  "cierre": "Los Salmos enseñan a hablar con Dios con total sinceridad. Le sigue Proverbios, el libro de la sabiduría práctica.",
+  "temas": [
+    { "nombre": "Alabanza", "descripcion": "Dios merece ser alabado por quién es y por lo que hace.", "donde": "Salmos 100, 103, 145–150" },
+    { "nombre": "Oración sincera", "descripcion": "Se puede llevar a Dios el dolor, el miedo y hasta las quejas.", "donde": "Salmos 13, 22, 42" },
+    { "nombre": "Confianza", "descripcion": "Dios es pastor, refugio, roca y fortaleza.", "donde": "Salmos 23, 46, 91" },
+    { "nombre": "Arrepentimiento", "descripcion": "Dios perdona al que confiesa su pecado.", "donde": "Salmos 32, 51" },
+    { "nombre": "El Mesías", "descripcion": "Varios salmos anuncian al rey que vendrá, cumplido en Jesús.", "donde": "Salmos 2, 22, 110" },
+    { "nombre": "La Palabra de Dios", "descripcion": "La ley de Dios es perfecta y da vida.", "donde": "Salmos 1, 19, 119" },
+    { "nombre": "La creación", "descripcion": "La naturaleza muestra la gloria del Creador.", "donde": "Salmos 8, 19, 104" }
+  ],
+  "personajes": [
+    { "nombre": "David", "tipo": "principal", "quien": "Rey de Israel y \"dulce cantor\"", "hizo": "Escribió cerca de la mitad de los salmos, muchos en momentos de peligro o arrepentimiento.", "tambien": ["1 Samuel", "2 Samuel", "Hechos"] },
+    { "nombre": "Asaf", "tipo": "principal", "quien": "Levita y director de música", "hizo": "Escribió doce salmos, entre ellos el 50 y del 73 al 83.", "tambien": ["1 Crónicas"] },
+    { "nombre": "Los hijos de Coré", "tipo": "principal", "quien": "Familia de levitas cantores", "hizo": "Escribieron once salmos, como el 42, el 46 y el 84.", "tambien": [] },
+    { "nombre": "Moisés", "tipo": "secundario", "quien": "Líder de Israel", "hizo": "Escribió el Salmo 90." },
+    { "nombre": "Salomón", "tipo": "secundario", "quien": "Rey, hijo de David", "hizo": "Escribió los Salmos 72 y 127." },
+    { "nombre": "Hemán y Etán", "tipo": "secundario", "quien": "Sabios y músicos", "hizo": "Escribieron los Salmos 88 y 89." }
+  ]
+}

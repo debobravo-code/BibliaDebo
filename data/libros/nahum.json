@@ -1,0 +1,45 @@
+{
+  "id": "nahum",
+  "nombre": "Nahúm",
+  "autor": "Nahúm",
+  "capitulos": 3,
+  "abarca": "El anuncio de la caída de Nínive, capital de Asiria",
+  "versiculo": { "texto": "Jehová es bueno, fortaleza en el día de la angustia; y conoce a los que en él confían.", "cita": "Nahúm 1:7" },
+  "introduccion": [
+    "Nahúm profetizó contra Nínive unos cien años después de Jonás. Esta vez la ciudad no se arrepintió: Asiria había vuelto a su crueldad y había destruido el reino del norte.",
+    "Para Judá, que vivía bajo la amenaza asiria, el mensaje era una buena noticia: Dios juzgaría al opresor.",
+    "Nínive cayó en el año 612 a.C., tal como lo anunció el profeta."
+  ],
+  "partes": [
+    {
+      "titulo": "El Dios justo",
+      "capitulos": "1",
+      "parrafos": [
+        "Nahúm describe a Dios como celoso y vengador de los malvados, lento para la ira pero grande en poder. Ante Él tiemblan los montes.",
+        "Al mismo tiempo, Jehová es bueno y es refugio en el día de la angustia para los que confían en Él.",
+        "Anuncia buenas nuevas a Judá: el yugo de Asiria será quebrado."
+      ],
+      "hechos": ["Dios lento para la ira", "Jehová es bueno", "Buenas nuevas para Judá"]
+    },
+    {
+      "titulo": "La caída de Nínive",
+      "capitulos": "2 al 3",
+      "parrafos": [
+        "Nahúm describe con imágenes vivas el ataque a Nínive: carros que corren por las calles, escudos rojos, puertas de los ríos abiertas y el palacio derrumbado.",
+        "Llama a Nínive \"ciudad sanguinaria, toda llena de mentira y de rapiña\". Así como ella destruyó a otros pueblos, ahora será destruida.",
+        "Termina diciendo que todos los que oigan de su caída aplaudirán, porque su maldad alcanzó a todos."
+      ],
+      "hechos": ["El ataque a Nínive", "Ciudad sanguinaria", "Fin de Asiria"]
+    }
+  ],
+  "cierre": "Nahúm muestra que Dios no deja la maldad sin castigo. Le sigue Habacuc, que pregunta por qué Dios permite la injusticia.",
+  "temas": [
+    { "nombre": "La justicia de Dios", "descripcion": "Dios castiga a las naciones crueles y opresoras.", "donde": "Caps. 1–3" },
+    { "nombre": "Paciencia con límite", "descripcion": "Dios es lento para la ira, pero no deja impune al culpable.", "donde": "Cap. 1" },
+    { "nombre": "Refugio en la angustia", "descripcion": "Dios protege a los que confían en Él.", "donde": "Cap. 1" }
+  ],
+  "personajes": [
+    { "nombre": "Nahúm", "tipo": "principal", "quien": "Profeta de Elcos", "hizo": "Anunció la destrucción de Nínive.", "tambien": [] },
+    { "nombre": "Nínive", "tipo": "principal", "quien": "Capital de Asiria", "hizo": "Volvió a su maldad tras el tiempo de Jonás y fue destruida.", "tambien": ["Jonás"] }
+  ]
+}

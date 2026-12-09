@@ -1,0 +1,57 @@
+{
+  "id": "oseas",
+  "nombre": "Oseas",
+  "autor": "Oseas",
+  "capitulos": 14,
+  "abarca": "Profecías al reino del norte (Israel) en sus últimos años antes de caer ante Asiria",
+  "versiculo": { "texto": "Porque misericordia quiero, y no sacrificio, y conocimiento de Dios más que holocaustos.", "cita": "Oseas 6:6" },
+  "introduccion": [
+    "Oseas profetizó al reino del norte en una época de prosperidad, pero también de idolatría y corrupción, poco antes de la caída ante Asiria.",
+    "Dios le pide algo muy duro: casarse con una mujer que le será infiel. Su matrimonio se convierte en una imagen viva de cómo Israel ha sido infiel a Dios, y de cómo Dios sigue amándolo.",
+    "Es uno de los libros que mejor muestra el amor fiel de Dios hacia un pueblo que lo traiciona."
+  ],
+  "partes": [
+    {
+      "titulo": "El matrimonio de Oseas",
+      "capitulos": "1 al 3",
+      "parrafos": [
+        "Dios manda a Oseas casarse con Gomer. Tienen hijos con nombres que son mensajes: Jezreel (juicio sobre la casa de Jehú), Lo-ruhama (\"no compadecida\") y Lo-ammi (\"no pueblo mío\").",
+        "Gomer abandona a Oseas y se va con otros hombres, así como Israel corre tras los baales. Dios anuncia que llevará a su pueblo al desierto y le hablará al corazón para enamorarlo de nuevo.",
+        "Dios pide a Oseas que vuelva a amar a Gomer. Oseas la compra para rescatarla y la recibe de nuevo, mostrando que Dios también recibirá a Israel."
+      ],
+      "hechos": ["Oseas se casa con Gomer", "Los nombres de los hijos", "Gomer se va", "Oseas la rescata"]
+    },
+    {
+      "titulo": "La acusación de Dios",
+      "capitulos": "4 al 10",
+      "parrafos": [
+        "Dios tiene una queja contra su pueblo: no hay verdad, ni misericordia, ni conocimiento de Dios. Los sacerdotes han fallado, y el pueblo perece por falta de conocimiento.",
+        "El arrepentimiento de Israel es superficial, como la neblina de la mañana. Dios quiere misericordia y conocerlo, no solo sacrificios.",
+        "Israel busca ayuda en Egipto y Asiria en lugar de en Dios. Por eso cosechará las consecuencias: \"sembraron viento, y torbellino segarán\"."
+      ],
+      "hechos": ["Mi pueblo perece por falta de conocimiento", "Misericordia quiero", "Sembraron viento"]
+    },
+    {
+      "titulo": "El amor que no se rinde",
+      "capitulos": "11 al 14",
+      "parrafos": [
+        "Dios se describe como un padre que enseñó a caminar a su hijo Israel, tomándolo de los brazos y atrayéndolo con cuerdas de amor. Aunque el hijo se rebela, el corazón de Dios se conmueve y no lo destruirá por completo.",
+        "El libro termina con una invitación: \"Vuelve, oh Israel, a Jehová tu Dios\". Dios promete sanar su rebelión, amarlos de pura gracia y hacerlos florecer como el lirio."
+      ],
+      "hechos": ["Dios como padre amoroso", "Vuelve, oh Israel", "Yo sanaré su rebelión"]
+    }
+  ],
+  "cierre": "Oseas muestra el amor fiel de Dios hacia su pueblo infiel. Le sigue Joel, que llama al arrepentimiento ante el día de Jehová.",
+  "temas": [
+    { "nombre": "El amor fiel de Dios", "descripcion": "Dios sigue amando a su pueblo a pesar de su infidelidad.", "donde": "Caps. 3, 11, 14" },
+    { "nombre": "La idolatría como adulterio", "descripcion": "Adorar otros dioses es traicionar a Dios.", "donde": "Caps. 1–2, 4" },
+    { "nombre": "Conocer a Dios", "descripcion": "Dios busca una relación real, no solo rituales.", "donde": "Caps. 4, 6" },
+    { "nombre": "Consecuencias", "descripcion": "Quien siembra viento cosecha torbellino.", "donde": "Cap. 8" },
+    { "nombre": "El llamado a volver", "descripcion": "Dios siempre deja abierta la puerta al arrepentimiento.", "donde": "Caps. 6, 14" }
+  ],
+  "personajes": [
+    { "nombre": "Oseas", "tipo": "principal", "quien": "Profeta del reino del norte", "hizo": "Se casó con una mujer infiel y la volvió a recibir, como imagen del amor de Dios.", "tambien": ["Romanos"] },
+    { "nombre": "Gomer", "tipo": "principal", "quien": "Esposa de Oseas", "hizo": "Le fue infiel y luego fue rescatada por él.", "tambien": [] },
+    { "nombre": "Jezreel, Lo-ruhama y Lo-ammi", "tipo": "secundario", "quien": "Hijos de Oseas y Gomer", "hizo": "Sus nombres eran mensajes de Dios para Israel." }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "levitico",
+  "nombre": "Levítico",
+  "autor": "Moisés",
+  "capitulos": 27,
+  "abarca": "Las leyes dadas en el monte Sinaí sobre sacrificios, sacerdotes y santidad",
+  "versiculo": { "texto": "Santos seréis, porque santo soy yo Jehová vuestro Dios.", "cita": "Levítico 19:2" },
+  "introduccion": [
+    "Levítico toma su nombre de la tribu de Leví, de donde venían los sacerdotes. Es un libro de instrucciones que Dios da a Israel mientras está acampado al pie del monte Sinaí.",
+    "Su pregunta central es: ¿cómo puede un pueblo pecador vivir cerca de un Dios santo? La respuesta está en los sacrificios, el trabajo de los sacerdotes y una vida apartada para Dios.",
+    "Aunque tiene pocas historias, es clave para entender la cruz: el libro de Hebreos explica que estos sacrificios anunciaban el sacrificio perfecto de Cristo."
+  ],
+  "partes": [
+    {
+      "titulo": "Las ofrendas",
+      "capitulos": "1 al 7",
+      "parrafos": [
+        "Dios explica cinco clases de ofrendas. El holocausto se quemaba entero como entrega total a Dios. La ofrenda de cereal era un regalo de gratitud. La ofrenda de paz se compartía en una comida de comunión.",
+        "La ofrenda por el pecado y la ofrenda por la culpa servían para obtener perdón. La persona ponía su mano sobre el animal, que moría en su lugar. Así se enseñaba que el pecado trae muerte y que Dios provee un sustituto."
+      ],
+      "hechos": ["El holocausto", "La ofrenda de paz", "Ofrendas por el pecado y la culpa"]
+    },
+    {
+      "titulo": "Los sacerdotes",
+      "capitulos": "8 al 10",
+      "parrafos": [
+        "Moisés consagra a Aarón y a sus hijos como sacerdotes durante siete días, con aceite, sangre y vestiduras especiales. Cuando ofrecen el primer sacrificio, sale fuego de Dios y lo consume, y el pueblo se postra.",
+        "Poco después, Nadab y Abiú, hijos de Aarón, ofrecen \"fuego extraño\" que Dios no había mandado, y mueren consumidos por fuego. Dios enseña que su santidad debe tomarse en serio."
+      ],
+      "hechos": ["Consagración de Aarón", "Fuego de Dios sobre el altar", "Muerte de Nadab y Abiú"]
+    },
+    {
+      "titulo": "Lo puro y lo impuro",
+      "capitulos": "11 al 15",
+      "parrafos": [
+        "Dios distingue entre animales limpios, que se podían comer, e inmundos, que no. También da normas para la purificación de la mujer después del parto.",
+        "Hay instrucciones detalladas sobre la lepra y otras enfermedades de la piel, el moho en ropas y casas, y los flujos del cuerpo. El sacerdote examinaba a la persona y la declaraba limpia o impura.",
+        "Estas leyes protegían la salud del pueblo y enseñaban que Israel debía ser distinto a las demás naciones."
+      ],
+      "hechos": ["Animales limpios e inmundos", "Leyes sobre la lepra", "Ritos de purificación"]
+    },
+    {
+      "titulo": "El Día de la Expiación",
+      "capitulos": "16",
+      "parrafos": [
+        "Una vez al año, el sumo sacerdote entraba al Lugar Santísimo, detrás del velo, para hacer expiación por todos los pecados del pueblo.",
+        "Se tomaban dos machos cabríos. Uno se sacrificaba y su sangre se rociaba sobre el arca. Sobre el otro, el sacerdote confesaba los pecados de Israel y luego era enviado al desierto, llevándose simbólicamente esas culpas."
+      ],
+      "hechos": ["El sumo sacerdote en el Lugar Santísimo", "Los dos machos cabríos"]
+    },
+    {
+      "titulo": "Una vida santa",
+      "capitulos": "17 al 27",
+      "parrafos": [
+        "Dios llama a Israel a ser santo en toda su vida: en la familia, en la sexualidad, en los negocios y en el trato a los demás. Aquí aparece el mandamiento \"amarás a tu prójimo como a ti mismo\" (19:18).",
+        "Se establecen las fiestas del año: el día de reposo, la Pascua, los panes sin levadura, las primicias, Pentecostés, las trompetas, el Día de la Expiación y los tabernáculos.",
+        "Cada siete años la tierra debía descansar, y cada cincuenta años se celebraba el jubileo: se devolvían las tierras a sus dueños originales y se liberaba a los esclavos israelitas.",
+        "El libro termina con bendiciones si el pueblo obedece y castigos si desobedece, y con leyes sobre los votos y los diezmos."
+      ],
+      "hechos": ["Ama a tu prójimo como a ti mismo", "Las fiestas de Israel", "El año del jubileo", "Bendiciones y castigos"]
+    }
+  ],
+  "cierre": "Levítico termina con el pueblo aún en el Sinaí, preparado para vivir como pueblo santo. En Números, Israel se organiza y sale rumbo a la tierra prometida.",
+  "temas": [
+    { "nombre": "La santidad de Dios", "descripcion": "Dios es santo y pide a su pueblo que también lo sea en todo.", "donde": "Todo el libro" },
+    { "nombre": "Sacrificio y expiación", "descripcion": "El pecado se perdona por medio de un sustituto que muere. Hebreos lo aplica a Cristo.", "donde": "Caps. 1–7, 16" },
+    { "nombre": "El sacerdocio", "descripcion": "Los sacerdotes eran mediadores entre Dios y el pueblo.", "donde": "Caps. 8–10, 21–22" },
+    { "nombre": "Pureza", "descripcion": "Israel debía distinguir entre lo puro y lo impuro, lo santo y lo común.", "donde": "Caps. 11–15" },
+    { "nombre": "Amor al prójimo", "descripcion": "La santidad incluye honestidad, justicia y cuidado de pobres y extranjeros.", "donde": "Cap. 19" },
+    { "nombre": "Las fiestas", "descripcion": "Las celebraciones anuales recordaban lo que Dios había hecho.", "donde": "Cap. 23" },
+    { "nombre": "Justicia y descanso", "descripcion": "El año sabático y el jubileo protegían a los pobres y la tierra.", "donde": "Cap. 25" }
+  ],
+  "personajes": [
+    { "nombre": "Moisés", "tipo": "principal", "quien": "Líder de Israel", "hizo": "Recibió de Dios todas las leyes del libro y consagró a los sacerdotes.", "tambien": ["Éxodo", "Números", "Deuteronomio"] },
+    { "nombre": "Aarón", "tipo": "principal", "quien": "Primer sumo sacerdote", "hizo": "Fue consagrado junto a sus hijos y ofreció los primeros sacrificios en el tabernáculo.", "tambien": ["Éxodo", "Números", "Hebreos"] },
+    { "nombre": "Nadab y Abiú", "tipo": "secundario", "quien": "Hijos mayores de Aarón", "hizo": "Ofrecieron fuego extraño ante Dios y murieron." },
+    { "nombre": "Eleazar e Itamar", "tipo": "secundario", "quien": "Hijos menores de Aarón", "hizo": "Continuaron el servicio sacerdotal tras la muerte de sus hermanos." },
+    { "nombre": "El hijo de Selomit", "tipo": "secundario", "quien": "Israelita de padre egipcio", "hizo": "Blasfemó el nombre de Dios y fue castigado, como ejemplo para el pueblo." }
+  ]
+}

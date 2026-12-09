@@ -1,0 +1,62 @@
+{
+  "id": "galatas",
+  "nombre": "Gálatas",
+  "autor": "Pablo",
+  "capitulos": 6,
+  "abarca": "Una defensa del evangelio de la gracia frente a quienes exigían cumplir la ley de Moisés",
+  "versiculo": { "texto": "Con Cristo estoy juntamente crucificado, y ya no vivo yo, mas vive Cristo en mí.", "cita": "Gálatas 2:20" },
+  "introduccion": [
+    "Pablo escribió a las iglesias de Galacia que él había fundado. Algunos maestros les decían que, además de creer en Jesús, debían circuncidarse y cumplir la ley de Moisés para ser salvos.",
+    "Pablo responde con urgencia: eso es \"otro evangelio\". Somos salvos solo por la fe en Cristo, y en Él somos libres.",
+    "Por su mensaje de libertad, se la ha llamado la \"carta magna de la libertad cristiana\"."
+  ],
+  "partes": [
+    {
+      "titulo": "Un solo evangelio",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Pablo se sorprende de que tan pronto se hayan apartado hacia otro evangelio. Declara que, aunque un ángel del cielo anuncie otro evangelio, sea anatema.",
+        "Explica que recibió el evangelio por revelación de Jesucristo, no de los hombres. Cuenta su pasado como perseguidor y su llamado. Los líderes de Jerusalén, Jacobo, Pedro y Juan, reconocieron su misión a los no judíos.",
+        "En Antioquía, Pablo confronta a Pedro en público porque, por miedo, dejó de comer con los creyentes no judíos. El hombre es justificado por la fe en Jesucristo y no por las obras de la ley: \"Con Cristo estoy juntamente crucificado\"."
+      ],
+      "hechos": ["Otro evangelio", "El llamado de Pablo", "Pablo confronta a Pedro", "Crucificado con Cristo"]
+    },
+    {
+      "titulo": "Por la fe, no por la ley",
+      "capitulos": "3 al 4",
+      "parrafos": [
+        "\"¡Oh gálatas insensatos!\" ¿Recibieron el Espíritu por cumplir la ley o por creer? Abraham creyó a Dios y le fue contado por justicia, y los que tienen fe son sus hijos.",
+        "La ley fue como un tutor que nos llevó a Cristo. Ahora, por la fe, todos somos hijos de Dios: ya no hay judío ni griego, esclavo ni libre, varón ni mujer, porque todos son uno en Cristo.",
+        "Dios envió a su Hijo y al Espíritu, que clama \"¡Abba, Padre!\". Ya no somos esclavos sino hijos. Pablo usa la historia de Agar y Sara para mostrar la diferencia entre la esclavitud de la ley y la libertad de la promesa."
+      ],
+      "hechos": ["Oh gálatas insensatos", "Los hijos de Abraham", "La ley como tutor", "Todos uno en Cristo", "Abba, Padre"]
+    },
+    {
+      "titulo": "Libres para amar",
+      "capitulos": "5 al 6",
+      "parrafos": [
+        "\"Estad, pues, firmes en la libertad con que Cristo nos hizo libres\". Pero la libertad no es para servir a la carne, sino para servirse unos a otros por amor.",
+        "Pablo contrasta las obras de la carne con el fruto del Espíritu: amor, gozo, paz, paciencia, benignidad, bondad, fe, mansedumbre y templanza.",
+        "Pide restaurar con mansedumbre al que cae y sobrellevar los unos las cargas de los otros. Todo lo que el hombre siembre, eso también segará. Pablo termina gloriándose solo en la cruz de Cristo."
+      ],
+      "hechos": ["Firmes en la libertad", "El fruto del Espíritu", "Sobrellevad las cargas", "Lo que se siembra se cosecha", "Gloriarse en la cruz"]
+    }
+  ],
+  "cierre": "Gálatas defiende la salvación por gracia. Efesios muestra las riquezas que tenemos en Cristo.",
+  "temas": [
+    { "nombre": "Salvación por fe", "descripcion": "Nadie se salva por cumplir la ley, sino por creer en Cristo.", "donde": "Caps. 2–3" },
+    { "nombre": "Libertad cristiana", "descripcion": "Cristo nos libera, y la libertad se usa para amar.", "donde": "Cap. 5" },
+    { "nombre": "Hijos de Dios", "descripcion": "Por la fe somos adoptados como hijos.", "donde": "Caps. 3–4" },
+    { "nombre": "El fruto del Espíritu", "descripcion": "El Espíritu produce un carácter nuevo.", "donde": "Cap. 5" },
+    { "nombre": "Unidad en Cristo", "descripcion": "En Cristo se derriban las barreras entre personas.", "donde": "Cap. 3" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol", "hizo": "Defendió el evangelio de la gracia y confrontó a Pedro.", "tambien": ["Hechos", "Romanos"] },
+    { "nombre": "Pedro (Cefas)", "tipo": "principal", "quien": "Apóstol", "hizo": "Dejó de comer con los no judíos por miedo y fue corregido por Pablo.", "tambien": ["Hechos", "1 Pedro"] },
+    { "nombre": "Abraham", "tipo": "principal", "quien": "Padre de la fe", "hizo": "Es el ejemplo de justificación por la fe.", "tambien": ["Génesis", "Romanos"] },
+    { "nombre": "Bernabé", "tipo": "secundario", "quien": "Compañero de Pablo", "hizo": "También se dejó llevar por la actitud de Pedro." },
+    { "nombre": "Jacobo", "tipo": "secundario", "quien": "Hermano del Señor, líder en Jerusalén", "hizo": "Reconoció el llamado de Pablo." },
+    { "nombre": "Tito", "tipo": "secundario", "quien": "Colaborador griego de Pablo", "hizo": "No fue obligado a circuncidarse." },
+    { "nombre": "Agar y Sara", "tipo": "secundario", "quien": "Mujeres de Abraham", "hizo": "Pablo las usa como imagen de la ley y la promesa." }
+  ]
+}

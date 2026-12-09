@@ -1,0 +1,67 @@
+{
+  "id": "cantares",
+  "nombre": "Cantares",
+  "autor": "Salomón",
+  "capitulos": 8,
+  "abarca": "Un poema de amor entre un esposo y su esposa",
+  "versiculo": { "texto": "Las muchas aguas no podrán apagar el amor, ni lo ahogarán los ríos.", "cita": "Cantares 8:7" },
+  "introduccion": [
+    "Cantares, o Cantar de los Cantares, es un poema de amor. Su nombre significa \"el mejor de los cantos\". Es un diálogo entre una joven, la sulamita, y su amado, con la participación de un coro: las hijas de Jerusalén.",
+    "Celebra el amor y la atracción dentro del matrimonio como un regalo de Dios, bueno y hermoso.",
+    "Muchos cristianos también lo han leído como una imagen del amor de Cristo por su iglesia."
+  ],
+  "partes": [
+    {
+      "titulo": "El amor que nace",
+      "capitulos": "1 al 3",
+      "parrafos": [
+        "La joven expresa su deseo por su amado. Se describe como morena por el sol, porque sus hermanos la pusieron a cuidar las viñas. Ambos se elogian mutuamente con imágenes de la naturaleza.",
+        "Ella dice: \"Yo soy la rosa de Sarón, y el lirio de los valles\" y \"Mi amado es mío, y yo suya\". Él la invita a salir porque el invierno ha pasado.",
+        "De noche ella lo busca por la ciudad hasta encontrarlo. Repite a las hijas de Jerusalén que no despierten el amor hasta que quiera."
+      ],
+      "hechos": ["Yo soy la rosa de Sarón", "Mi amado es mío, y yo suya", "No despertar el amor antes de tiempo"]
+    },
+    {
+      "titulo": "La boda",
+      "capitulos": "3 al 5",
+      "parrafos": [
+        "Llega el cortejo de Salomón, con su carroza y sus valientes, el día de su boda.",
+        "El esposo describe la belleza de su esposa de pies a cabeza y la llama \"huerto cerrado\". Ella lo invita a entrar a su huerto, y el poema celebra su unión."
+      ],
+      "hechos": ["El cortejo de la boda", "Huerto cerrado", "La unión de los esposos"]
+    },
+    {
+      "titulo": "Distancia y reencuentro",
+      "capitulos": "5 al 8",
+      "parrafos": [
+        "Él llama a la puerta de noche, pero ella tarda en abrir. Cuando lo hace, él ya se fue. Lo busca angustiada y los guardas la maltratan.",
+        "Las hijas de Jerusalén le preguntan qué tiene de especial su amado, y ella lo describe con admiración. Luego se reencuentran, y él vuelve a alabar su belleza.",
+        "Su amor crece y madura. Ella desea estar siempre con él."
+      ],
+      "hechos": ["Ella tarda en abrir", "Lo busca por la ciudad", "El reencuentro"]
+    },
+    {
+      "titulo": "La fuerza del amor",
+      "capitulos": "8",
+      "parrafos": [
+        "La esposa pide: \"Ponme como un sello sobre tu corazón\", porque el amor es fuerte como la muerte. Sus brasas son llama de Jehová.",
+        "Las muchas aguas no pueden apagarlo, y no se compra con todas las riquezas. El poema termina con los esposos llamándose el uno al otro."
+      ],
+      "hechos": ["Ponme como un sello", "Fuerte como la muerte", "No lo apagan las muchas aguas"]
+    }
+  ],
+  "cierre": "Cantares cierra los libros poéticos. Desde Isaías comienzan los libros de los profetas.",
+  "temas": [
+    { "nombre": "El amor en el matrimonio", "descripcion": "La atracción y el amor entre esposos son buenos y vienen de Dios.", "donde": "Todo el libro" },
+    { "nombre": "El tiempo del amor", "descripcion": "No hay que despertar el amor antes de tiempo.", "donde": "Caps. 2, 3, 8" },
+    { "nombre": "Pertenencia mutua", "descripcion": "Los esposos se entregan el uno al otro por completo.", "donde": "Caps. 2, 6" },
+    { "nombre": "La fuerza del amor", "descripcion": "El amor verdadero es fiel y no se puede comprar.", "donde": "Cap. 8" },
+    { "nombre": "Cristo y la iglesia", "descripcion": "Muchos lo ven como imagen del amor de Cristo por su pueblo.", "donde": "Todo el libro" }
+  ],
+  "personajes": [
+    { "nombre": "La sulamita", "tipo": "principal", "quien": "La esposa", "hizo": "Expresa su amor y su deseo, busca a su amado y celebra la unión.", "tambien": [] },
+    { "nombre": "El amado", "tipo": "principal", "quien": "El esposo, identificado con Salomón", "hizo": "Alaba la belleza de su esposa y la ama con fidelidad.", "tambien": ["1 Reyes"] },
+    { "nombre": "Las hijas de Jerusalén", "tipo": "secundario", "quien": "Coro de mujeres", "hizo": "Dialogan con la esposa y preguntan por su amado." },
+    { "nombre": "Los hermanos de la esposa", "tipo": "secundario", "quien": "Familia de la sulamita", "hizo": "La pusieron a cuidar las viñas y la protegían." }
+  ]
+}

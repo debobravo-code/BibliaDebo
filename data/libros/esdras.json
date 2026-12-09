@@ -1,0 +1,69 @@
+{
+  "id": "esdras",
+  "nombre": "Esdras",
+  "autor": "Esdras",
+  "capitulos": 10,
+  "abarca": "El regreso del exilio, la reconstrucción del templo y la llegada de Esdras",
+  "versiculo": { "texto": "Porque Esdras había preparado su corazón para inquirir la ley de Jehová y para cumplirla, y para enseñar en Israel sus estatutos y decretos.", "cita": "Esdras 7:10" },
+  "introduccion": [
+    "Esdras cuenta cómo los judíos vuelven de Babilonia a Jerusalén después de setenta años de exilio, tal como Dios lo había prometido.",
+    "Tiene dos partes: el primer regreso, dirigido por Zorobabel, para reconstruir el templo; y unos sesenta años después, la llegada de Esdras para enseñar la ley.",
+    "Muestra que Dios mueve incluso el corazón de reyes paganos para cumplir sus planes."
+  ],
+  "partes": [
+    {
+      "titulo": "El primer regreso",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Ciro, rey de Persia, proclama que los judíos pueden volver a Jerusalén para reconstruir el templo. Les devuelve los utensilios de oro y plata que Nabucodonosor se había llevado.",
+        "Cerca de 50.000 personas regresan bajo el liderazgo de Zorobabel, descendiente de David, y el sacerdote Jesúa. El libro registra las familias que volvieron."
+      ],
+      "hechos": ["El decreto de Ciro", "Se devuelven los utensilios", "Regresan unas 50.000 personas"]
+    },
+    {
+      "titulo": "La reconstrucción del templo",
+      "capitulos": "3 al 6",
+      "parrafos": [
+        "Primero levantan el altar y vuelven a ofrecer sacrificios. Luego ponen los cimientos del templo. Los jóvenes gritan de alegría, y los ancianos que conocieron el primer templo lloran.",
+        "Los pueblos vecinos ofrecen ayuda, pero al ser rechazados se oponen a la obra: desaniman, sobornan y escriben al rey de Persia. La construcción se detiene por unos quince años.",
+        "Los profetas Hageo y Zacarías animan al pueblo a retomar el trabajo. El rey Darío confirma el decreto de Ciro y ordena apoyarlos. El templo se termina, se dedica con gozo y se celebra la Pascua."
+      ],
+      "hechos": ["El altar reconstruido", "Los cimientos del templo", "Oposición y obra detenida", "Hageo y Zacarías animan", "El templo terminado"]
+    },
+    {
+      "titulo": "La llegada de Esdras",
+      "capitulos": "7 al 8",
+      "parrafos": [
+        "Décadas después, Esdras, sacerdote y escriba experto en la ley, viaja desde Babilonia con permiso del rey Artajerjes. El rey le da recursos y autoridad para enseñar la ley.",
+        "Antes del viaje, Esdras proclama un ayuno junto al río Ahava. Le da vergüenza pedir escolta al rey después de haber dicho que Dios protege a los suyos. Llegan sanos y salvos con los tesoros del templo."
+      ],
+      "hechos": ["Esdras viaja a Jerusalén", "El ayuno junto al río Ahava", "Llegada segura"]
+    },
+    {
+      "titulo": "El pecado de los matrimonios mixtos",
+      "capitulos": "9 al 10",
+      "parrafos": [
+        "Esdras se entera de que muchos, incluidos líderes y sacerdotes, se han casado con mujeres de pueblos idólatras. Rasga sus vestidos y ora confesando el pecado del pueblo como si fuera propio.",
+        "El pueblo llora con él y decide corregir la situación. Se hace una lista de los que se habían casado con extranjeras y se separan de ellas para mantenerse fieles a Dios."
+      ],
+      "hechos": ["La oración de confesión de Esdras", "El pueblo se arrepiente"]
+    }
+  ],
+  "cierre": "Esdras termina con un pueblo que vuelve a tomar en serio la ley de Dios. Nehemías continúa la historia con la reconstrucción de los muros de Jerusalén.",
+  "temas": [
+    { "nombre": "Dios cumple sus promesas", "descripcion": "Después de setenta años, Dios trae a su pueblo de vuelta, como anunció Jeremías.", "donde": "Cap. 1" },
+    { "nombre": "Dios mueve a los reyes", "descripcion": "Ciro, Darío y Artajerjes ayudan al pueblo de Dios.", "donde": "Caps. 1, 6, 7" },
+    { "nombre": "Perseverar ante la oposición", "descripcion": "La obra se detiene, pero Dios usa a sus profetas para retomarla.", "donde": "Caps. 4–6" },
+    { "nombre": "La Palabra de Dios", "descripcion": "Esdras se dedica a estudiar, practicar y enseñar la ley.", "donde": "Cap. 7" },
+    { "nombre": "Santidad", "descripcion": "El pueblo debe mantenerse apartado de la idolatría.", "donde": "Caps. 9–10" }
+  ],
+  "personajes": [
+    { "nombre": "Esdras", "tipo": "principal", "quien": "Sacerdote y escriba", "hizo": "Llevó un grupo a Jerusalén, enseñó la ley y llamó al pueblo al arrepentimiento.", "tambien": ["Nehemías"] },
+    { "nombre": "Zorobabel", "tipo": "principal", "quien": "Líder del primer regreso, descendiente de David", "hizo": "Dirigió la reconstrucción del altar y del templo.", "tambien": ["Hageo", "Zacarías", "Mateo"] },
+    { "nombre": "Ciro", "tipo": "principal", "quien": "Rey de Persia", "hizo": "Permitió el regreso de los judíos y devolvió los utensilios del templo.", "tambien": ["2 Crónicas", "Isaías", "Daniel"] },
+    { "nombre": "Jesúa", "tipo": "secundario", "quien": "Sumo sacerdote", "hizo": "Trabajó junto a Zorobabel en la reconstrucción." },
+    { "nombre": "Hageo y Zacarías", "tipo": "secundario", "quien": "Profetas", "hizo": "Animaron al pueblo a terminar el templo." },
+    { "nombre": "Darío", "tipo": "secundario", "quien": "Rey de Persia", "hizo": "Confirmó el decreto de Ciro y apoyó la obra." },
+    { "nombre": "Artajerjes", "tipo": "secundario", "quien": "Rey de Persia", "hizo": "Envió a Esdras con recursos y autoridad." }
+  ]
+}

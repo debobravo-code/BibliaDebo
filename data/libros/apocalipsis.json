@@ -1,0 +1,117 @@
+{
+  "id": "apocalipsis",
+  "nombre": "Apocalipsis",
+  "autor": "Juan, apóstol",
+  "capitulos": 22,
+  "abarca": "La revelación de Jesucristo sobre la victoria final de Dios y la nueva creación",
+  "versiculo": { "texto": "Enjugará Dios toda lágrima de los ojos de ellos; y ya no habrá muerte, ni habrá más llanto, ni clamor, ni dolor; porque las primeras cosas pasaron.", "cita": "Apocalipsis 21:4" },
+  "introduccion": [
+    "Apocalipsis significa \"revelación\". Juan, desterrado en la isla de Patmos por predicar, recibe visiones de Jesucristo sobre lo que sucederá.",
+    "Está escrito con muchos símbolos: números, colores, bestias y ángeles. Su mensaje principal es claro: aunque el mal parezca fuerte, Jesús, el Cordero, vencerá y hará nuevas todas las cosas.",
+    "Fue escrito para animar a iglesias perseguidas a ser fieles hasta el final. Es el último libro de la Biblia y cierra la historia que comenzó en Génesis."
+  ],
+  "partes": [
+    {
+      "titulo": "La visión de Cristo",
+      "capitulos": "1",
+      "parrafos": [
+        "En el día del Señor, Juan escucha una gran voz y ve a uno como Hijo de Hombre entre siete candeleros de oro: ojos como llama de fuego, rostro como el sol y una espada de dos filos saliendo de su boca.",
+        "Juan cae como muerto, pero Jesús le dice: \"No temas; yo soy el primero y el último; y el que vivo, y estuve muerto; mas he aquí que vivo por los siglos\". Le ordena escribir lo que ve."
+      ],
+      "hechos": ["Juan en Patmos", "El Hijo del Hombre glorificado", "El Alfa y la Omega"]
+    },
+    {
+      "titulo": "Cartas a las siete iglesias",
+      "capitulos": "2 al 3",
+      "parrafos": [
+        "Jesús envía mensajes a siete iglesias de Asia. A Éfeso le reprocha haber dejado su primer amor. A Esmirna le dice: \"Sé fiel hasta la muerte, y yo te daré la corona de la vida\".",
+        "A Pérgamo y Tiatira las corrige por tolerar falsas enseñanzas e inmoralidad. A Sardis le dice que tiene nombre de que vive pero está muerta.",
+        "A Filadelfia le promete una puerta abierta que nadie puede cerrar. A Laodicea la reprende por ser tibia, y le dice: \"He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él\"."
+      ],
+      "hechos": ["Éfeso y el primer amor", "Fiel hasta la muerte", "La puerta abierta", "Laodicea, la iglesia tibia", "Estoy a la puerta y llamo"]
+    },
+    {
+      "titulo": "El trono y los siete sellos",
+      "capitulos": "4 al 7",
+      "parrafos": [
+        "Juan es llevado al cielo y ve un trono rodeado por un arcoíris, veinticuatro ancianos y cuatro seres vivientes que dicen día y noche: \"Santo, santo, santo es el Señor Dios Todopoderoso\".",
+        "Nadie es digno de abrir un libro sellado con siete sellos, hasta que aparece el Cordero que fue inmolado. Todo el cielo canta que es digno, porque con su sangre redimió a personas de todo linaje, lengua, pueblo y nación.",
+        "Al abrir los sellos salen cuatro jinetes que traen conquista, guerra, hambre y muerte. Aparecen los mártires y hay grandes señales en el cielo.",
+        "Se sella a 144.000 siervos de Dios, y Juan ve una gran multitud que nadie puede contar, vestida de blanco, que alaba a Dios y al Cordero."
+      ],
+      "hechos": ["El trono de Dios", "El Cordero es digno", "Los cuatro jinetes", "La gran multitud vestida de blanco"]
+    },
+    {
+      "titulo": "Las siete trompetas",
+      "capitulos": "8 al 11",
+      "parrafos": [
+        "Siete ángeles tocan trompetas, y cada una trae juicios sobre la tierra, el mar, los ríos y el cielo. Aun así, los hombres no se arrepienten.",
+        "Juan come un librito dulce en la boca y amargo en el vientre. Dos testigos profetizan, son muertos y luego resucitan.",
+        "Al sonar la séptima trompeta, voces en el cielo anuncian: \"Los reinos del mundo han venido a ser de nuestro Señor y de su Cristo; y él reinará por los siglos de los siglos\"."
+      ],
+      "hechos": ["Las siete trompetas", "El librito", "Los dos testigos", "El reino es de nuestro Señor"]
+    },
+    {
+      "titulo": "El gran conflicto",
+      "capitulos": "12 al 14",
+      "parrafos": [
+        "Una mujer da a luz un hijo varón, y un gran dragón, Satanás, intenta devorarlo. Hay guerra en el cielo, y Miguel y sus ángeles echan al dragón a la tierra. Los creyentes lo vencen por la sangre del Cordero y la palabra de su testimonio.",
+        "Sube del mar una bestia que blasfema contra Dios y persigue a los santos. Otra bestia, de la tierra, engaña a la gente y obliga a todos a llevar una marca, el número 666.",
+        "Juan ve al Cordero en el monte Sion con los suyos. Ángeles anuncian el evangelio eterno y la caída de Babilonia."
+      ],
+      "hechos": ["La mujer y el dragón", "Miguel vence al dragón", "Las dos bestias", "El número 666", "El evangelio eterno"]
+    },
+    {
+      "titulo": "Las siete copas y la caída de Babilonia",
+      "capitulos": "15 al 18",
+      "parrafos": [
+        "Los vencedores cantan el cántico de Moisés y del Cordero. Siete ángeles derraman siete copas de la ira de Dios sobre la tierra.",
+        "Babilonia, la gran ciudad que representa el sistema del mundo opuesto a Dios, aparece como una ramera rica y ebria de la sangre de los santos.",
+        "Babilonia cae en una hora. Los reyes y mercaderes de la tierra lloran por ella, pero el cielo se alegra."
+      ],
+      "hechos": ["El cántico de Moisés y del Cordero", "Las siete copas", "La gran ramera", "Cae Babilonia"]
+    },
+    {
+      "titulo": "La victoria final",
+      "capitulos": "19 al 20",
+      "parrafos": [
+        "En el cielo se celebra con aleluyas: han llegado las bodas del Cordero. Se abre el cielo y aparece un jinete en un caballo blanco, llamado Fiel y Verdadero, Rey de reyes y Señor de señores.",
+        "La bestia y el falso profeta son vencidos y lanzados al lago de fuego. Satanás es atado por mil años, y los fieles reinan con Cristo.",
+        "Después Satanás es soltado, engaña a las naciones y es derrotado para siempre. Ante un gran trono blanco, los muertos son juzgados según sus obras, y la muerte misma es lanzada al lago de fuego."
+      ],
+      "hechos": ["Las bodas del Cordero", "Rey de reyes y Señor de señores", "Satanás atado mil años", "El juicio del gran trono blanco"]
+    },
+    {
+      "titulo": "Cielo nuevo y tierra nueva",
+      "capitulos": "21 al 22",
+      "parrafos": [
+        "Juan ve un cielo nuevo y una tierra nueva, y la nueva Jerusalén descendiendo del cielo como una novia. Una voz dice: \"He aquí el tabernáculo de Dios con los hombres\". Dios enjugará toda lágrima y ya no habrá muerte ni dolor.",
+        "La ciudad es de oro y piedras preciosas, con puertas de perla. No necesita sol ni luna, porque la gloria de Dios la ilumina y el Cordero es su lumbrera.",
+        "Un río de agua de vida sale del trono, y el árbol de la vida da fruto cada mes. Ya no habrá maldición, y los siervos de Dios verán su rostro.",
+        "Jesús promete: \"Ciertamente vengo en breve\". Y Juan responde: \"Amén; sí, ven, Señor Jesús\"."
+      ],
+      "hechos": ["La nueva Jerusalén", "Dios enjugará toda lágrima", "El río de agua de vida", "El árbol de la vida", "Ven, Señor Jesús"]
+    }
+  ],
+  "cierre": "Apocalipsis cierra la Biblia donde empezó: en un jardín con el árbol de la vida, pero ahora con Dios viviendo para siempre con su pueblo.",
+  "temas": [
+    { "nombre": "Jesús vence", "descripcion": "El Cordero que fue inmolado es el Rey que triunfa sobre todo mal.", "donde": "Caps. 5, 19" },
+    { "nombre": "Fidelidad en la persecución", "descripcion": "Ser fiel hasta la muerte trae la corona de la vida.", "donde": "Caps. 2–3, 12" },
+    { "nombre": "Adoración", "descripcion": "Todo el cielo adora a Dios y al Cordero.", "donde": "Caps. 4–5, 19" },
+    { "nombre": "El juicio de Dios", "descripcion": "Dios juzgará el mal y hará justicia.", "donde": "Caps. 6–20" },
+    { "nombre": "La nueva creación", "descripcion": "Dios hará nuevas todas las cosas y vivirá con su pueblo.", "donde": "Caps. 21–22" },
+    { "nombre": "La segunda venida", "descripcion": "Jesús vendrá pronto.", "donde": "Caps. 1, 19, 22" }
+  ],
+  "personajes": [
+    { "nombre": "Jesucristo, el Cordero", "tipo": "principal", "quien": "El Hijo de Dios, Rey de reyes", "hizo": "Abre los sellos, vence al mal, celebra sus bodas y reina para siempre.", "tambien": ["Juan", "Hebreos"] },
+    { "nombre": "Juan", "tipo": "principal", "quien": "Apóstol desterrado en Patmos", "hizo": "Recibió y escribió las visiones.", "tambien": ["Juan", "1 Juan"] },
+    { "nombre": "El dragón (Satanás)", "tipo": "principal", "quien": "La serpiente antigua", "hizo": "Persigue al pueblo de Dios y es derrotado para siempre.", "tambien": ["Génesis", "Job"] },
+    { "nombre": "La bestia y el falso profeta", "tipo": "principal", "quien": "Poderes al servicio del dragón", "hizo": "Engañan y persiguen, y son lanzados al lago de fuego.", "tambien": ["Daniel"] },
+    { "nombre": "Miguel", "tipo": "secundario", "quien": "Arcángel", "hizo": "Pelea contra el dragón y lo echa del cielo." },
+    { "nombre": "Los veinticuatro ancianos", "tipo": "secundario", "quien": "Adoradores ante el trono", "hizo": "Se postran y adoran a Dios y al Cordero." },
+    { "nombre": "Los cuatro seres vivientes", "tipo": "secundario", "quien": "Criaturas junto al trono", "hizo": "Proclaman día y noche la santidad de Dios." },
+    { "nombre": "Los dos testigos", "tipo": "secundario", "quien": "Profetas de Dios", "hizo": "Profetizan, mueren y resucitan." },
+    { "nombre": "Babilonia, la gran ramera", "tipo": "secundario", "quien": "Símbolo del mundo opuesto a Dios", "hizo": "Persigue a los santos y cae de repente." },
+    { "nombre": "La esposa del Cordero", "tipo": "secundario", "quien": "La iglesia y la nueva Jerusalén", "hizo": "Se prepara para las bodas con Cristo." }
+  ]
+}

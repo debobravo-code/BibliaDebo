@@ -1,0 +1,95 @@
+{
+  "id": "hechos",
+  "nombre": "Hechos",
+  "autor": "Lucas",
+  "capitulos": 28,
+  "abarca": "Unos 30 años de la iglesia, desde la ascensión de Jesús hasta Pablo preso en Roma",
+  "versiculo": { "texto": "pero recibiréis poder, cuando haya venido sobre vosotros el Espíritu Santo, y me seréis testigos en Jerusalén, en toda Judea, en Samaria, y hasta lo último de la tierra.", "cita": "Hechos 1:8" },
+  "introduccion": [
+    "Hechos de los Apóstoles es la continuación del evangelio de Lucas. Cuenta cómo el evangelio se extendió desde Jerusalén hasta Roma por el poder del Espíritu Santo.",
+    "La primera mitad se centra en Pedro y la iglesia en Jerusalén. La segunda, en Pablo y sus viajes misioneros por el mundo griego y romano.",
+    "Muestra el nacimiento de la iglesia, su vida en comunidad, sus milagros, persecuciones y la entrada de los no judíos al pueblo de Dios."
+  ],
+  "partes": [
+    {
+      "titulo": "La ascensión y Pentecostés",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Jesús resucitado se aparece durante cuarenta días y promete el Espíritu Santo. Asciende al cielo, y dos ángeles anuncian que volverá de la misma manera. Matías es elegido para reemplazar a Judas.",
+        "En el día de Pentecostés, mientras los discípulos están reunidos, viene un estruendo como de viento y lenguas de fuego se posan sobre ellos. Son llenos del Espíritu Santo y hablan en otras lenguas.",
+        "Pedro predica que Jesús, a quien crucificaron, resucitó y es Señor y Cristo. Unas tres mil personas se arrepienten y se bautizan. La iglesia persevera en la enseñanza, la comunión, el partimiento del pan y la oración, y comparte sus bienes."
+      ],
+      "hechos": ["La ascensión", "Lenguas de fuego", "El sermón de Pedro", "Tres mil convertidos", "La primera iglesia"]
+    },
+    {
+      "titulo": "La iglesia en Jerusalén",
+      "capitulos": "3 al 7",
+      "parrafos": [
+        "Pedro y Juan sanan a un cojo en la puerta del templo llamada la Hermosa: \"No tengo plata ni oro, pero lo que tengo te doy\". Son arrestados y declaran que no hay otro nombre en que podamos ser salvos.",
+        "Ananías y Safira mienten sobre una ofrenda y mueren. Los apóstoles son azotados, pero salen gozosos de haber sufrido por el nombre de Jesús.",
+        "Se eligen siete hombres para atender a las viudas, entre ellos Esteban. Esteban es acusado ante el concilio, repasa la historia de Israel y ve a Jesús a la diestra de Dios. Lo apedrean mientras pide perdón por sus asesinos. Un joven llamado Saulo cuida las ropas."
+      ],
+      "hechos": ["El cojo de la puerta la Hermosa", "Ananías y Safira", "Los siete diáconos", "Esteban, primer mártir"]
+    },
+    {
+      "titulo": "El evangelio se extiende",
+      "capitulos": "8 al 12",
+      "parrafos": [
+        "Una gran persecución dispersa a los creyentes. Felipe predica en Samaria y luego explica Isaías 53 a un funcionario etíope, que se bautiza.",
+        "Saulo va a Damasco a arrestar cristianos. En el camino, una luz del cielo lo derriba y Jesús le pregunta: \"Saulo, Saulo, ¿por qué me persigues?\". Queda ciego tres días hasta que Ananías ora por él. Saulo se convierte y empieza a predicar a Jesús.",
+        "Pedro resucita a Dorcas. Por una visión de un lienzo con animales, entiende que Dios no hace acepción de personas. Predica en casa del centurión Cornelio, y el Espíritu Santo cae sobre estos no judíos.",
+        "En Antioquía, a los discípulos se les llama cristianos por primera vez. Herodes mata a Jacobo y encarcela a Pedro, pero un ángel lo libera mientras la iglesia ora."
+      ],
+      "hechos": ["Felipe y el etíope", "La conversión de Saulo", "Pedro y Cornelio", "Cristianos en Antioquía", "Pedro liberado por un ángel"]
+    },
+    {
+      "titulo": "Los viajes de Pablo",
+      "capitulos": "13 al 21:16",
+      "parrafos": [
+        "La iglesia de Antioquía envía a Bernabé y Saulo, ahora llamado Pablo, en su primer viaje misionero por Chipre y Asia Menor. En Listra, Pablo es apedreado y dado por muerto, pero se levanta y sigue.",
+        "En el concilio de Jerusalén se decide que los no judíos se salvan por gracia, sin tener que circuncidarse.",
+        "En el segundo viaje, con Silas y Timoteo, llegan a Europa. En Filipos se convierte Lidia. Pablo y Silas son azotados y encarcelados, cantan a medianoche, un terremoto abre las puertas y el carcelero pregunta qué debe hacer para ser salvo: \"Cree en el Señor Jesucristo, y serás salvo, tú y tu casa\". Pablo predica en Tesalónica, Berea, Atenas y Corinto.",
+        "En el tercer viaje pasa casi tres años en Éfeso, donde se queman libros de magia y hay un alboroto por la diosa Diana. Se despide de los ancianos de Éfeso entre lágrimas y viaja a Jerusalén sabiendo que le esperan prisiones."
+      ],
+      "hechos": ["Primer viaje con Bernabé", "El concilio de Jerusalén", "Lidia y el carcelero de Filipos", "Pablo en Atenas", "Tres años en Éfeso"]
+    },
+    {
+      "titulo": "Pablo preso camino a Roma",
+      "capitulos": "21:17 al 28",
+      "parrafos": [
+        "En el templo de Jerusalén, una multitud ataca a Pablo y los soldados romanos lo arrestan. Pablo cuenta su conversión ante el pueblo y luego ante el concilio. Al descubrirse un plan para matarlo, es llevado a Cesarea.",
+        "Pasa dos años preso ante el gobernador Félix, que esperaba dinero. Ante Festo, apela al César. También presenta su testimonio al rey Agripa, que dice: \"Por poco me persuades a ser cristiano\".",
+        "En el viaje a Roma hay una gran tormenta y el barco naufraga, pero todos se salvan, como Dios le había prometido a Pablo. En la isla de Malta lo muerde una víbora y no sufre daño.",
+        "En Roma, Pablo vive dos años en una casa alquilada, bajo guardia, recibiendo a todos y predicando el reino de Dios con libertad."
+      ],
+      "hechos": ["Pablo arrestado en el templo", "Ante Félix, Festo y Agripa", "Apela al César", "El naufragio", "Pablo predica en Roma"]
+    }
+  ],
+  "cierre": "Hechos termina con el evangelio llegando al centro del imperio. Las cartas de Pablo, comenzando con Romanos, muestran lo que enseñaba a las iglesias.",
+  "temas": [
+    { "nombre": "El Espíritu Santo", "descripcion": "Da poder a la iglesia para ser testigo.", "donde": "Caps. 1–2, 10" },
+    { "nombre": "La iglesia", "descripcion": "Una comunidad que ora, comparte y enseña.", "donde": "Caps. 2, 4" },
+    { "nombre": "El evangelio para todos", "descripcion": "Samaritanos, etíopes y romanos reciben el mensaje.", "donde": "Caps. 8, 10, 15" },
+    { "nombre": "Valentía en la persecución", "descripcion": "Los creyentes predican aunque los encarcelen o los maten.", "donde": "Caps. 4–7, 16" },
+    { "nombre": "La misión", "descripcion": "El evangelio avanza desde Jerusalén hasta Roma.", "donde": "Caps. 13–28" },
+    { "nombre": "Salvación por gracia", "descripcion": "Los no judíos se salvan por fe, sin cumplir la ley de Moisés.", "donde": "Cap. 15" }
+  ],
+  "personajes": [
+    { "nombre": "Pedro", "tipo": "principal", "quien": "Apóstol y líder en Jerusalén", "hizo": "Predicó en Pentecostés, sanó al cojo y abrió la puerta a los no judíos con Cornelio.", "tambien": ["Mateo", "Juan", "Gálatas", "1 Pedro", "2 Pedro"] },
+    { "nombre": "Pablo (Saulo)", "tipo": "principal", "quien": "Fariseo convertido, apóstol a los gentiles", "hizo": "Persiguió a la iglesia, se convirtió camino a Damasco y fundó iglesias en tres viajes misioneros.", "tambien": ["Romanos", "1 Corintios", "Gálatas", "Filipenses", "2 Timoteo"] },
+    { "nombre": "Esteban", "tipo": "principal", "quien": "Uno de los siete diáconos", "hizo": "Predicó con valentía y fue el primer mártir cristiano.", "tambien": [] },
+    { "nombre": "Bernabé", "tipo": "principal", "quien": "\"Hijo de consolación\"", "hizo": "Apoyó a Pablo y lo acompañó en su primer viaje.", "tambien": ["Gálatas", "Colosenses"] },
+    { "nombre": "Felipe", "tipo": "principal", "quien": "Diácono y evangelista", "hizo": "Predicó en Samaria y bautizó al funcionario etíope.", "tambien": [] },
+    { "nombre": "Silas", "tipo": "secundario", "quien": "Compañero de Pablo", "hizo": "Cantó con Pablo en la cárcel de Filipos." },
+    { "nombre": "Timoteo", "tipo": "secundario", "quien": "Joven discípulo", "hizo": "Se unió a Pablo en su segundo viaje." },
+    { "nombre": "Cornelio", "tipo": "secundario", "quien": "Centurión romano", "hizo": "Fue de los primeros no judíos en recibir el Espíritu Santo." },
+    { "nombre": "Lidia", "tipo": "secundario", "quien": "Vendedora de púrpura", "hizo": "Primera convertida en Europa, abrió su casa a los misioneros." },
+    { "nombre": "Ananías y Safira", "tipo": "secundario", "quien": "Matrimonio de la iglesia", "hizo": "Mintieron sobre su ofrenda y murieron." },
+    { "nombre": "Ananías de Damasco", "tipo": "secundario", "quien": "Discípulo", "hizo": "Oró por Saulo para que recobrara la vista." },
+    { "nombre": "Priscila y Aquila", "tipo": "secundario", "quien": "Matrimonio fabricante de tiendas", "hizo": "Trabajaron con Pablo y enseñaron a Apolos." },
+    { "nombre": "Matías", "tipo": "secundario", "quien": "Discípulo", "hizo": "Fue elegido apóstol en lugar de Judas." },
+    { "nombre": "Dorcas", "tipo": "secundario", "quien": "Discípula de Jope", "hizo": "Era conocida por sus buenas obras y fue resucitada por Pedro." },
+    { "nombre": "El rey Agripa", "tipo": "secundario", "quien": "Rey judío", "hizo": "Escuchó el testimonio de Pablo y casi fue persuadido." },
+    { "nombre": "Félix y Festo", "tipo": "secundario", "quien": "Gobernadores romanos", "hizo": "Tuvieron a Pablo preso en Cesarea." }
+  ]
+}

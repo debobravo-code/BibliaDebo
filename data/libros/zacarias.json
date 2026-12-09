@@ -1,0 +1,70 @@
+{
+  "id": "zacarias",
+  "nombre": "Zacarías",
+  "autor": "Zacarías",
+  "capitulos": 14,
+  "abarca": "Visiones y profecías después del exilio, con muchas promesas sobre el Mesías",
+  "versiculo": { "texto": "No con ejército, ni con fuerza, sino con mi Espíritu, ha dicho Jehová de los ejércitos.", "cita": "Zacarías 4:6" },
+  "introduccion": [
+    "Zacarías profetizó al mismo tiempo que Hageo, para animar a los que habían vuelto del exilio a terminar el templo.",
+    "La primera parte contiene ocho visiones nocturnas llenas de símbolos. La segunda mira hacia el futuro y anuncia la venida del Rey.",
+    "Después de Isaías, es el profeta que más detalles da sobre el Mesías: su entrada en un asno, las treinta piezas de plata y el que fue traspasado."
+  ],
+  "partes": [
+    {
+      "titulo": "Volveos a mí",
+      "capitulos": "1:1 al 1:6",
+      "parrafos": [
+        "Zacarías comienza con un llamado: \"Volveos a mí, y yo me volveré a vosotros\". Les recuerda que sus padres no escucharon a los profetas y sufrieron las consecuencias."
+      ],
+      "hechos": ["Volveos a mí"]
+    },
+    {
+      "titulo": "Las ocho visiones nocturnas",
+      "capitulos": "1:7 al 6",
+      "parrafos": [
+        "En una noche Zacarías ve: jinetes que recorren la tierra; cuatro cuernos que dispersaron a Judá; un hombre midiendo Jerusalén, que no tendrá muros porque Dios será su muro de fuego.",
+        "Ve al sumo sacerdote Josué con vestiduras sucias, acusado por Satanás. Dios reprende a Satanás y viste a Josué de ropas limpias, como señal de que quita el pecado. Anuncia a su siervo, el Renuevo.",
+        "Ve un candelabro de oro alimentado por dos olivos: Zorobabel terminará el templo, no con fuerza humana sino con el Espíritu de Dios.",
+        "Ve también un rollo que vuela, una mujer dentro de un recipiente que representa la maldad, y cuatro carros que salen por la tierra. Luego se corona a Josué como señal del Renuevo, que será rey y sacerdote."
+      ],
+      "hechos": ["Jinetes y cuernos", "Jerusalén sin muros", "Josué vestido de nuevo", "El candelabro y los olivos", "No con ejército ni con fuerza"]
+    },
+    {
+      "titulo": "Ayuno y obediencia",
+      "capitulos": "7 al 8",
+      "parrafos": [
+        "Preguntan si deben seguir ayunando por la destrucción del templo. Dios responde que lo importante es juzgar con verdad, mostrar misericordia y no oprimir a la viuda, al huérfano ni al pobre.",
+        "Promete que Jerusalén volverá a llenarse de ancianos sentados en las calles y de niños jugando, y que gente de todas las naciones buscará a Dios allí."
+      ],
+      "hechos": ["El ayuno verdadero", "Ancianos y niños en Jerusalén", "Las naciones buscarán a Dios"]
+    },
+    {
+      "titulo": "El Rey que viene",
+      "capitulos": "9 al 14",
+      "parrafos": [
+        "\"Alégrate mucho, hija de Sion… he aquí tu rey vendrá a ti, justo y salvador, humilde, y cabalgando sobre un asno\". Jesús lo cumplió al entrar en Jerusalén.",
+        "Zacarías actúa como pastor del pueblo, pero lo rechazan y le pagan treinta piezas de plata, que se echan al alfarero en la casa de Dios. Es el mismo precio por el que Judas traicionó a Jesús.",
+        "Dios anuncia que derramará espíritu de gracia y oración, y que mirarán al que traspasaron y llorarán por él. Habrá un manantial abierto para limpiar el pecado. \"Hiere al pastor, y serán dispersadas las ovejas\".",
+        "Al final, Dios mismo pondrá sus pies sobre el monte de los Olivos, y Jehová será rey sobre toda la tierra."
+      ],
+      "hechos": ["El rey sobre un asno", "Treinta piezas de plata", "Mirarán al que traspasaron", "Hiere al pastor", "Jehová rey sobre toda la tierra"]
+    }
+  ],
+  "cierre": "Zacarías termina con el reinado universal de Dios. Le sigue Malaquías, el último libro del Antiguo Testamento.",
+  "temas": [
+    { "nombre": "Por el Espíritu de Dios", "descripcion": "La obra de Dios se cumple con su poder, no con la fuerza humana.", "donde": "Cap. 4" },
+    { "nombre": "El Mesías", "descripcion": "Rey humilde, pastor rechazado y traspasado. Se cumple en Jesús.", "donde": "Caps. 9, 11–13" },
+    { "nombre": "Perdón y limpieza", "descripcion": "Dios quita las vestiduras sucias del pecado.", "donde": "Caps. 3, 13" },
+    { "nombre": "Justicia práctica", "descripcion": "Dios prefiere la misericordia al ayuno ritual.", "donde": "Cap. 7" },
+    { "nombre": "El reino futuro", "descripcion": "Dios reinará sobre toda la tierra.", "donde": "Cap. 14" }
+  ],
+  "personajes": [
+    { "nombre": "Zacarías", "tipo": "principal", "quien": "Profeta y sacerdote después del exilio", "hizo": "Recibió visiones y anunció la venida del Rey Mesías.", "tambien": ["Esdras", "Mateo"] },
+    { "nombre": "Josué", "tipo": "principal", "quien": "Sumo sacerdote", "hizo": "Fue limpiado de sus vestiduras sucias y coronado como señal del Renuevo.", "tambien": ["Hageo"] },
+    { "nombre": "Zorobabel", "tipo": "principal", "quien": "Gobernador de Judá", "hizo": "Terminaría el templo por el Espíritu de Dios.", "tambien": ["Esdras", "Hageo"] },
+    { "nombre": "El Renuevo", "tipo": "secundario", "quien": "Título del Mesías", "hizo": "Será rey y sacerdote y edificará el templo de Jehová." },
+    { "nombre": "Satanás", "tipo": "secundario", "quien": "El acusador", "hizo": "Acusó a Josué y fue reprendido por Dios." },
+    { "nombre": "El ángel que hablaba", "tipo": "secundario", "quien": "Mensajero de Dios", "hizo": "Explicó a Zacarías el significado de sus visiones." }
+  ]
+}

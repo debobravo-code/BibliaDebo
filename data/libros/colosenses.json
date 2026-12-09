@@ -1,0 +1,62 @@
+{
+  "id": "colosenses",
+  "nombre": "Colosenses",
+  "autor": "Pablo",
+  "capitulos": 4,
+  "abarca": "Una carta sobre la supremacía de Cristo frente a falsas enseñanzas",
+  "versiculo": { "texto": "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres.", "cita": "Colosenses 3:23" },
+  "introduccion": [
+    "Pablo escribió a la iglesia de Colosas, que no había fundado él sino su colaborador Epafras. Lo hizo desde la cárcel.",
+    "Algunos maestros enseñaban una mezcla de filosofías, reglas sobre comidas y fiestas, y adoración a ángeles, como si Cristo no fuera suficiente.",
+    "Pablo responde mostrando que Cristo es supremo sobre todo y que en Él estamos completos."
+  ],
+  "partes": [
+    {
+      "titulo": "La grandeza de Cristo",
+      "capitulos": "1",
+      "parrafos": [
+        "Pablo da gracias por la fe de los colosenses y ora para que conozcan la voluntad de Dios y lleven fruto.",
+        "Presenta a Cristo: es la imagen del Dios invisible. En Él fueron creadas todas las cosas, en el cielo y en la tierra, y todas subsisten en Él. Es la cabeza de la iglesia y el primero en resucitar.",
+        "Por medio de la sangre de su cruz, Dios reconcilió todas las cosas consigo. Pablo se alegra de sufrir por la iglesia y anuncia el misterio: \"Cristo en vosotros, la esperanza de gloria\"."
+      ],
+      "hechos": ["La imagen del Dios invisible", "Todo fue creado por Él", "Reconciliados por la cruz", "Cristo en vosotros"]
+    },
+    {
+      "titulo": "Completos en Cristo",
+      "capitulos": "2",
+      "parrafos": [
+        "Pablo advierte que nadie los engañe con filosofías y huecas sutilezas. En Cristo habita toda la plenitud de Dios, y en Él están completos.",
+        "En la cruz, Dios anuló el acta de deuda que había contra nosotros y venció a los poderes espirituales.",
+        "Por eso nadie debe juzgarlos por comidas, fiestas o días de reposo, que eran solo sombra de lo que vendría. Las reglas humanas de \"no toques, no gustes\" no sirven contra los deseos de la carne."
+      ],
+      "hechos": ["Cuidado con las filosofías", "Toda la plenitud en Cristo", "El acta anulada en la cruz", "La sombra y la realidad"]
+    },
+    {
+      "titulo": "La vida nueva",
+      "capitulos": "3 al 4",
+      "parrafos": [
+        "\"Buscad las cosas de arriba, donde está Cristo\". Hay que hacer morir lo terrenal: inmoralidad, avaricia, ira, mentira.",
+        "Hay que vestirse de misericordia, bondad, humildad, mansedumbre y paciencia, perdonarse y, sobre todo, vestirse de amor. Que la paz de Dios gobierne los corazones y la palabra de Cristo more en abundancia.",
+        "Da instrucciones para la familia y el trabajo: todo hacerlo de corazón, como para el Señor. Pide perseverar en la oración y hablar con gracia. Envía a Tíquico y a Onésimo, y saludos de Lucas, Marcos, Aristarco y Epafras."
+      ],
+      "hechos": ["Buscad las cosas de arriba", "Vestíos de amor", "Que la palabra de Cristo more en vosotros", "Hacedlo de corazón"]
+    }
+  ],
+  "cierre": "Colosenses exalta a Cristo sobre todo. En 1 Tesalonicenses, Pablo anima a una iglesia joven que espera la venida del Señor.",
+  "temas": [
+    { "nombre": "La supremacía de Cristo", "descripcion": "Cristo es creador, sustentador y cabeza de todo.", "donde": "Cap. 1" },
+    { "nombre": "Suficiencia de Cristo", "descripcion": "No hace falta agregar nada a Cristo para estar completos.", "donde": "Cap. 2" },
+    { "nombre": "Cuidado con el engaño", "descripcion": "Filosofías y reglas humanas pueden apartar de Cristo.", "donde": "Cap. 2" },
+    { "nombre": "Vida nueva", "descripcion": "Dejar lo viejo y vestirse del carácter de Cristo.", "donde": "Cap. 3" },
+    { "nombre": "Trabajo para el Señor", "descripcion": "Todo lo que hacemos puede ser para Dios.", "donde": "Cap. 3" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol, preso", "hizo": "Escribió para mostrar la grandeza de Cristo frente al error.", "tambien": ["Hechos", "Efesios", "Filemón"] },
+    { "nombre": "Epafras", "tipo": "principal", "quien": "Fundador de la iglesia de Colosas", "hizo": "Llevó el evangelio a Colosas y oraba intensamente por ellos.", "tambien": ["Filemón"] },
+    { "nombre": "Onésimo", "tipo": "secundario", "quien": "Esclavo convertido, de Colosas", "hizo": "Volvió a Colosas como hermano fiel." },
+    { "nombre": "Tíquico", "tipo": "secundario", "quien": "Colaborador", "hizo": "Llevó la carta." },
+    { "nombre": "Lucas", "tipo": "secundario", "quien": "El médico amado", "hizo": "Acompañaba a Pablo." },
+    { "nombre": "Marcos", "tipo": "secundario", "quien": "Sobrino de Bernabé", "hizo": "Estaba con Pablo y saludó a la iglesia." },
+    { "nombre": "Arquipo", "tipo": "secundario", "quien": "Servidor de la iglesia", "hizo": "Pablo le pidió cumplir su ministerio." }
+  ]
+}

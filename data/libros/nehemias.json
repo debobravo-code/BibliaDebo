@@ -1,0 +1,73 @@
+{
+  "id": "nehemias",
+  "nombre": "Nehemías",
+  "autor": "Nehemías",
+  "capitulos": 13,
+  "abarca": "La reconstrucción de los muros de Jerusalén y la renovación espiritual del pueblo",
+  "versiculo": { "texto": "porque el gozo de Jehová es vuestra fuerza.", "cita": "Nehemías 8:10" },
+  "introduccion": [
+    "Nehemías era copero del rey de Persia, un puesto de confianza. Al saber que los muros de Jerusalén seguían destruidos, deja todo para ir a reconstruirlos.",
+    "El libro está escrito en gran parte en primera persona, como un diario. Muestra a un líder que ora en todo momento y trabaja con decisión.",
+    "Los muros se terminan en solo 52 días, y luego el pueblo vive una gran renovación espiritual al escuchar la ley."
+  ],
+  "partes": [
+    {
+      "titulo": "La oración y el viaje",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Nehemías recibe la noticia de que Jerusalén está en ruinas. Llora, ayuna y ora durante días, confesando los pecados del pueblo y recordando las promesas de Dios.",
+        "El rey Artajerjes nota su tristeza. Nehemías hace una oración rápida y le pide permiso para ir a reconstruir la ciudad. El rey se lo concede y le da cartas y materiales.",
+        "En Jerusalén, Nehemías inspecciona los muros de noche y luego anima a los líderes: \"Levantémonos y edifiquemos\"."
+      ],
+      "hechos": ["Nehemías llora por Jerusalén", "Su petición al rey", "Inspección nocturna de los muros"]
+    },
+    {
+      "titulo": "La reconstrucción del muro",
+      "capitulos": "3 al 7",
+      "parrafos": [
+        "Cada familia repara un tramo del muro, muchas veces frente a su propia casa. Sacerdotes, comerciantes y orfebres trabajan juntos.",
+        "Sanbalat, Tobías y Gesem se burlan, amenazan con atacar e intentan engañar a Nehemías para hacerle daño. Nehemías ora y pone guardias. La mitad trabaja y la otra mitad vigila, y los constructores trabajan con una mano y llevan el arma en la otra.",
+        "Nehemías también corrige a los ricos que cobraban intereses a sus hermanos pobres y los obliga a devolver lo tomado. El muro se termina en 52 días, y hasta los enemigos reconocen que fue obra de Dios."
+      ],
+      "hechos": ["Todos trabajan en el muro", "Burlas y amenazas", "Una mano en la obra y otra en el arma", "Justicia para los pobres", "Muro terminado en 52 días"]
+    },
+    {
+      "titulo": "La ley y la renovación",
+      "capitulos": "8 al 10",
+      "parrafos": [
+        "Todo el pueblo se reúne y Esdras lee la ley desde la mañana hasta el mediodía, mientras los levitas explican su sentido. El pueblo llora al escucharla, pero Nehemías les dice que no estén tristes, porque el gozo de Jehová es su fuerza.",
+        "Celebran la fiesta de los tabernáculos como no se hacía desde los días de Josué. Luego el pueblo ayuna, confiesa sus pecados y repasa la historia de la fidelidad de Dios.",
+        "Los líderes firman un pacto por escrito: obedecer la ley, no casarse con pueblos idólatras, guardar el día de reposo y sostener el templo."
+      ],
+      "hechos": ["Esdras lee la ley", "El gozo de Jehová", "Fiesta de los tabernáculos", "El pacto firmado"]
+    },
+    {
+      "titulo": "Repoblación y reformas",
+      "capitulos": "11 al 13",
+      "parrafos": [
+        "Se echa a suertes para que una de cada diez familias viva en Jerusalén. El muro se dedica con dos grandes coros que lo recorren cantando.",
+        "Nehemías vuelve un tiempo a Persia. Al regresar, encuentra que Tobías vive en una sala del templo, que no se dan los diezmos, que se comercia en el día de reposo y que hay nuevos matrimonios con idólatras.",
+        "Nehemías corrige todo con firmeza: echa las cosas de Tobías, restaura el sustento de los levitas y cierra las puertas en el día de reposo. Termina orando: \"Acuérdate de mí, Dios mío, para bien\"."
+      ],
+      "hechos": ["Dedicación del muro", "Tobías echado del templo", "Restauración del día de reposo"]
+    }
+  ],
+  "cierre": "Nehemías es el último relato histórico del Antiguo Testamento. Desde aquí pasan unos 400 años hasta el nacimiento de Jesús.",
+  "temas": [
+    { "nombre": "La oración", "descripcion": "Nehemías ora antes, durante y después de cada decisión.", "donde": "Caps. 1–2, 4, 13" },
+    { "nombre": "Liderazgo", "descripcion": "Planifica, anima, organiza y corrige con justicia.", "donde": "Caps. 2–6" },
+    { "nombre": "Trabajo en equipo", "descripcion": "Cada familia aporta su parte y el muro se termina.", "donde": "Cap. 3" },
+    { "nombre": "Perseverar ante la oposición", "descripcion": "Las burlas y amenazas no detienen la obra.", "donde": "Caps. 4, 6" },
+    { "nombre": "El poder de la Palabra", "descripcion": "Escuchar la ley produce arrepentimiento y gozo.", "donde": "Cap. 8" },
+    { "nombre": "Justicia social", "descripcion": "Nehemías defiende a los pobres de los abusos.", "donde": "Cap. 5" }
+  ],
+  "personajes": [
+    { "nombre": "Nehemías", "tipo": "principal", "quien": "Copero del rey y gobernador de Judá", "hizo": "Reconstruyó los muros de Jerusalén y guió reformas en el pueblo.", "tambien": [] },
+    { "nombre": "Esdras", "tipo": "principal", "quien": "Sacerdote y escriba", "hizo": "Leyó la ley ante el pueblo y encabezó la renovación espiritual.", "tambien": ["Esdras"] },
+    { "nombre": "Artajerjes", "tipo": "secundario", "quien": "Rey de Persia", "hizo": "Permitió a Nehemías reconstruir Jerusalén." },
+    { "nombre": "Sanbalat", "tipo": "secundario", "quien": "Gobernador de Samaria", "hizo": "Se opuso a la obra con burlas y amenazas." },
+    { "nombre": "Tobías", "tipo": "secundario", "quien": "Funcionario amonita", "hizo": "Se opuso al muro y luego se instaló en el templo." },
+    { "nombre": "Gesem", "tipo": "secundario", "quien": "Líder árabe", "hizo": "Se unió a los opositores de Nehemías." },
+    { "nombre": "Hanani", "tipo": "secundario", "quien": "Hermano de Nehemías", "hizo": "Le trajo la noticia del estado de Jerusalén." }
+  ]
+}

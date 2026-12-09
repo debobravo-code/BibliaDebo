@@ -1,0 +1,74 @@
+{
+  "id": "josue",
+  "nombre": "Josué",
+  "autor": "Josué (tradición)",
+  "capitulos": 24,
+  "abarca": "La entrada de Israel a Canaán, la conquista y el reparto de la tierra",
+  "versiculo": { "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.", "cita": "Josué 1:9" },
+  "introduccion": [
+    "Josué continúa la historia justo después de la muerte de Moisés. Dios cumple su promesa a Abraham y lleva a Israel a la tierra de Canaán.",
+    "El libro tiene dos mitades: la conquista de la tierra (capítulos 1 al 12) y su reparto entre las tribus (capítulos 13 al 24).",
+    "Muestra que las victorias vienen de confiar y obedecer a Dios, y que la desobediencia trae derrota."
+  ],
+  "partes": [
+    {
+      "titulo": "La entrada a la tierra",
+      "capitulos": "1 al 5",
+      "parrafos": [
+        "Dios anima a Josué a ser fuerte y valiente y a meditar en la ley de día y de noche. Josué envía dos espías a Jericó. Rahab, una mujer de la ciudad, los esconde porque cree que el Dios de Israel es el verdadero Dios. Ellos le prometen salvarla si cuelga un cordón rojo en su ventana.",
+        "Los sacerdotes entran al río Jordán con el arca, y las aguas se detienen. Todo el pueblo cruza en seco, y levantan doce piedras como recuerdo.",
+        "En Gilgal los varones son circuncidados y se celebra la Pascua. Al día siguiente deja de caer el maná, porque ya comen del fruto de la tierra. Josué se encuentra con el Príncipe del ejército de Jehová."
+      ],
+      "hechos": ["Rahab esconde a los espías", "Cruce del Jordán", "Las doce piedras", "Termina el maná"]
+    },
+    {
+      "titulo": "La conquista",
+      "capitulos": "6 al 12",
+      "parrafos": [
+        "Dios ordena rodear Jericó una vez al día durante seis días, y siete veces el séptimo. Al sonar las trompetas y gritar el pueblo, los muros caen. Rahab y su familia son salvados.",
+        "Acán toma en secreto parte del botín prohibido. Por eso Israel es derrotado en Hai. Acán es descubierto y castigado, y luego Israel conquista Hai con una emboscada. Josué construye un altar en el monte Ebal y lee la ley al pueblo.",
+        "Los gabaonitas engañan a Israel fingiendo venir de lejos y logran un pacto de paz. Cuando cinco reyes atacan Gabaón, Josué los defiende. Dios envía granizo, y a pedido de Josué el sol y la luna se detienen hasta que termina la batalla.",
+        "Israel conquista el sur y luego el norte de Canaán. El libro enumera a los 31 reyes vencidos."
+      ],
+      "hechos": ["Caída de Jericó", "El pecado de Acán", "Conquista de Hai", "El engaño de Gabaón", "El sol se detiene"]
+    },
+    {
+      "titulo": "El reparto de la tierra",
+      "capitulos": "13 al 22",
+      "parrafos": [
+        "Josué, ya anciano, reparte la tierra entre las tribus por sorteo. Caleb, con 85 años, pide la región montañosa de Hebrón y la conquista confiando en Dios.",
+        "Se separan seis ciudades de refugio, donde podía huir quien matara a alguien sin intención. Los levitas reciben ciudades en todas las tribus en lugar de un territorio propio.",
+        "Las tribus del este del Jordán vuelven a sus tierras y construyen un gran altar. Las demás tribus creen que es idolatría y casi hay guerra, pero se aclara que era solo un monumento de unidad."
+      ],
+      "hechos": ["Reparto por sorteo", "Caleb recibe Hebrón", "Ciudades de refugio", "El altar junto al Jordán"]
+    },
+    {
+      "titulo": "La despedida de Josué",
+      "capitulos": "23 al 24",
+      "parrafos": [
+        "Josué reúne a los líderes y les recuerda que Dios peleó por ellos. Les advierte que no se mezclen con los pueblos idólatras.",
+        "En Siquem renueva el pacto con todo el pueblo y declara: \"yo y mi casa serviremos a Jehová\". El pueblo promete servir solo a Dios.",
+        "Josué muere a los 110 años. Los huesos de José, traídos desde Egipto, se sepultan en Siquem."
+      ],
+      "hechos": ["Yo y mi casa serviremos a Jehová", "Pacto en Siquem", "Muerte de Josué"]
+    }
+  ],
+  "cierre": "Josué termina con Israel en su tierra y una promesa de fidelidad. En Jueces, la siguiente generación olvida a Dios y entra en un ciclo de pecado y liberación.",
+  "temas": [
+    { "nombre": "Dios cumple sus promesas", "descripcion": "La tierra prometida a Abraham por fin es de Israel.", "donde": "Caps. 1, 21" },
+    { "nombre": "Valentía y fe", "descripcion": "Josué vence porque confía en que Dios va con él.", "donde": "Cap. 1" },
+    { "nombre": "Obediencia", "descripcion": "Las victorias llegan al seguir las instrucciones de Dios, aunque parezcan extrañas.", "donde": "Cap. 6" },
+    { "nombre": "El pecado oculto", "descripcion": "El pecado de uno, como Acán, afecta a todo el pueblo.", "donde": "Cap. 7" },
+    { "nombre": "La gracia para los de afuera", "descripcion": "Rahab, una extranjera, es salvada por su fe.", "donde": "Caps. 2, 6" },
+    { "nombre": "Elegir a Dios", "descripcion": "Cada generación debe decidir a quién servirá.", "donde": "Cap. 24" }
+  ],
+  "personajes": [
+    { "nombre": "Josué", "tipo": "principal", "quien": "Sucesor de Moisés", "hizo": "Llevó a Israel a cruzar el Jordán, conquistó Canaán y repartió la tierra.", "tambien": ["Éxodo", "Números", "Deuteronomio", "Hebreos"] },
+    { "nombre": "Rahab", "tipo": "principal", "quien": "Mujer de Jericó", "hizo": "Escondió a los espías por su fe y fue salvada con su familia. Es antepasada de Jesús.", "tambien": ["Mateo", "Hebreos", "Santiago"] },
+    { "nombre": "Caleb", "tipo": "principal", "quien": "Líder de la tribu de Judá", "hizo": "A los 85 años pidió y conquistó Hebrón.", "tambien": ["Números", "Jueces"] },
+    { "nombre": "Acán", "tipo": "secundario", "quien": "Israelita de la tribu de Judá", "hizo": "Robó del botín prohibido de Jericó y causó la derrota en Hai." },
+    { "nombre": "Los gabaonitas", "tipo": "secundario", "quien": "Habitantes de Gabaón", "hizo": "Engañaron a Israel para hacer un pacto de paz." },
+    { "nombre": "Eleazar", "tipo": "secundario", "quien": "Sumo sacerdote", "hizo": "Ayudó a Josué a repartir la tierra." },
+    { "nombre": "Adonisedec", "tipo": "secundario", "quien": "Rey de Jerusalén", "hizo": "Encabezó la alianza de cinco reyes contra Gabaón." }
+  ]
+}

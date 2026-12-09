@@ -1,0 +1,55 @@
+{
+  "id": "sofonias",
+  "nombre": "Sofonías",
+  "autor": "Sofonías",
+  "capitulos": 3,
+  "abarca": "El anuncio del día de Jehová en tiempos del rey Josías",
+  "versiculo": { "texto": "Jehová está en medio de ti, poderoso, él salvará; se gozará sobre ti con alegría, callará de amor, se regocijará sobre ti con cánticos.", "cita": "Sofonías 3:17" },
+  "introduccion": [
+    "Sofonías profetizó durante el reinado de Josías, probablemente antes de su gran reforma. Era descendiente del rey Ezequías.",
+    "Su tema principal es el \"día de Jehová\": un día de juicio sobre Judá y las naciones.",
+    "El libro termina con una de las imágenes más tiernas de la Biblia: Dios cantando de alegría sobre su pueblo."
+  ],
+  "partes": [
+    {
+      "titulo": "El día de Jehová",
+      "capitulos": "1 al 2:3",
+      "parrafos": [
+        "Dios anuncia un juicio sobre Judá por adorar a Baal y a los astros, y por mezclar la adoración a Dios con la de otros dioses.",
+        "El gran día de Jehová está cerca: día de ira, angustia, oscuridad y tinieblas. Ni la plata ni el oro podrán librar.",
+        "Pero hay una salida: \"Buscad a Jehová todos los humildes de la tierra… buscad justicia, buscad mansedumbre\"."
+      ],
+      "hechos": ["Juicio sobre la idolatría", "El gran día de Jehová", "Buscad a Jehová, humildes"]
+    },
+    {
+      "titulo": "Las naciones y Jerusalén",
+      "capitulos": "2:4 al 3:8",
+      "parrafos": [
+        "Dios anuncia juicio sobre los filisteos, Moab, Amón, Etiopía y Asiria por su orgullo.",
+        "También Jerusalén es acusada: es rebelde, no escucha, no confía en Dios. Sus príncipes, jueces, profetas y sacerdotes son corruptos."
+      ],
+      "hechos": ["Juicio sobre las naciones", "Jerusalén rebelde"]
+    },
+    {
+      "titulo": "Dios canta sobre su pueblo",
+      "capitulos": "3:9 al 3:20",
+      "parrafos": [
+        "Dios promete purificar los labios de los pueblos para que todos lo invoquen. Dejará en Jerusalén un pueblo humilde que confíe en Él.",
+        "Llama a Sion a cantar y alegrarse, porque Jehová está en medio de ella como guerrero que salva. Se gozará sobre ella con alegría y se regocijará con cánticos.",
+        "Promete reunir a los dispersos y darles honra entre todos los pueblos."
+      ],
+      "hechos": ["Un pueblo humilde", "Dios se goza con cánticos", "Reunión de los dispersos"]
+    }
+  ],
+  "cierre": "Sofonías es el último profeta antes del exilio. Le sigue Hageo, que habla al pueblo ya de regreso en Jerusalén.",
+  "temas": [
+    { "nombre": "El día de Jehová", "descripcion": "Un día de juicio sobre el pecado de todos los pueblos.", "donde": "Caps. 1–2" },
+    { "nombre": "Buscar a Dios con humildad", "descripcion": "Los humildes encuentran refugio en el día del juicio.", "donde": "Caps. 2–3" },
+    { "nombre": "El amor de Dios", "descripcion": "Dios se alegra por su pueblo y canta sobre él.", "donde": "Cap. 3" },
+    { "nombre": "Restauración", "descripcion": "Dios reunirá y honrará a su pueblo.", "donde": "Cap. 3" }
+  ],
+  "personajes": [
+    { "nombre": "Sofonías", "tipo": "principal", "quien": "Profeta, descendiente del rey Ezequías", "hizo": "Anunció el día de Jehová y la alegría futura de Dios sobre su pueblo.", "tambien": [] },
+    { "nombre": "Josías", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "Reinaba cuando Sofonías profetizó." }
+  ]
+}

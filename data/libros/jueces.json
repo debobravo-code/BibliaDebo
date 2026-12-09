@@ -1,0 +1,97 @@
+{
+  "id": "jueces",
+  "nombre": "Jueces",
+  "autor": "Desconocido (tradición: Samuel)",
+  "capitulos": 21,
+  "abarca": "Unos 300 años entre la muerte de Josué y el inicio de los reyes",
+  "versiculo": { "texto": "En estos días no había rey en Israel; cada uno hacía lo que bien le parecía.", "cita": "Jueces 21:25" },
+  "introduccion": [
+    "Jueces cuenta lo que pasó cuando Israel se olvidó de Dios después de la muerte de Josué. Los \"jueces\" eran líderes que Dios levantaba para liberar al pueblo de sus enemigos.",
+    "El libro repite un ciclo: el pueblo peca y adora ídolos, Dios permite que lo opriman, el pueblo clama, Dios envía un juez que lo libera, y después de un tiempo todo vuelve a empezar.",
+    "Cada vuelta del ciclo es peor que la anterior. El libro termina mostrando el caos moral de un pueblo sin rumbo."
+  ],
+  "partes": [
+    {
+      "titulo": "Una conquista sin terminar",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Las tribus no expulsan por completo a los cananeos y empiezan a convivir con ellos. El ángel de Jehová les advierte que esos pueblos serán una trampa para ellos.",
+        "Se levanta una generación que no conoce a Dios ni sus obras. Adoran a Baal y a Astarot, y así comienza el ciclo de pecado y liberación."
+      ],
+      "hechos": ["Conquista incompleta", "Una generación sin Dios", "Comienza el ciclo"]
+    },
+    {
+      "titulo": "Los primeros jueces",
+      "capitulos": "3 al 5",
+      "parrafos": [
+        "Otoniel, sobrino de Caleb, libera a Israel de un rey de Mesopotamia. Luego Aod, un hombre zurdo, mata a Eglón, el obeso rey de Moab, con una espada escondida. Samgar vence a 600 filisteos con una aguijada de bueyes.",
+        "Bajo la opresión de Jabín, rey cananeo, la profetisa Débora juzga a Israel. Llama a Barac a pelear contra Sísara, el general de Jabín. Dios da la victoria, y Sísara huye y se esconde en la tienda de Jael, que lo mata con una estaca.",
+        "Débora y Barac celebran la victoria con un cántico."
+      ],
+      "hechos": ["Otoniel", "Aod y el rey Eglón", "Débora y Barac", "Jael mata a Sísara"]
+    },
+    {
+      "titulo": "Gedeón y Abimelec",
+      "capitulos": "6 al 9",
+      "parrafos": [
+        "Los madianitas saquean Israel durante siete años. El ángel de Jehová llama a Gedeón, que estaba escondido trillando trigo, y lo saluda como \"varón esforzado\". Gedeón derriba el altar de Baal de su padre y pide señales con un vellón de lana.",
+        "Dios reduce su ejército de 32.000 a solo 300 hombres, para que quede claro que la victoria es suya. De noche, con trompetas, cántaros y antorchas, los 300 provocan pánico y los madianitas se matan entre ellos.",
+        "Gedeón rechaza ser rey, pero hace un efod de oro que se convierte en objeto de idolatría. Tras su muerte, su hijo Abimelec mata a setenta de sus hermanos y se hace rey. Gobierna con violencia y muere cuando una mujer le lanza una piedra de molino desde una torre."
+      ],
+      "hechos": ["El llamado de Gedeón", "La señal del vellón", "Los 300 de Gedeón", "Abimelec usurpa el poder"]
+    },
+    {
+      "titulo": "Jefté y otros jueces",
+      "capitulos": "10 al 12",
+      "parrafos": [
+        "Tola y Jair juzgan a Israel. Después los amonitas oprimen al pueblo. Jefté, hijo de una prostituta y rechazado por sus hermanos, es llamado a liderar.",
+        "Antes de la batalla hace un voto imprudente: ofrecer a Dios lo primero que salga de su casa si vuelve vencedor. Gana, y la primera en salir a recibirlo es su única hija.",
+        "Luego pelea contra la tribu de Efraín, y sus hombres identifican a los enemigos porque no pueden pronunciar \"Shibolet\". Después juzgan Ibzán, Elón y Abdón."
+      ],
+      "hechos": ["Jefté vence a los amonitas", "El voto de Jefté", "La palabra Shibolet"]
+    },
+    {
+      "titulo": "Sansón",
+      "capitulos": "13 al 16",
+      "parrafos": [
+        "Un ángel anuncia a la esposa estéril de Manoa que tendrá un hijo nazareo, apartado para Dios desde su nacimiento: no debía cortarse el cabello. Así nace Sansón.",
+        "Sansón tiene una fuerza enorme: mata a un león con las manos, quema los campos filisteos con zorras y mata a mil filisteos con una quijada de asno. Pero vive llevado por sus deseos.",
+        "Se enamora de Dalila, a quien los filisteos sobornan. Tras insistirle muchas veces, ella descubre que su fuerza está en su cabello y lo hace rapar. Los filisteos lo capturan y le sacan los ojos.",
+        "En el templo de su dios Dagón, Sansón pide a Dios fuerza una última vez. Empuja las columnas, el templo se derrumba y mueren más filisteos que en toda su vida."
+      ],
+      "hechos": ["Nacimiento de Sansón", "La quijada de asno", "Sansón y Dalila", "Derriba el templo de Dagón"]
+    },
+    {
+      "titulo": "Un pueblo sin rumbo",
+      "capitulos": "17 al 21",
+      "parrafos": [
+        "Un hombre llamado Micaía hace ídolos en su casa y contrata a un levita como sacerdote. La tribu de Dan se roba los ídolos y al levita, y conquista la ciudad de Lais.",
+        "Un levita y su concubina pasan la noche en Gabaa, de la tribu de Benjamín. Hombres de la ciudad abusan de ella hasta matarla. El levita la corta en doce partes y las envía a las tribus.",
+        "Israel se indigna y hace guerra contra Benjamín, que queda casi destruida. El libro termina repitiendo que no había rey y cada uno hacía lo que le parecía."
+      ],
+      "hechos": ["Los ídolos de Micaía", "La tribu de Dan se traslada", "El crimen de Gabaa", "Guerra contra Benjamín"]
+    }
+  ],
+  "cierre": "Jueces termina en caos y deja ver la necesidad de un líder fiel. En medio de esa época ocurre la historia de Rut, y luego 1 Samuel cuenta la llegada de los reyes.",
+  "temas": [
+    { "nombre": "El ciclo del pecado", "descripcion": "Pecado, opresión, clamor y liberación se repiten una y otra vez.", "donde": "Cap. 2" },
+    { "nombre": "La misericordia de Dios", "descripcion": "Aunque el pueblo vuelve a fallar, Dios responde cada vez que clama.", "donde": "Todo el libro" },
+    { "nombre": "Dios usa personas débiles", "descripcion": "Un zurdo, una mujer, un temeroso y un rechazado son usados por Dios.", "donde": "Caps. 3–11" },
+    { "nombre": "La idolatría", "descripcion": "Mezclarse con los pueblos cananeos lleva a adorar a sus dioses.", "donde": "Caps. 2, 17" },
+    { "nombre": "Sin rey", "descripcion": "Cuando cada uno hace lo que quiere, el pueblo cae en violencia y desorden.", "donde": "Caps. 17–21" }
+  ],
+  "personajes": [
+    { "nombre": "Débora", "tipo": "principal", "quien": "Profetisa y jueza", "hizo": "Juzgó a Israel y animó a Barac a pelear contra Sísara.", "tambien": [] },
+    { "nombre": "Gedeón", "tipo": "principal", "quien": "Juez de la tribu de Manasés", "hizo": "Venció a los madianitas con solo 300 hombres.", "tambien": ["Hebreos"] },
+    { "nombre": "Sansón", "tipo": "principal", "quien": "Juez nazareo de gran fuerza", "hizo": "Peleó contra los filisteos, fue traicionado por Dalila y murió derribando el templo de Dagón.", "tambien": ["Hebreos"] },
+    { "nombre": "Jefté", "tipo": "principal", "quien": "Juez de Galaad", "hizo": "Venció a los amonitas e hizo un voto imprudente sobre su hija.", "tambien": ["Hebreos"] },
+    { "nombre": "Barac", "tipo": "secundario", "quien": "Líder militar", "hizo": "Dirigió el ejército contra Sísara junto a Débora." },
+    { "nombre": "Jael", "tipo": "secundario", "quien": "Esposa de Heber ceneo", "hizo": "Mató a Sísara mientras dormía en su tienda." },
+    { "nombre": "Aod", "tipo": "secundario", "quien": "Juez zurdo", "hizo": "Mató a Eglón, rey de Moab." },
+    { "nombre": "Otoniel", "tipo": "secundario", "quien": "Primer juez", "hizo": "Libró a Israel del rey de Mesopotamia." },
+    { "nombre": "Dalila", "tipo": "secundario", "quien": "Mujer amada por Sansón", "hizo": "Lo traicionó por dinero revelando el secreto de su fuerza." },
+    { "nombre": "Abimelec", "tipo": "secundario", "quien": "Hijo de Gedeón", "hizo": "Mató a sus hermanos para hacerse rey y murió por una piedra de molino." },
+    { "nombre": "Sísara", "tipo": "secundario", "quien": "General cananeo", "hizo": "Oprimió a Israel y murió a manos de Jael." },
+    { "nombre": "Manoa", "tipo": "secundario", "quien": "Padre de Sansón", "hizo": "Recibió junto a su esposa el anuncio del nacimiento de Sansón." }
+  ]
+}

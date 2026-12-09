@@ -1,0 +1,92 @@
+{
+  "id": "exodo",
+  "nombre": "Éxodo",
+  "autor": "Moisés",
+  "capitulos": 40,
+  "abarca": "Desde la esclavitud en Egipto hasta la construcción del tabernáculo en el desierto",
+  "versiculo": { "texto": "Y respondió Dios a Moisés: YO SOY EL QUE SOY.", "cita": "Éxodo 3:14" },
+  "introduccion": [
+    "Éxodo significa \"salida\". Cuenta cómo Dios liberó al pueblo de Israel de la esclavitud en Egipto por medio de Moisés.",
+    "El libro tiene tres grandes momentos: la liberación de Egipto, el pacto que Dios hace con Israel en el monte Sinaí y la construcción del tabernáculo, el lugar donde Dios habitaría en medio de su pueblo.",
+    "Muestra a un Dios que escucha el clamor de los que sufren, que cumple sus promesas a Abraham y que quiere vivir cerca de su pueblo."
+  ],
+  "partes": [
+    {
+      "titulo": "La esclavitud y el llamado de Moisés",
+      "capitulos": "1 al 4",
+      "parrafos": [
+        "Los descendientes de Jacob se multiplican en Egipto. Un nuevo faraón, que no conoció a José, los ve como amenaza, los hace esclavos y ordena matar a todos los niños varones hebreos.",
+        "Una madre de la tribu de Leví esconde a su bebé en una canasta en el río Nilo. La hija del faraón lo encuentra, lo adopta y lo llama Moisés. Su hermana María logra que su propia madre lo críe.",
+        "Ya adulto, Moisés mata a un egipcio que maltrataba a un hebreo y huye a Madián. Allí se casa con Séfora, hija del sacerdote Jetro, y trabaja como pastor durante años.",
+        "En el monte Horeb, Dios le habla desde una zarza que arde sin consumirse. Se presenta como el Dios de Abraham, Isaac y Jacob, revela su nombre \"YO SOY EL QUE SOY\" y lo envía a liberar a Israel. Moisés pone excusas, y Dios le da señales y a su hermano Aarón como ayudante."
+      ],
+      "hechos": ["Esclavitud en Egipto", "Moisés salvado del Nilo", "Huida a Madián", "La zarza ardiente"]
+    },
+    {
+      "titulo": "Las diez plagas y la Pascua",
+      "capitulos": "5 al 13",
+      "parrafos": [
+        "Moisés y Aarón piden al faraón que deje ir al pueblo. El faraón se niega y endurece aún más el trabajo de los esclavos.",
+        "Dios envía diez plagas sobre Egipto: el agua convertida en sangre, ranas, piojos, moscas, muerte del ganado, úlceras, granizo, langostas y tinieblas. Después de cada una, el faraón endurece su corazón.",
+        "Antes de la última plaga, Dios instituye la Pascua. Cada familia israelita sacrifica un cordero sin defecto, pone su sangre en los postes de la puerta y come pan sin levadura. Esa noche muere todo primogénito de Egipto, pero el ángel pasa de largo las casas marcadas con sangre.",
+        "El faraón por fin deja salir al pueblo. Israel sale de Egipto después de 430 años, guiado por una columna de nube de día y una de fuego de noche."
+      ],
+      "hechos": ["Las diez plagas", "La primera Pascua", "Muerte de los primogénitos", "Salida de Egipto"]
+    },
+    {
+      "titulo": "El cruce del mar y el camino al Sinaí",
+      "capitulos": "14 al 18",
+      "parrafos": [
+        "El faraón se arrepiente y persigue a Israel con su ejército. Atrapados frente al Mar Rojo, Moisés extiende su vara y Dios abre las aguas. Israel cruza en seco, y cuando los egipcios los siguen, el mar se cierra sobre ellos.",
+        "Moisés y el pueblo cantan a Dios por la victoria, y María dirige a las mujeres con panderos.",
+        "En el desierto el pueblo se queja por agua y comida. Dios endulza las aguas amargas de Mara, envía codornices y el maná, un pan del cielo que cae cada mañana, y saca agua de una roca.",
+        "Amalec ataca a Israel. Josué pelea mientras Moisés ora con los brazos alzados, sostenidos por Aarón y Hur, e Israel vence. Luego Jetro aconseja a Moisés nombrar jueces para repartir el trabajo."
+      ],
+      "hechos": ["Cruce del Mar Rojo", "El cántico de Moisés", "El maná y las codornices", "Agua de la roca", "Victoria sobre Amalec"]
+    },
+    {
+      "titulo": "El pacto en el monte Sinaí",
+      "capitulos": "19 al 24",
+      "parrafos": [
+        "Israel acampa frente al monte Sinaí. Dios desciende sobre el monte con truenos, fuego y humo, y propone un pacto: si obedecen, serán su pueblo especial, un reino de sacerdotes.",
+        "Dios da los Diez Mandamientos: no tener otros dioses, no hacer ídolos, no tomar su nombre en vano, guardar el día de reposo, honrar a los padres, no matar, no adulterar, no robar, no mentir y no codiciar.",
+        "Luego entrega leyes sobre esclavos, daños, justicia, fiestas y el trato a extranjeros, viudas y huérfanos. El pueblo promete obedecer, y Moisés sella el pacto con sangre de sacrificios. Después sube al monte por cuarenta días."
+      ],
+      "hechos": ["Dios desciende en el Sinaí", "Los Diez Mandamientos", "Las leyes del pacto", "Moisés 40 días en el monte"]
+    },
+    {
+      "titulo": "El tabernáculo y el becerro de oro",
+      "capitulos": "25 al 40",
+      "parrafos": [
+        "En el monte, Dios da a Moisés las instrucciones para construir el tabernáculo: el arca del pacto, la mesa, el candelero, los altares y las vestiduras de los sacerdotes. Aarón y sus hijos son elegidos como sacerdotes.",
+        "Mientras tanto, el pueblo pide a Aarón un dios que puedan ver, y él hace un becerro de oro. Moisés baja, ve la idolatría y rompe las tablas de la ley. Los levitas castigan a los culpables, y Moisés intercede ante Dios por el pueblo.",
+        "Dios perdona, renueva el pacto y escribe de nuevo los mandamientos en tablas de piedra. Moisés pide ver la gloria de Dios y la ve pasar desde una hendidura de la peña. Al bajar del monte, su rostro resplandece.",
+        "El pueblo ofrenda con generosidad, y artesanos como Bezaleel construyen el tabernáculo tal como Dios mandó. Al terminar, la nube cubre el tabernáculo y la gloria de Dios lo llena."
+      ],
+      "hechos": ["Instrucciones del tabernáculo", "El becerro de oro", "Moisés rompe las tablas", "Renovación del pacto", "La gloria llena el tabernáculo"]
+    }
+  ],
+  "cierre": "Éxodo termina con Dios habitando en medio de su pueblo en el tabernáculo. Esto conecta con Levítico, que explica cómo acercarse a un Dios santo por medio de los sacrificios y los sacerdotes.",
+  "temas": [
+    { "nombre": "Dios libertador", "descripcion": "Dios escucha el clamor de su pueblo y lo saca de la esclavitud con poder.", "donde": "Caps. 1–15" },
+    { "nombre": "La Pascua", "descripcion": "La sangre del cordero protege de la muerte. Para los cristianos anuncia a Cristo, el Cordero de Dios.", "donde": "Cap. 12" },
+    { "nombre": "El nombre de Dios", "descripcion": "Dios se revela como YO SOY: el que existe por sí mismo y es fiel a sus promesas.", "donde": "Cap. 3" },
+    { "nombre": "La ley de Dios", "descripcion": "Los Diez Mandamientos muestran cómo vivir en relación con Dios y con el prójimo.", "donde": "Caps. 20–23" },
+    { "nombre": "La presencia de Dios", "descripcion": "El tabernáculo muestra que Dios quiere habitar en medio de su pueblo.", "donde": "Caps. 25–40" },
+    { "nombre": "Idolatría y perdón", "descripcion": "El pueblo cae en el becerro de oro, pero Dios perdona gracias a la intercesión de Moisés.", "donde": "Caps. 32–34" },
+    { "nombre": "Provisión en el desierto", "descripcion": "Dios da maná, codornices y agua a pesar de las quejas del pueblo.", "donde": "Caps. 15–17" }
+  ],
+  "personajes": [
+    { "nombre": "Moisés", "tipo": "principal", "quien": "Libertador y legislador de Israel", "hizo": "Fue llamado en la zarza ardiente, enfrentó al faraón, guió al pueblo por el Mar Rojo y recibió la ley en el Sinaí.", "tambien": ["Levítico", "Números", "Deuteronomio", "Hebreos"] },
+    { "nombre": "Aarón", "tipo": "principal", "quien": "Hermano mayor de Moisés", "hizo": "Habló ante el faraón junto a Moisés y fue nombrado primer sumo sacerdote. Cedió al pueblo e hizo el becerro de oro.", "tambien": ["Levítico", "Números", "Hebreos"] },
+    { "nombre": "Faraón", "tipo": "principal", "quien": "Rey de Egipto", "hizo": "Esclavizó a Israel, endureció su corazón ante las plagas y murió con su ejército en el Mar Rojo.", "tambien": ["Romanos"] },
+    { "nombre": "María", "tipo": "principal", "quien": "Hermana de Moisés y Aarón, profetisa", "hizo": "Cuidó a Moisés en el Nilo y dirigió el canto de las mujeres tras cruzar el mar.", "tambien": ["Números", "Miqueas"] },
+    { "nombre": "Josué", "tipo": "principal", "quien": "Ayudante de Moisés", "hizo": "Dirigió la batalla contra Amalec y acompañó a Moisés al monte Sinaí.", "tambien": ["Números", "Deuteronomio", "Josué"] },
+    { "nombre": "Jetro", "tipo": "secundario", "quien": "Sacerdote de Madián, suegro de Moisés", "hizo": "Acogió a Moisés y le aconsejó nombrar jueces para ayudarle." },
+    { "nombre": "Séfora", "tipo": "secundario", "quien": "Esposa de Moisés", "hizo": "Hija de Jetro, madre de los hijos de Moisés." },
+    { "nombre": "Sifra y Fúa", "tipo": "secundario", "quien": "Parteras hebreas", "hizo": "Temieron a Dios y no obedecieron la orden de matar a los niños." },
+    { "nombre": "La hija del faraón", "tipo": "secundario", "quien": "Princesa egipcia", "hizo": "Rescató a Moisés del río y lo adoptó como hijo." },
+    { "nombre": "Hur", "tipo": "secundario", "quien": "Líder de Israel", "hizo": "Sostuvo junto a Aarón los brazos de Moisés en la batalla contra Amalec." },
+    { "nombre": "Bezaleel", "tipo": "secundario", "quien": "Artesano de la tribu de Judá", "hizo": "Lleno del Espíritu de Dios, dirigió la construcción del tabernáculo." }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "1-juan",
+  "nombre": "1 Juan",
+  "autor": "Juan, apóstol",
+  "capitulos": 5,
+  "abarca": "Una carta sobre la luz, el amor y la seguridad de la vida eterna",
+  "versiculo": { "texto": "Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad.", "cita": "1 Juan 1:9" },
+  "introduccion": [
+    "Juan, ya anciano, escribe a sus \"hijitos\" en la fe. Algunos falsos maestros enseñaban que Jesús no había venido realmente en carne y que el pecado no importaba.",
+    "Juan responde con tres pruebas de la fe verdadera: creer que Jesús es el Hijo de Dios hecho hombre, obedecer sus mandamientos y amar a los hermanos.",
+    "Su propósito es que los creyentes sepan con seguridad que tienen vida eterna (5:13)."
+  ],
+  "partes": [
+    {
+      "titulo": "Andar en la luz",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Juan da testimonio de lo que vio, oyó y tocó: Jesús, la Palabra de vida. Dios es luz y en Él no hay tinieblas. Si decimos que no tenemos pecado, nos engañamos, pero si confesamos nuestros pecados, Él es fiel para perdonarnos.",
+        "Si alguno peca, tenemos un abogado ante el Padre: Jesucristo el justo. El que dice conocer a Dios debe guardar sus mandamientos y andar como Él anduvo.",
+        "Pide no amar al mundo ni las cosas del mundo, porque el mundo pasa. Advierte que han surgido muchos anticristos, que niegan que Jesús es el Cristo."
+      ],
+      "hechos": ["Lo que vimos y tocamos", "Dios es luz", "Si confesamos nuestros pecados", "Un abogado ante el Padre", "No améis al mundo"]
+    },
+    {
+      "titulo": "Hijos de Dios",
+      "capitulos": "3",
+      "parrafos": [
+        "\"Mirad cuál amor nos ha dado el Padre, para que seamos llamados hijos de Dios\". Cuando Él se manifieste, seremos semejantes a Él.",
+        "El que es nacido de Dios no practica el pecado. En esto conocemos el amor: en que Él dio su vida por nosotros, y también nosotros debemos dar la vida por los hermanos.",
+        "No hay que amar de palabra ni de lengua, sino de hecho y en verdad."
+      ],
+      "hechos": ["Llamados hijos de Dios", "Seremos semejantes a Él", "Amar de hecho y en verdad"]
+    },
+    {
+      "titulo": "Dios es amor",
+      "capitulos": "4",
+      "parrafos": [
+        "Juan pide probar los espíritus: todo espíritu que confiesa que Jesucristo vino en carne es de Dios. Mayor es el que está en ustedes que el que está en el mundo.",
+        "\"Dios es amor\". Él mostró su amor enviando a su Hijo como propiciación por nuestros pecados. Nosotros amamos porque Él nos amó primero.",
+        "En el amor no hay temor, porque el perfecto amor echa fuera el temor. El que dice amar a Dios y odia a su hermano es mentiroso."
+      ],
+      "hechos": ["Probad los espíritus", "Mayor es el que está en vosotros", "Dios es amor", "El perfecto amor echa fuera el temor"]
+    },
+    {
+      "titulo": "La seguridad de la vida eterna",
+      "capitulos": "5",
+      "parrafos": [
+        "El que cree que Jesús es el Cristo es nacido de Dios, y su fe vence al mundo.",
+        "Dios nos ha dado vida eterna en su Hijo: \"El que tiene al Hijo, tiene la vida\". Juan escribe para que sepan que tienen vida eterna.",
+        "Podemos confiar en que Dios nos oye cuando pedimos conforme a su voluntad. Termina: \"Hijitos, guardaos de los ídolos\"."
+      ],
+      "hechos": ["La fe vence al mundo", "El que tiene al Hijo tiene la vida", "Para que sepáis", "Guardaos de los ídolos"]
+    }
+  ],
+  "cierre": "1 Juan da seguridad a los que creen. 2 Juan y 3 Juan son cartas cortas que siguen el mismo mensaje.",
+  "temas": [
+    { "nombre": "Dios es luz", "descripcion": "Andar con Dios significa vivir en la verdad y confesar el pecado.", "donde": "Cap. 1" },
+    { "nombre": "Dios es amor", "descripcion": "El amor de Dios se mostró en Jesús y se ve en cómo amamos.", "donde": "Caps. 3–4" },
+    { "nombre": "Jesús vino en carne", "descripcion": "Jesús es verdadero Dios y verdadero hombre.", "donde": "Caps. 1, 4" },
+    { "nombre": "Seguridad de salvación", "descripcion": "El que cree en el Hijo puede saber que tiene vida eterna.", "donde": "Cap. 5" },
+    { "nombre": "Obediencia", "descripcion": "Conocer a Dios se demuestra guardando sus mandamientos.", "donde": "Caps. 2–3" }
+  ],
+  "personajes": [
+    { "nombre": "Juan", "tipo": "principal", "quien": "Apóstol, testigo de Jesús", "hizo": "Escribió a sus hijos espirituales sobre el amor y la seguridad de la salvación.", "tambien": ["Juan", "2 Juan", "3 Juan", "Apocalipsis"] },
+    { "nombre": "Los anticristos", "tipo": "secundario", "quien": "Falsos maestros", "hizo": "Negaban que Jesús es el Cristo venido en carne." },
+    { "nombre": "Caín", "tipo": "secundario", "quien": "Hijo de Adán", "hizo": "Es ejemplo de quien odia a su hermano." }
+  ]
+}

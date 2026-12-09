@@ -1,0 +1,85 @@
+{
+  "id": "2-reyes",
+  "nombre": "2 Reyes",
+  "autor": "Desconocido (tradición: Jeremías)",
+  "capitulos": 25,
+  "abarca": "Desde el ministerio de Eliseo hasta la caída de Israel y la destrucción de Jerusalén",
+  "versiculo": { "texto": "No tengas miedo, porque más son los que están con nosotros que los que están con ellos.", "cita": "2 Reyes 6:16" },
+  "introduccion": [
+    "2 Reyes continúa la historia de los dos reinos. Comienza con el profeta Eliseo, que hace muchos milagros, y sigue con los reyes de Israel y de Judá.",
+    "Casi todos los reyes del norte se apartan de Dios, y en el año 722 a.C. Asiria conquista Israel. Judá dura más tiempo gracias a reyes fieles como Ezequías y Josías, pero también cae ante Babilonia en el 586 a.C.",
+    "El libro explica por qué el pueblo terminó en el exilio: por su idolatría, a pesar de los muchos profetas que Dios envió."
+  ],
+  "partes": [
+    {
+      "titulo": "Eliseo, sucesor de Elías",
+      "capitulos": "1 al 8",
+      "parrafos": [
+        "Elías y Eliseo cruzan el Jordán, que se abre al golpearlo con el manto. Un carro de fuego los separa y Elías sube al cielo en un torbellino. Eliseo pide una doble porción de su espíritu, toma su manto y comienza su ministerio.",
+        "Eliseo hace muchos milagros: multiplica el aceite de una viuda para pagar sus deudas, resucita al hijo de una mujer de Sunem, sana una olla de comida envenenada y alimenta a cien hombres con veinte panes.",
+        "Naamán, general sirio con lepra, recibe la orden de lavarse siete veces en el Jordán. Primero se ofende, pero obedece y queda sano. El siervo de Eliseo, Giezi, le pide dinero a escondidas y queda con la lepra de Naamán.",
+        "Cuando el ejército sirio rodea a Eliseo, su siervo tiene miedo. Eliseo ora y el siervo ve los montes llenos de caballos y carros de fuego. Más tarde Samaria sufre un terrible sitio, y Dios lo termina de un día para otro, como anunció Eliseo."
+      ],
+      "hechos": ["Elías sube en un torbellino", "La doble porción", "El aceite de la viuda", "Naamán sanado", "Los carros de fuego"]
+    },
+    {
+      "titulo": "Jehú, Joás y la caída del norte",
+      "capitulos": "9 al 17",
+      "parrafos": [
+        "Eliseo manda ungir a Jehú como rey de Israel. Jehú mata al rey Joram y a Jezabel, y elimina a los adoradores de Baal. Pero sigue con los becerros de oro de Jeroboam.",
+        "En Judá, Atalía, madre del rey muerto, mata a la familia real y usurpa el trono. Un bebé, Joás, es escondido en el templo por seis años. El sacerdote Joiada lo proclama rey a los siete años, y Joás repara el templo.",
+        "Eliseo muere. Tiempo después, un muerto revive al tocar sus huesos. Se suceden reyes en ambos reinos, la mayoría infieles.",
+        "En el año 722 a.C. Asiria conquista Samaria y deporta a Israel. El capítulo 17 explica que fue por adorar ídolos y no escuchar a los profetas. Los asirios traen otros pueblos, que mezclan su religión con la de Israel: así se originan los samaritanos."
+      ],
+      "hechos": ["Jehú elimina el culto a Baal", "Muerte de Jezabel", "Joás escondido en el templo", "Muerte de Eliseo", "Caída de Samaria"]
+    },
+    {
+      "titulo": "Ezequías y Manasés",
+      "capitulos": "18 al 21",
+      "parrafos": [
+        "Ezequías, rey de Judá, confía en Dios como ninguno: quita los ídolos y destruye la serpiente de bronce que el pueblo adoraba. Senaquerib, rey de Asiria, rodea Jerusalén y se burla de Dios.",
+        "Ezequías extiende la carta del enemigo delante de Dios y ora. El profeta Isaías anuncia la liberación. Esa noche el ángel de Jehová mata a 185.000 asirios y Senaquerib vuelve a su tierra.",
+        "Ezequías enferma de muerte, ora llorando y Dios le da quince años más, con la señal de una sombra que retrocede. Luego muestra todos sus tesoros a mensajeros de Babilonia, e Isaías anuncia que un día todo será llevado allá.",
+        "Su hijo Manasés es el peor rey de Judá: reconstruye los altares de Baal, sacrifica a su hijo y llena Jerusalén de sangre inocente."
+      ],
+      "hechos": ["Ezequías confía en Dios", "Asiria rodea Jerusalén", "Mueren 185.000 asirios", "Quince años más de vida", "La maldad de Manasés"]
+    },
+    {
+      "titulo": "Josías y la caída de Jerusalén",
+      "capitulos": "22 al 25",
+      "parrafos": [
+        "Josías llega al trono a los ocho años. Al reparar el templo, el sacerdote Hilcías encuentra el libro de la ley. Al oírlo, Josías rasga sus vestidos, renueva el pacto, destruye la idolatría y celebra una Pascua como no se había hecho en siglos.",
+        "Josías muere en batalla en Meguido. Sus sucesores vuelven a hacer lo malo. Nabucodonosor, rey de Babilonia, invade Judá y deporta al rey Joaquín y a muchos líderes.",
+        "Sedequías, el último rey, se rebela. Babilonia sitia Jerusalén, captura a Sedequías y lo deja ciego. En el año 586 a.C. el templo, el palacio y la ciudad son quemados, y el pueblo es llevado al exilio.",
+        "El libro termina con un rayo de esperanza: Joaquín es liberado de la cárcel en Babilonia y come a la mesa del rey."
+      ],
+      "hechos": ["Se encuentra el libro de la ley", "Reformas de Josías", "Primera deportación", "Destrucción del templo", "Joaquín liberado"]
+    }
+  ],
+  "cierre": "2 Reyes termina con el pueblo en el exilio, pero con la línea de David todavía viva. Esdras y Nehemías contarán el regreso a la tierra.",
+  "temas": [
+    { "nombre": "Dios envía profetas", "descripcion": "Antes del juicio, Dios llama una y otra vez al pueblo a arrepentirse.", "donde": "Cap. 17" },
+    { "nombre": "La idolatría lleva a la ruina", "descripcion": "Ambos reinos caen por adorar otros dioses.", "donde": "Caps. 17, 21–25" },
+    { "nombre": "El poder de Dios en la debilidad", "descripcion": "Eliseo muestra el cuidado de Dios por viudas, enfermos y pobres.", "donde": "Caps. 4–6" },
+    { "nombre": "La oración en la crisis", "descripcion": "Ezequías presenta su problema a Dios y Dios lo libra.", "donde": "Caps. 19–20" },
+    { "nombre": "El poder de la Palabra", "descripcion": "Redescubrir la ley trae arrepentimiento y renovación.", "donde": "Cap. 22" },
+    { "nombre": "Esperanza en el juicio", "descripcion": "Aun en el exilio, Dios conserva la línea de David.", "donde": "Cap. 25" }
+  ],
+  "personajes": [
+    { "nombre": "Eliseo", "tipo": "principal", "quien": "Profeta, sucesor de Elías", "hizo": "Recibió doble porción del espíritu de Elías e hizo muchos milagros.", "tambien": ["1 Reyes", "Lucas"] },
+    { "nombre": "Elías", "tipo": "principal", "quien": "Profeta", "hizo": "Fue llevado al cielo en un torbellino sin morir.", "tambien": ["1 Reyes", "Malaquías", "Mateo"] },
+    { "nombre": "Ezequías", "tipo": "principal", "quien": "Rey de Judá", "hizo": "Confió en Dios frente a Asiria y recibió quince años más de vida.", "tambien": ["2 Crónicas", "Isaías"] },
+    { "nombre": "Josías", "tipo": "principal", "quien": "Rey de Judá", "hizo": "Encontró el libro de la ley y llevó a cabo una gran reforma.", "tambien": ["2 Crónicas", "Jeremías"] },
+    { "nombre": "Naamán", "tipo": "principal", "quien": "General del ejército sirio", "hizo": "Fue sanado de la lepra al lavarse siete veces en el Jordán.", "tambien": ["Lucas"] },
+    { "nombre": "Jehú", "tipo": "secundario", "quien": "Rey de Israel", "hizo": "Eliminó la casa de Acab y el culto a Baal." },
+    { "nombre": "Atalía", "tipo": "secundario", "quien": "Reina usurpadora de Judá", "hizo": "Mató a la familia real para gobernar." },
+    { "nombre": "Joás", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "Fue escondido de niño en el templo y luego lo reparó." },
+    { "nombre": "La sunamita", "tipo": "secundario", "quien": "Mujer de Sunem", "hizo": "Hospedó a Eliseo y vio resucitar a su hijo." },
+    { "nombre": "Giezi", "tipo": "secundario", "quien": "Siervo de Eliseo", "hizo": "Pidió dinero a Naamán con engaño y quedó leproso." },
+    { "nombre": "Isaías", "tipo": "secundario", "quien": "Profeta", "hizo": "Aconsejó a Ezequías y anunció la liberación de Jerusalén." },
+    { "nombre": "Manasés", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "Fue el rey más malvado de Judá." },
+    { "nombre": "Senaquerib", "tipo": "secundario", "quien": "Rey de Asiria", "hizo": "Rodeó Jerusalén y tuvo que retirarse." },
+    { "nombre": "Nabucodonosor", "tipo": "secundario", "quien": "Rey de Babilonia", "hizo": "Conquistó Judá y destruyó Jerusalén." },
+    { "nombre": "Sedequías", "tipo": "secundario", "quien": "Último rey de Judá", "hizo": "Se rebeló contra Babilonia y fue llevado ciego al exilio." }
+  ]
+}

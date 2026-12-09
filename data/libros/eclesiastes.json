@@ -1,0 +1,66 @@
+{
+  "id": "eclesiastes",
+  "nombre": "Eclesiastés",
+  "autor": "Salomón (el Predicador)",
+  "capitulos": 12,
+  "abarca": "Una reflexión sobre el sentido de la vida \"debajo del sol\"",
+  "versiculo": { "texto": "El fin de todo el discurso oído es este: Teme a Dios, y guarda sus mandamientos; porque esto es el todo del hombre.", "cita": "Eclesiastés 12:13" },
+  "introduccion": [
+    "Eclesiastés es la reflexión de un hombre sabio, el Predicador, que buscó el sentido de la vida en todo lo que el mundo ofrece: sabiduría, placeres, trabajo y riquezas.",
+    "Su conclusión es que, sin Dios, todo es \"vanidad\": algo pasajero, como el vapor o un soplo. La expresión \"debajo del sol\" se refiere a la vida vista solo desde lo terrenal.",
+    "No es un libro pesimista: invita a disfrutar la vida como regalo de Dios y a vivir para Él."
+  ],
+  "partes": [
+    {
+      "titulo": "Todo es vanidad",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "El Predicador comienza: \"Vanidad de vanidades, todo es vanidad\". El sol sale y se pone, los ríos van al mar, las generaciones pasan, y no hay nada nuevo debajo del sol.",
+        "Busca sentido en la sabiduría, pero descubre que mucho conocimiento trae también mucha tristeza. Prueba los placeres, construye casas y jardines, acumula riquezas, siervos y música. Nada le llena.",
+        "Ve que el sabio y el necio mueren igual y que lo que uno construye lo hereda otro. Concluye que comer, beber y disfrutar del trabajo es un regalo de la mano de Dios."
+      ],
+      "hechos": ["Vanidad de vanidades", "Nada nuevo debajo del sol", "La búsqueda en el placer", "Disfrutar es don de Dios"]
+    },
+    {
+      "titulo": "Un tiempo para todo",
+      "capitulos": "3 al 6",
+      "parrafos": [
+        "\"Todo tiene su tiempo\": tiempo de nacer y de morir, de llorar y de reír, de callar y de hablar. Dios hizo todo hermoso en su tiempo y puso eternidad en el corazón del hombre.",
+        "El Predicador observa la injusticia en los tribunales, las lágrimas de los oprimidos y la envidia detrás del trabajo. Enseña que mejores son dos que uno, y que el cordón de tres dobleces no se rompe pronto.",
+        "Aconseja ir a la casa de Dios a escuchar más que a hablar y cumplir lo que uno promete. Advierte que el que ama el dinero nunca se saciará de él."
+      ],
+      "hechos": ["Todo tiene su tiempo", "Eternidad en el corazón", "Mejores son dos que uno", "El amor al dinero"]
+    },
+    {
+      "titulo": "Sabiduría para una vida incierta",
+      "capitulos": "7 al 10",
+      "parrafos": [
+        "Da consejos breves: mejor es el buen nombre que el buen perfume, y mejor el fin de un negocio que su principio. Reconoce que no hay hombre justo que nunca peque.",
+        "Nadie puede entender del todo las obras de Dios. Muchas veces el malo prospera y el justo sufre, y el tiempo y la ocasión le llegan a todos.",
+        "Invita a vivir con gozo, disfrutar con la esposa amada y hacer todo lo que se pueda hacer con todas las fuerzas. La sabiduría vale más que la fuerza, aunque a veces no se valore."
+      ],
+      "hechos": ["Mejor el buen nombre", "No hay justo que no peque", "Vive con gozo"]
+    },
+    {
+      "titulo": "Acuérdate de tu Creador",
+      "capitulos": "11 al 12",
+      "parrafos": [
+        "Anima a ser generoso y a trabajar sin esperar condiciones perfectas: \"Echa tu pan sobre las aguas\".",
+        "Llama a los jóvenes: \"Acuérdate de tu Creador en los días de tu juventud\", antes de que lleguen los años difíciles. Describe la vejez con imágenes poéticas hasta que el polvo vuelve a la tierra y el espíritu a Dios.",
+        "Concluye: teme a Dios y guarda sus mandamientos, porque Dios traerá a juicio toda obra."
+      ],
+      "hechos": ["Echa tu pan sobre las aguas", "Acuérdate de tu Creador", "Teme a Dios"]
+    }
+  ],
+  "cierre": "Eclesiastés muestra que solo Dios da sentido a la vida. Le sigue Cantares, un poema sobre el amor.",
+  "temas": [
+    { "nombre": "La vanidad de la vida sin Dios", "descripcion": "Nada de lo terrenal llena el corazón por sí solo.", "donde": "Caps. 1–2" },
+    { "nombre": "El tiempo de Dios", "descripcion": "Cada cosa tiene su momento en el plan de Dios.", "donde": "Cap. 3" },
+    { "nombre": "Disfrutar como regalo", "descripcion": "La comida, el trabajo y el amor son dones de Dios.", "donde": "Caps. 2, 5, 9" },
+    { "nombre": "La muerte", "descripcion": "Todos moriremos, y eso nos lleva a vivir con sabiduría.", "donde": "Caps. 3, 9, 12" },
+    { "nombre": "Temer a Dios", "descripcion": "La conclusión del libro: vivir para Dios es el todo del hombre.", "donde": "Cap. 12" }
+  ],
+  "personajes": [
+    { "nombre": "El Predicador", "tipo": "principal", "quien": "Hijo de David, rey en Jerusalén (tradicionalmente Salomón)", "hizo": "Buscó el sentido de la vida en todo y concluyó que lo único que vale es temer a Dios.", "tambien": ["1 Reyes", "Proverbios"] }
+  ]
+}

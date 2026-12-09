@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>La Biblia resumida</title>
+
+  <!-- Datos para instalar la app en el celular -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1E2A44">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Biblia resumida">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+
+  <!-- Letras: Lora para títulos, Inter para el texto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- Aquí se dibuja cada pantalla -->
+  <main id="app"></main>
+
+  <!-- Menú inferior -->
+  <nav id="menu" class="menu">
+    <a href="#/" data-ruta="inicio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M12 7v6M9 10h6"/></svg>
+      Libros
+    </a>
+    <a href="#/personajes" data-ruta="personajes">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 5.5 5"/></svg>
+      Personajes
+    </a>
+    <a href="#/favoritos" data-ruta="favoritos">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-8-4.7-8-10.5a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 10.5-8 10.5z"/></svg>
+      Favoritos
+    </a>
+    <a href="#/avance" data-ruta="avance">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+      Avance
+    </a>
+  </nav>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

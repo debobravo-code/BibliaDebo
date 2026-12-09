@@ -1,0 +1,76 @@
+{
+  "id": "efesios",
+  "nombre": "Efesios",
+  "autor": "Pablo",
+  "capitulos": 6,
+  "abarca": "Una carta escrita desde la prisión sobre las riquezas que tenemos en Cristo y cómo vivirlas",
+  "versiculo": { "texto": "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios; no por obras, para que nadie se gloríe.", "cita": "Efesios 2:8-9" },
+  "introduccion": [
+    "Pablo escribió Efesios desde la cárcel a la iglesia de Éfeso, donde había vivido unos tres años.",
+    "La primera mitad (capítulos 1 al 3) explica lo que Dios ha hecho por nosotros en Cristo. La segunda (capítulos 4 al 6) explica cómo vivir de acuerdo con eso.",
+    "Habla de la iglesia como el cuerpo de Cristo, donde judíos y no judíos forman un solo pueblo."
+  ],
+  "partes": [
+    {
+      "titulo": "Bendecidos en Cristo",
+      "capitulos": "1",
+      "parrafos": [
+        "Pablo alaba a Dios, que nos bendijo con toda bendición espiritual en Cristo. Nos escogió antes de la fundación del mundo, nos adoptó como hijos y nos perdonó por su sangre.",
+        "Los creyentes fueron sellados con el Espíritu Santo, que es la garantía de su herencia. Pablo ora para que conozcan la esperanza de su llamado y el poder de Dios que resucitó a Cristo."
+      ],
+      "hechos": ["Escogidos antes de la fundación del mundo", "Adoptados como hijos", "Sellados con el Espíritu"]
+    },
+    {
+      "titulo": "De la muerte a la vida",
+      "capitulos": "2 al 3",
+      "parrafos": [
+        "Estábamos muertos en nuestros pecados, pero Dios, rico en misericordia, nos dio vida con Cristo. \"Por gracia sois salvos por medio de la fe… no por obras\". Somos hechura suya, creados para buenas obras.",
+        "Cristo derribó la pared que separaba a judíos y no judíos, y de los dos hizo un solo pueblo. Somos miembros de la familia de Dios.",
+        "Pablo ora para que sean fortalecidos por el Espíritu, arraigados en amor, y comprendan la anchura, la longitud, la profundidad y la altura del amor de Cristo."
+      ],
+      "hechos": ["Por gracia sois salvos", "Un solo pueblo en Cristo", "La pared derribada", "El amor de Cristo"]
+    },
+    {
+      "titulo": "Andar como es digno",
+      "capitulos": "4 al 5:20",
+      "parrafos": [
+        "Pablo pide vivir con humildad y mantener la unidad: un cuerpo, un Espíritu, un Señor, una fe, un bautismo, un Dios y Padre. Cristo dio apóstoles, profetas, evangelistas, pastores y maestros para preparar a los creyentes y edificar la iglesia.",
+        "Hay que despojarse del viejo hombre y vestirse del nuevo. Hablar verdad, no pecar en el enojo, no robar, no decir palabras corrompidas y no contristar al Espíritu Santo. Perdonarse como Dios nos perdonó.",
+        "Pide andar en amor y como hijos de luz, y ser llenos del Espíritu, hablando entre sí con salmos y cánticos."
+      ],
+      "hechos": ["Un cuerpo y un Espíritu", "Los dones para la iglesia", "El viejo y el nuevo hombre", "Sed llenos del Espíritu"]
+    },
+    {
+      "titulo": "La familia y el trabajo",
+      "capitulos": "5:21 al 6:9",
+      "parrafos": [
+        "Pablo pide someterse unos a otros en el temor de Dios. Las esposas respeten a sus maridos, y los maridos amen a sus esposas como Cristo amó a la iglesia y se entregó por ella.",
+        "Los hijos obedezcan a sus padres, y los padres no provoquen a ira a sus hijos. Los siervos trabajen de corazón como para el Señor, y los amos los traten con justicia."
+      ],
+      "hechos": ["Cristo y la iglesia", "Hijos y padres", "Trabajar como para el Señor"]
+    },
+    {
+      "titulo": "La armadura de Dios",
+      "capitulos": "6:10 al 6:24",
+      "parrafos": [
+        "\"Fortaleceos en el Señor\". Nuestra lucha no es contra carne y sangre, sino contra fuerzas espirituales de maldad.",
+        "Hay que vestirse de toda la armadura de Dios: el cinturón de la verdad, la coraza de justicia, el calzado del evangelio de la paz, el escudo de la fe, el yelmo de la salvación y la espada del Espíritu, que es la palabra de Dios.",
+        "Pide orar en todo tiempo y por él, para hablar el evangelio con denuedo. Tíquico llevará la carta."
+      ],
+      "hechos": ["Nuestra lucha no es contra carne", "La armadura de Dios", "Orad en todo tiempo"]
+    }
+  ],
+  "cierre": "Efesios une la fe con la vida diaria. Filipenses, también escrita desde la cárcel, es una carta llena de gozo.",
+  "temas": [
+    { "nombre": "La gracia", "descripcion": "La salvación es un regalo, no un premio.", "donde": "Cap. 2" },
+    { "nombre": "Nuestra identidad en Cristo", "descripcion": "Escogidos, adoptados, perdonados y sellados.", "donde": "Cap. 1" },
+    { "nombre": "La iglesia", "descripcion": "El cuerpo de Cristo, donde todos somos uno.", "donde": "Caps. 2–4" },
+    { "nombre": "Vida nueva", "descripcion": "Dejar el viejo hombre y vivir en amor y luz.", "donde": "Caps. 4–5" },
+    { "nombre": "La familia", "descripcion": "El matrimonio refleja el amor de Cristo por la iglesia.", "donde": "Caps. 5–6" },
+    { "nombre": "La guerra espiritual", "descripcion": "Dios nos da su armadura para estar firmes.", "donde": "Cap. 6" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol, preso por Cristo", "hizo": "Escribió desde la cárcel sobre las riquezas de la gracia y la vida en Cristo.", "tambien": ["Hechos", "Filipenses", "Colosenses"] },
+    { "nombre": "Tíquico", "tipo": "secundario", "quien": "Hermano amado y fiel ministro", "hizo": "Llevó la carta y noticias de Pablo a Éfeso." }
+  ]
+}

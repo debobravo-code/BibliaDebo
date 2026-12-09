@@ -1,0 +1,57 @@
+{
+  "id": "tito",
+  "nombre": "Tito",
+  "autor": "Pablo",
+  "capitulos": 3,
+  "abarca": "Instrucciones a Tito para organizar las iglesias en la isla de Creta",
+  "versiculo": { "texto": "nos salvó, no por obras de justicia que nosotros hubiéramos hecho, sino por su misericordia.", "cita": "Tito 3:5" },
+  "introduccion": [
+    "Tito era un colaborador griego de Pablo. Pablo lo dejó en la isla de Creta para establecer líderes en las iglesias y corregir lo que faltaba.",
+    "Los cretenses tenían mala fama, y había falsos maestros. Pablo enseña que la sana doctrina debe producir una vida de buenas obras.",
+    "La carta une lo que creemos con cómo vivimos."
+  ],
+  "partes": [
+    {
+      "titulo": "Líderes para la iglesia",
+      "capitulos": "1",
+      "parrafos": [
+        "Pablo pide a Tito establecer ancianos en cada ciudad. Deben ser irreprensibles, fieles en su familia, hospitalarios, justos y capaces de enseñar la sana doctrina.",
+        "Advierte contra los falsos maestros que enseñan por ganancia y que profesan conocer a Dios, pero lo niegan con sus hechos."
+      ],
+      "hechos": ["Establecer ancianos", "Profesan conocer a Dios, pero lo niegan con sus hechos"]
+    },
+    {
+      "titulo": "Sana doctrina para cada grupo",
+      "capitulos": "2",
+      "parrafos": [
+        "Tito debe enseñar a los ancianos a ser sobrios, a las ancianas a enseñar el bien a las jóvenes, a los jóvenes a ser prudentes y a los siervos a ser fieles. Él mismo debe ser ejemplo de buenas obras.",
+        "La gracia de Dios se ha manifestado para salvación a todos, enseñándonos a vivir de forma sobria, justa y piadosa mientras esperamos la venida de Cristo."
+      ],
+      "hechos": ["Consejos para cada edad", "La gracia que enseña", "Esperando la venida de Cristo"]
+    },
+    {
+      "titulo": "Salvados para hacer el bien",
+      "capitulos": "3",
+      "parrafos": [
+        "Los creyentes deben respetar a las autoridades y ser amables con todos, recordando que antes también eran necios y desobedientes.",
+        "Dios nos salvó no por nuestras obras, sino por su misericordia, por el lavamiento de la regeneración y la renovación del Espíritu Santo. Por eso deben ocuparse en buenas obras.",
+        "Pide evitar discusiones necias y pide a Tito que vaya a verlo con Zenas y Apolos."
+      ],
+      "hechos": ["Respetar a las autoridades", "Nos salvó por su misericordia", "Ocuparse en buenas obras"]
+    }
+  ],
+  "cierre": "Tito une la fe y las buenas obras. Filemón es una carta personal sobre el perdón.",
+  "temas": [
+    { "nombre": "Líderes con buen carácter", "descripcion": "Los líderes deben vivir lo que enseñan.", "donde": "Cap. 1" },
+    { "nombre": "La sana doctrina", "descripcion": "La verdad bíblica produce una vida transformada.", "donde": "Cap. 2" },
+    { "nombre": "La gracia que educa", "descripcion": "La gracia no solo salva, también enseña a vivir.", "donde": "Cap. 2" },
+    { "nombre": "Salvos por misericordia", "descripcion": "La salvación es por la obra del Espíritu, no por méritos.", "donde": "Cap. 3" },
+    { "nombre": "Buenas obras", "descripcion": "Los salvados se dedican a hacer el bien.", "donde": "Caps. 2–3" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol", "hizo": "Instruyó a Tito sobre la organización de la iglesia.", "tambien": ["Hechos", "2 Corintios"] },
+    { "nombre": "Tito", "tipo": "principal", "quien": "Colaborador griego de Pablo", "hizo": "Fue dejado en Creta para establecer líderes en las iglesias.", "tambien": ["2 Corintios", "Gálatas"] },
+    { "nombre": "Zenas", "tipo": "secundario", "quien": "Intérprete de la ley", "hizo": "Pablo pide ayudarlo en su viaje." },
+    { "nombre": "Apolos", "tipo": "secundario", "quien": "Predicador", "hizo": "Pablo pide que no le falte nada en su viaje." }
+  ]
+}

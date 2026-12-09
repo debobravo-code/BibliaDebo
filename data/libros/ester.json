@@ -1,0 +1,71 @@
+{
+  "id": "ester",
+  "nombre": "Ester",
+  "autor": "Desconocido (tradición: Mardoqueo)",
+  "capitulos": 10,
+  "abarca": "La historia de una joven judía que llegó a ser reina de Persia y salvó a su pueblo",
+  "versiculo": { "texto": "¿Y quién sabe si para esta hora has llegado al reino?", "cita": "Ester 4:14" },
+  "introduccion": [
+    "Ester ocurre en Persia, con judíos que no regresaron a Jerusalén. Una joven huérfana se convierte en reina y arriesga su vida para salvar a su pueblo de un plan de exterminio.",
+    "Es un libro especial porque el nombre de Dios no aparece ni una sola vez. Sin embargo, su mano se ve detrás de cada \"coincidencia\".",
+    "Explica el origen de Purim, la fiesta judía que celebra esta liberación."
+  ],
+  "partes": [
+    {
+      "titulo": "Ester llega a ser reina",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "El rey Asuero hace un gran banquete y manda llamar a la reina Vasti para mostrar su belleza. Ella se niega, y el rey la destituye.",
+        "Se busca una nueva reina entre las jóvenes del reino. Ester, una huérfana judía criada por su primo Mardoqueo, es elegida. Por consejo de Mardoqueo, no revela que es judía.",
+        "Mardoqueo descubre un plan de dos guardias para matar al rey y avisa a Ester. Los culpables son castigados y el hecho queda escrito en las crónicas del rey."
+      ],
+      "hechos": ["Vasti destituida", "Ester elegida reina", "Mardoqueo salva al rey"]
+    },
+    {
+      "titulo": "El plan de Amán",
+      "capitulos": "3 al 4",
+      "parrafos": [
+        "El rey nombra a Amán como su principal funcionario y ordena que todos se inclinen ante él. Mardoqueo se niega. Amán, furioso, decide destruir no solo a Mardoqueo sino a todos los judíos.",
+        "Echa suertes (pur) para fijar la fecha, y con mentiras convence al rey de firmar un decreto para exterminar a los judíos en un solo día.",
+        "Mardoqueo se viste de luto y pide a Ester que interceda ante el rey. Ella teme, porque presentarse sin ser llamada podía costarle la vida. Mardoqueo le responde: \"¿quién sabe si para esta hora has llegado al reino?\". Ester pide que todos ayunen tres días y dice: \"si perezco, que perezca\"."
+      ],
+      "hechos": ["Mardoqueo no se inclina", "El decreto contra los judíos", "Si perezco, que perezca"]
+    },
+    {
+      "titulo": "Ester actúa",
+      "capitulos": "5 al 7",
+      "parrafos": [
+        "Ester se presenta ante el rey, y él extiende su cetro de oro y la recibe. Ella lo invita junto a Amán a un banquete, y luego a un segundo banquete.",
+        "Amán, feliz pero aún furioso con Mardoqueo, prepara una horca para él. Esa noche el rey no puede dormir, se hace leer las crónicas y descubre que Mardoqueo nunca fue premiado por salvarle la vida.",
+        "A la mañana siguiente, el rey le pide a Amán ideas para honrar a alguien. Amán, creyendo que se trata de él, sugiere un gran desfile, y termina teniendo que pasear a Mardoqueo por la ciudad.",
+        "En el segundo banquete, Ester revela que es judía y que Amán quiere destruir a su pueblo. El rey se enfurece, y Amán es colgado en la misma horca que preparó para Mardoqueo."
+      ],
+      "hechos": ["El cetro de oro", "La noche sin sueño del rey", "Mardoqueo honrado", "Amán en su propia horca"]
+    },
+    {
+      "titulo": "Liberación y Purim",
+      "capitulos": "8 al 10",
+      "parrafos": [
+        "Como un decreto del rey no se podía anular, Asuero firma uno nuevo que permite a los judíos defenderse. El día señalado, los judíos vencen a sus enemigos.",
+        "Mardoqueo es nombrado segundo en el reino. Los judíos instituyen la fiesta de Purim, que se celebra cada año para recordar cómo el luto se convirtió en alegría."
+      ],
+      "hechos": ["El nuevo decreto", "Los judíos se defienden", "La fiesta de Purim", "Mardoqueo exaltado"]
+    }
+  ],
+  "cierre": "Ester cierra los libros históricos del Antiguo Testamento. Siguen los libros poéticos, comenzando por Job.",
+  "temas": [
+    { "nombre": "La providencia de Dios", "descripcion": "Aunque no se nombra, Dios guía cada detalle para salvar a su pueblo.", "donde": "Todo el libro" },
+    { "nombre": "Valentía", "descripcion": "Ester arriesga su vida para hacer lo correcto.", "donde": "Caps. 4–5" },
+    { "nombre": "Propósito", "descripcion": "Dios pone a sus hijos en lugares estratégicos para un momento específico.", "donde": "Cap. 4" },
+    { "nombre": "El orgullo cae", "descripcion": "Amán termina en la trampa que preparó para otro.", "donde": "Caps. 6–7" },
+    { "nombre": "Ayuno y oración", "descripcion": "Ester y su pueblo ayunan antes de actuar.", "donde": "Cap. 4" }
+  ],
+  "personajes": [
+    { "nombre": "Ester", "tipo": "principal", "quien": "Joven judía, reina de Persia", "hizo": "Arriesgó su vida ante el rey y salvó a su pueblo del exterminio.", "tambien": [] },
+    { "nombre": "Mardoqueo", "tipo": "principal", "quien": "Primo y tutor de Ester", "hizo": "Salvó al rey de un complot, se negó a inclinarse ante Amán y fue exaltado.", "tambien": [] },
+    { "nombre": "Amán", "tipo": "principal", "quien": "Alto funcionario del rey", "hizo": "Planeó destruir a los judíos y murió en la horca que preparó para Mardoqueo.", "tambien": [] },
+    { "nombre": "Asuero", "tipo": "principal", "quien": "Rey de Persia", "hizo": "Eligió a Ester como reina y permitió a los judíos defenderse.", "tambien": [] },
+    { "nombre": "Vasti", "tipo": "secundario", "quien": "Primera reina", "hizo": "Se negó a presentarse ante el rey y fue destituida." },
+    { "nombre": "Hatac", "tipo": "secundario", "quien": "Siervo de Ester", "hizo": "Llevó los mensajes entre Ester y Mardoqueo." }
+  ]
+}

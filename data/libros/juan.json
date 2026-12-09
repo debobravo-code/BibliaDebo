@@ -1,0 +1,102 @@
+{
+  "id": "juan",
+  "nombre": "Juan",
+  "autor": "Juan, apóstol, \"el discípulo amado\"",
+  "capitulos": 21,
+  "abarca": "Las señales, enseñanzas, muerte y resurrección de Jesús, el Hijo de Dios",
+  "versiculo": { "texto": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.", "cita": "Juan 3:16" },
+  "introduccion": [
+    "Juan es distinto a los otros tres evangelios. Se centra en quién es Jesús: el Verbo eterno de Dios que se hizo hombre.",
+    "Juan elige siete señales (milagros) y siete frases de Jesús que comienzan con \"Yo soy\", que revelan su identidad.",
+    "Él mismo explica su propósito: lo escribió para que creamos que Jesús es el Cristo, el Hijo de Dios, y para que creyendo tengamos vida en su nombre (20:31)."
+  ],
+  "partes": [
+    {
+      "titulo": "El Verbo se hizo carne",
+      "capitulos": "1",
+      "parrafos": [
+        "\"En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios\". Todo fue hecho por medio de Él. Era la luz verdadera. A los que lo recibieron les dio potestad de ser hechos hijos de Dios. Y el Verbo se hizo carne y habitó entre nosotros.",
+        "Juan el Bautista señala a Jesús: \"He aquí el Cordero de Dios, que quita el pecado del mundo\". Andrés, Pedro, Felipe y Natanael comienzan a seguirlo."
+      ],
+      "hechos": ["En el principio era el Verbo", "El Verbo se hizo carne", "El Cordero de Dios", "Los primeros discípulos"]
+    },
+    {
+      "titulo": "Señales y encuentros",
+      "capitulos": "2 al 6",
+      "parrafos": [
+        "En una boda en Caná, Jesús convierte el agua en vino: su primera señal. Expulsa a los mercaderes del templo.",
+        "Nicodemo, un fariseo, lo visita de noche. Jesús le dice que hay que nacer de nuevo, del agua y del Espíritu, y que Dios amó tanto al mundo que dio a su Hijo.",
+        "Junto a un pozo en Samaria, Jesús pide agua a una mujer y le ofrece agua viva. Le revela que Él es el Mesías, y ella trae a todo su pueblo a conocerlo. Luego sana al hijo de un oficial a distancia y a un paralítico en el estanque de Betesda.",
+        "Alimenta a cinco mil y camina sobre el mar. Declara: \"Yo soy el pan de vida\". Muchos se van, y Pedro dice: \"Señor, ¿a quién iremos? Tú tienes palabras de vida eterna\"."
+      ],
+      "hechos": ["El agua convertida en vino", "Nicodemo y el nuevo nacimiento", "La mujer samaritana", "El paralítico de Betesda", "Yo soy el pan de vida"]
+    },
+    {
+      "titulo": "La luz y el buen pastor",
+      "capitulos": "7 al 10",
+      "parrafos": [
+        "En la fiesta de los tabernáculos, Jesús invita: \"Si alguno tiene sed, venga a mí y beba\", y habla de ríos de agua viva, refiriéndose al Espíritu.",
+        "Traen ante Él a una mujer sorprendida en adulterio. Jesús dice: \"El que de vosotros esté sin pecado sea el primero en arrojar la piedra\". Todos se van, y Él le dice: \"Vete, y no peques más\".",
+        "Declara: \"Yo soy la luz del mundo\" y \"Antes que Abraham fuese, yo soy\". Sana a un hombre ciego de nacimiento, que es expulsado de la sinagoga por defender a Jesús.",
+        "Se presenta como la puerta y el buen pastor que da su vida por las ovejas: \"Yo y el Padre uno somos\"."
+      ],
+      "hechos": ["Ríos de agua viva", "La mujer adúltera", "Yo soy la luz del mundo", "El ciego de nacimiento", "Yo soy el buen pastor"]
+    },
+    {
+      "titulo": "Lázaro y la entrada a Jerusalén",
+      "capitulos": "11 al 12",
+      "parrafos": [
+        "Lázaro, amigo de Jesús, muere. Jesús le dice a Marta: \"Yo soy la resurrección y la vida\". Ante la tumba, Jesús llora, y luego grita: \"¡Lázaro, ven fuera!\". El muerto sale vivo.",
+        "Por este milagro, el sumo sacerdote Caifás y los líderes deciden matar a Jesús. María, hermana de Lázaro, unge los pies de Jesús con un perfume muy caro.",
+        "Jesús entra en Jerusalén y anuncia que el grano de trigo debe morir para dar mucho fruto."
+      ],
+      "hechos": ["Yo soy la resurrección y la vida", "Jesús lloró", "Lázaro resucitado", "María unge a Jesús", "La entrada triunfal"]
+    },
+    {
+      "titulo": "En el aposento alto",
+      "capitulos": "13 al 17",
+      "parrafos": [
+        "En la última cena, Jesús lava los pies de sus discípulos como ejemplo de servicio. Anuncia que Judas lo traicionará y que Pedro lo negará. Les da un mandamiento nuevo: que se amen unos a otros como Él los amó.",
+        "Los consuela: va a preparar lugar para ellos. \"Yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí\". Promete enviar al Consolador, el Espíritu Santo.",
+        "Dice: \"Yo soy la vid, vosotros los pámpanos\": separados de Él nada pueden hacer. Les advierte que el mundo los odiará, pero que tengan ánimo porque Él venció al mundo.",
+        "Ora por sí mismo, por sus discípulos y por todos los que creerán, pidiendo que sean uno."
+      ],
+      "hechos": ["Jesús lava los pies", "El mandamiento nuevo", "Yo soy el camino", "La promesa del Espíritu", "La vid y los pámpanos", "La oración de Jesús"]
+    },
+    {
+      "titulo": "La cruz y la resurrección",
+      "capitulos": "18 al 21",
+      "parrafos": [
+        "Jesús es arrestado en un huerto. Pedro le corta la oreja a un siervo y luego niega a Jesús tres veces. Pilato le pregunta si es rey, y Jesús responde que su reino no es de este mundo.",
+        "Jesús es crucificado. Desde la cruz encarga su madre a Juan. Dice \"Consumado es\" y entrega su espíritu. Nicodemo y José de Arimatea lo sepultan.",
+        "María Magdalena encuentra la tumba vacía y Jesús resucitado la llama por su nombre. Se aparece a los discípulos. Tomás no cree hasta verlo, y luego exclama: \"¡Señor mío, y Dios mío!\".",
+        "Junto al mar de Tiberias, Jesús prepara desayuno a sus discípulos tras una pesca milagrosa. Le pregunta tres veces a Pedro \"¿me amas?\" y lo restaura: \"Apacienta mis ovejas\"."
+      ],
+      "hechos": ["Mi reino no es de este mundo", "Consumado es", "María Magdalena ve a Jesús", "¡Señor mío, y Dios mío!", "Pedro restaurado"]
+    }
+  ],
+  "cierre": "Juan termina diciendo que, si se escribieran todas las cosas que hizo Jesús, no cabrían los libros en el mundo. Hechos cuenta lo que pasó después de la resurrección.",
+  "temas": [
+    { "nombre": "Jesús es Dios", "descripcion": "El Verbo eterno se hizo hombre.", "donde": "Caps. 1, 8, 10, 20" },
+    { "nombre": "Creer y tener vida", "descripcion": "Quien cree en Jesús tiene vida eterna.", "donde": "Caps. 3, 20" },
+    { "nombre": "Los \"Yo soy\"", "descripcion": "Pan de vida, luz, puerta, buen pastor, resurrección, camino y vid.", "donde": "Caps. 6–15" },
+    { "nombre": "El amor", "descripcion": "Dios amó al mundo, y los discípulos deben amarse unos a otros.", "donde": "Caps. 3, 13, 15" },
+    { "nombre": "El Espíritu Santo", "descripcion": "Jesús promete al Consolador que guiará a toda verdad.", "donde": "Caps. 14–16" },
+    { "nombre": "Restauración", "descripcion": "Jesús perdona y vuelve a llamar a Pedro.", "donde": "Cap. 21" }
+  ],
+  "personajes": [
+    { "nombre": "Jesús", "tipo": "principal", "quien": "El Verbo hecho carne, Hijo de Dios", "hizo": "Hizo señales, se reveló como el \"Yo soy\", dio su vida y resucitó.", "tambien": ["Mateo", "Marcos", "Lucas", "Apocalipsis"] },
+    { "nombre": "Pedro", "tipo": "principal", "quien": "Apóstol", "hizo": "Lo negó tres veces y fue restaurado por Jesús junto al mar.", "tambien": ["Mateo", "Hechos", "1 Pedro"] },
+    { "nombre": "Juan", "tipo": "principal", "quien": "El discípulo amado", "hizo": "Estuvo junto a la cruz, recibió a María como madre y escribió este evangelio.", "tambien": ["Hechos", "1 Juan", "Apocalipsis"] },
+    { "nombre": "Nicodemo", "tipo": "principal", "quien": "Fariseo y maestro", "hizo": "Visitó a Jesús de noche y luego ayudó a sepultarlo.", "tambien": [] },
+    { "nombre": "La mujer samaritana", "tipo": "principal", "quien": "Mujer de Sicar", "hizo": "Conoció a Jesús en el pozo y llevó a su pueblo a Él.", "tambien": [] },
+    { "nombre": "Lázaro", "tipo": "principal", "quien": "Amigo de Jesús, de Betania", "hizo": "Fue resucitado después de cuatro días en la tumba.", "tambien": [] },
+    { "nombre": "Marta y María", "tipo": "secundario", "quien": "Hermanas de Lázaro", "hizo": "Marta confesó su fe y María ungió a Jesús." },
+    { "nombre": "Tomás", "tipo": "secundario", "quien": "Apóstol", "hizo": "Dudó de la resurrección y luego confesó a Jesús como Señor y Dios." },
+    { "nombre": "María Magdalena", "tipo": "secundario", "quien": "Discípula", "hizo": "Fue la primera en ver a Jesús resucitado." },
+    { "nombre": "Natanael", "tipo": "secundario", "quien": "Discípulo", "hizo": "Jesús lo vio bajo la higuera y lo llamó israelita sin engaño." },
+    { "nombre": "Caifás", "tipo": "secundario", "quien": "Sumo sacerdote", "hizo": "Dijo que convenía que un hombre muriera por el pueblo." },
+    { "nombre": "Pilato", "tipo": "secundario", "quien": "Gobernador romano", "hizo": "Preguntó \"¿Qué es la verdad?\" y entregó a Jesús." },
+    { "nombre": "Judas Iscariote", "tipo": "secundario", "quien": "Discípulo traidor", "hizo": "Entregó a Jesús en el huerto." }
+  ]
+}

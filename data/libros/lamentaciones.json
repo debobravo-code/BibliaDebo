@@ -1,0 +1,73 @@
+{
+  "id": "lamentaciones",
+  "nombre": "Lamentaciones",
+  "autor": "Jeremías (tradición)",
+  "capitulos": 5,
+  "abarca": "Cinco poemas de dolor por la destrucción de Jerusalén",
+  "versiculo": { "texto": "Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.", "cita": "Lamentaciones 3:22-23" },
+  "introduccion": [
+    "Lamentaciones son cinco poemas escritos después de que Babilonia destruyó Jerusalén y el templo. Expresan el dolor, la vergüenza y el luto del pueblo.",
+    "Cuatro de los poemas están escritos en forma de acróstico: cada verso empieza con una letra del alfabeto hebreo, en orden.",
+    "En el centro del libro, en medio de la oscuridad, brilla la esperanza: la misericordia de Dios es nueva cada mañana."
+  ],
+  "partes": [
+    {
+      "titulo": "La ciudad sola",
+      "capitulos": "1",
+      "parrafos": [
+        "Jerusalén es descrita como una viuda que llora de noche, sola y sin nadie que la consuele. Sus amigos la traicionaron y sus hijos fueron llevados cautivos.",
+        "La ciudad reconoce que sufre por su propio pecado y clama a Dios para que vea su aflicción."
+      ],
+      "hechos": ["Jerusalén como viuda", "Nadie la consuela", "Reconoce su pecado"]
+    },
+    {
+      "titulo": "La ira de Dios",
+      "capitulos": "2",
+      "parrafos": [
+        "El poeta describe cómo Dios mismo derribó los muros, el templo y el palacio, como un enemigo. Los niños desfallecen de hambre en las calles.",
+        "Los falsos profetas habían anunciado paz en lugar de llamar al arrepentimiento. El poema invita a derramar el corazón como agua delante del Señor."
+      ],
+      "hechos": ["Los muros derribados", "Hambre en la ciudad", "Los falsos profetas"]
+    },
+    {
+      "titulo": "Esperanza en medio del dolor",
+      "capitulos": "3",
+      "parrafos": [
+        "El poeta habla en primera persona de su sufrimiento: se siente encerrado, sin luz y sin respuesta.",
+        "De pronto cambia el tono: recuerda que por la misericordia de Jehová no han sido consumidos, que sus misericordias son nuevas cada mañana y que grande es su fidelidad. Bueno es esperar en silencio la salvación de Jehová.",
+        "Llama a examinar los caminos y volver a Dios, alzando el corazón y las manos a Él."
+      ],
+      "hechos": ["Sus misericordias son nuevas", "Grande es tu fidelidad", "Volvamos a Jehová"]
+    },
+    {
+      "titulo": "Antes y después",
+      "capitulos": "4",
+      "parrafos": [
+        "El poeta compara la gloria pasada de Jerusalén con su situación presente: el oro se oscureció, los nobles andan por las calles y las madres no tienen qué dar a sus hijos.",
+        "Señala que los pecados de los profetas y sacerdotes trajeron esta ruina. Termina anunciando que el castigo de Sion se cumplirá y que Edom también será juzgado."
+      ],
+      "hechos": ["El oro oscurecido", "El pecado de los líderes"]
+    },
+    {
+      "titulo": "Oración final",
+      "capitulos": "5",
+      "parrafos": [
+        "El último poema es una oración del pueblo. Pide a Dios que recuerde su humillación: han perdido su herencia, sus casas y su alegría.",
+        "Termina con un ruego: \"Vuélvenos, oh Jehová, a ti, y nos volveremos; renueva nuestros días como al principio\"."
+      ],
+      "hechos": ["Acuérdate de nosotros", "Vuélvenos a ti"]
+    }
+  ],
+  "cierre": "Lamentaciones muestra que se puede llorar ante Dios sin perder la esperanza. Le sigue Ezequiel, profeta que vivió el exilio en Babilonia.",
+  "temas": [
+    { "nombre": "El dolor ante Dios", "descripcion": "Está bien expresar la tristeza y el dolor delante de Dios.", "donde": "Todo el libro" },
+    { "nombre": "Consecuencias del pecado", "descripcion": "La destrucción fue el resultado de años de rebeldía.", "donde": "Caps. 1, 4" },
+    { "nombre": "La fidelidad de Dios", "descripcion": "Aun en la peor crisis, su misericordia no se acaba.", "donde": "Cap. 3" },
+    { "nombre": "Esperar en Dios", "descripcion": "Bueno es esperar en silencio su salvación.", "donde": "Cap. 3" },
+    { "nombre": "Arrepentimiento", "descripcion": "El camino de salida es volver a Dios.", "donde": "Caps. 3, 5" }
+  ],
+  "personajes": [
+    { "nombre": "Jeremías", "tipo": "principal", "quien": "Profeta, autor tradicional", "hizo": "Lloró por la destrucción de Jerusalén y expresó la esperanza en la misericordia de Dios.", "tambien": ["Jeremías"] },
+    { "nombre": "La hija de Sion", "tipo": "principal", "quien": "Jerusalén personificada", "hizo": "Habla como una mujer que llora por la pérdida de sus hijos y su gloria.", "tambien": [] }
+  ]
+}

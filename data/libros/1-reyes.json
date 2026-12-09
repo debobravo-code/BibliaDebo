@@ -1,0 +1,90 @@
+{
+  "id": "1-reyes",
+  "nombre": "1 Reyes",
+  "autor": "Desconocido (tradición: Jeremías)",
+  "capitulos": 22,
+  "abarca": "Desde el reinado de Salomón hasta la división del reino y el ministerio de Elías",
+  "versiculo": { "texto": "¿Hasta cuándo claudicaréis vosotros entre dos pensamientos? Si Jehová es Dios, seguidle; y si Baal, id en pos de él.", "cita": "1 Reyes 18:21" },
+  "introduccion": [
+    "1 Reyes comienza con el reino de Israel en su momento de mayor gloria bajo Salomón, quien construye el templo de Jerusalén.",
+    "Pero Salomón se aparta de Dios en su vejez, y tras su muerte el reino se divide en dos: Israel al norte, con diez tribus, y Judá al sur.",
+    "La segunda mitad presenta al profeta Elías, que enfrenta al rey Acab y a la reina Jezabel para llamar al pueblo a volver al verdadero Dios."
+  ],
+  "partes": [
+    {
+      "titulo": "Salomón llega al trono",
+      "capitulos": "1 al 4",
+      "parrafos": [
+        "David está anciano. Su hijo Adonías intenta proclamarse rey, pero el profeta Natán y Betsabé avisan a David, que hace ungir a Salomón. Antes de morir, David le encarga a Salomón andar en los caminos de Dios.",
+        "En Gabaón, Dios se aparece a Salomón en un sueño y le ofrece lo que quiera. Salomón pide sabiduría para gobernar, y Dios le da sabiduría, riquezas y honra.",
+        "Su sabiduría se ve cuando dos mujeres reclaman al mismo bebé: Salomón ordena partirlo en dos, y la verdadera madre se revela al preferir que lo entreguen a la otra. Israel vive en paz y prosperidad."
+      ],
+      "hechos": ["Salomón ungido rey", "Muerte de David", "Salomón pide sabiduría", "El juicio de las dos madres"]
+    },
+    {
+      "titulo": "El templo",
+      "capitulos": "5 al 8",
+      "parrafos": [
+        "Con madera de cedro enviada por Hiram, rey de Tiro, Salomón construye el templo en siete años. Está recubierto de oro por dentro y tiene el Lugar Santísimo, donde se guarda el arca.",
+        "En la dedicación, los sacerdotes llevan el arca al templo y la gloria de Dios lo llena como una nube. Salomón ora pidiendo que Dios escuche a quienes oren hacia ese lugar, incluso a los extranjeros, y bendice al pueblo."
+      ],
+      "hechos": ["Construcción del templo", "La gloria llena el templo", "La oración de Salomón"]
+    },
+    {
+      "titulo": "Gloria y caída de Salomón",
+      "capitulos": "9 al 11",
+      "parrafos": [
+        "Dios advierte a Salomón que, si se aparta, el templo será destruido. Salomón alcanza una riqueza enorme, y la reina de Sabá viaja a conocerlo y queda asombrada por su sabiduría.",
+        "Pero Salomón se casa con muchas mujeres extranjeras, 700 esposas y 300 concubinas, que en su vejez lo llevan a adorar a sus dioses.",
+        "Dios anuncia que le quitará el reino a su hijo, dejándole solo una tribu por amor a David. El profeta Ahías rasga un manto en doce partes y da diez a Jeroboam, anunciándole que reinará sobre diez tribus. Salomón muere tras reinar cuarenta años."
+      ],
+      "hechos": ["Visita de la reina de Sabá", "Las esposas de Salomón", "El manto en doce partes", "Muerte de Salomón"]
+    },
+    {
+      "titulo": "El reino se divide",
+      "capitulos": "12 al 16",
+      "parrafos": [
+        "Roboam, hijo de Salomón, rechaza el consejo de los ancianos y promete al pueblo un yugo más pesado. Las diez tribus del norte se separan y hacen rey a Jeroboam. Roboam queda con Judá y Benjamín.",
+        "Jeroboam, para que el pueblo no vaya a Jerusalén, pone becerros de oro en Bet-el y en Dan. Este pecado marcará a todos los reyes del norte.",
+        "Se suceden varios reyes. En Judá, Asa hace lo recto ante Dios. En Israel hay golpes de estado y asesinatos. Omri funda Samaria como capital, y su hijo Acab se casa con Jezabel, princesa de Sidón, que impone el culto a Baal."
+      ],
+      "hechos": ["Roboam y la división", "Los becerros de Jeroboam", "Omri funda Samaria", "Acab y Jezabel"]
+    },
+    {
+      "titulo": "El profeta Elías",
+      "capitulos": "17 al 22",
+      "parrafos": [
+        "Elías anuncia a Acab que no lloverá. Dios lo alimenta con cuervos junto al arroyo de Querit y luego por medio de una viuda en Sarepta, cuya harina y aceite no se acaban. Elías resucita al hijo de la viuda.",
+        "Tres años después, en el monte Carmelo, Elías desafía a 450 profetas de Baal: el Dios que responda con fuego será el verdadero. Baal no responde. Elías empapa su altar con agua y Dios envía fuego que lo consume todo. El pueblo grita \"¡Jehová es el Dios!\", y luego llega la lluvia.",
+        "Jezabel amenaza a Elías y él huye al desierto, deseando morir. Un ángel lo alimenta. En el monte Horeb, Dios no le habla en el viento, el terremoto ni el fuego, sino en un silbo apacible. Elías llama a Eliseo como su sucesor.",
+        "Acab desea la viña de Nabot, y Jezabel hace matar a Nabot con testigos falsos. Elías anuncia el juicio de Dios. Acab muere en batalla en Ramot de Galaad, como había anunciado el profeta Micaías."
+      ],
+      "hechos": ["Elías y los cuervos", "La viuda de Sarepta", "Fuego en el monte Carmelo", "El silbo apacible", "La viña de Nabot", "Muerte de Acab"]
+    }
+  ],
+  "cierre": "1 Reyes termina con la muerte de Acab y un reino dividido que se aleja de Dios. 2 Reyes continúa con Eliseo y la caída de ambos reinos.",
+  "temas": [
+    { "nombre": "Sabiduría", "descripcion": "Salomón pide sabiduría y Dios se la concede en abundancia.", "donde": "Caps. 3–4" },
+    { "nombre": "El templo", "descripcion": "El templo es el lugar de la presencia de Dios y de la oración.", "donde": "Caps. 6–8" },
+    { "nombre": "Un corazón dividido", "descripcion": "Incluso el más sabio cae si deja que su corazón se aparte de Dios.", "donde": "Cap. 11" },
+    { "nombre": "La idolatría", "descripcion": "Los becerros de Jeroboam y el culto a Baal llevan al pueblo a la ruina.", "donde": "Caps. 12–16" },
+    { "nombre": "El poder de Dios", "descripcion": "En el Carmelo Dios muestra que solo Él es el verdadero Dios.", "donde": "Cap. 18" },
+    { "nombre": "Dios cuida al cansado", "descripcion": "Dios alimenta y anima a Elías cuando quiere rendirse.", "donde": "Cap. 19" }
+  ],
+  "personajes": [
+    { "nombre": "Salomón", "tipo": "principal", "quien": "Hijo de David, tercer rey de Israel", "hizo": "Pidió sabiduría, construyó el templo y al final se apartó de Dios por sus esposas extranjeras.", "tambien": ["2 Samuel", "2 Crónicas", "Proverbios", "Eclesiastés", "Mateo"] },
+    { "nombre": "Elías", "tipo": "principal", "quien": "Profeta del norte", "hizo": "Anunció la sequía, venció a los profetas de Baal en el Carmelo y escuchó a Dios en un silbo apacible.", "tambien": ["2 Reyes", "Malaquías", "Mateo", "Santiago"] },
+    { "nombre": "Acab", "tipo": "principal", "quien": "Rey de Israel", "hizo": "Se casó con Jezabel, promovió el culto a Baal y murió en batalla.", "tambien": ["2 Reyes"] },
+    { "nombre": "Jezabel", "tipo": "principal", "quien": "Reina, esposa de Acab", "hizo": "Persiguió a los profetas de Dios e hizo matar a Nabot.", "tambien": ["2 Reyes", "Apocalipsis"] },
+    { "nombre": "Jeroboam", "tipo": "principal", "quien": "Primer rey del reino del norte", "hizo": "Gobernó diez tribus e instaló becerros de oro en Bet-el y Dan.", "tambien": [] },
+    { "nombre": "Roboam", "tipo": "secundario", "quien": "Hijo de Salomón", "hizo": "Su dureza provocó la división del reino." },
+    { "nombre": "La reina de Sabá", "tipo": "secundario", "quien": "Reina extranjera", "hizo": "Visitó a Salomón y quedó asombrada por su sabiduría." },
+    { "nombre": "La viuda de Sarepta", "tipo": "secundario", "quien": "Mujer de Sidón", "hizo": "Alimentó a Elías y vio resucitar a su hijo." },
+    { "nombre": "Eliseo", "tipo": "secundario", "quien": "Discípulo de Elías", "hizo": "Dejó su arado para seguir a Elías." },
+    { "nombre": "Nabot", "tipo": "secundario", "quien": "Dueño de una viña", "hizo": "Se negó a vender la herencia de sus padres y fue asesinado." },
+    { "nombre": "Adonías", "tipo": "secundario", "quien": "Hijo de David", "hizo": "Intentó tomar el trono antes que Salomón." },
+    { "nombre": "Hiram", "tipo": "secundario", "quien": "Rey de Tiro", "hizo": "Envió cedros y artesanos para el templo." },
+    { "nombre": "Micaías", "tipo": "secundario", "quien": "Profeta", "hizo": "Anunció la muerte de Acab aunque los demás profetas le decían lo contrario." },
+    { "nombre": "Abdías", "tipo": "secundario", "quien": "Mayordomo de Acab", "hizo": "Escondió a cien profetas de Dios de la persecución de Jezabel." }
+  ]
+}

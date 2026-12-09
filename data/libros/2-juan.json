@@ -1,0 +1,42 @@
+{
+  "id": "2-juan",
+  "nombre": "2 Juan",
+  "autor": "Juan, \"el anciano\"",
+  "capitulos": 1,
+  "abarca": "Una carta breve sobre andar en la verdad y el amor",
+  "versiculo": { "texto": "Y este es el amor, que andemos según sus mandamientos.", "cita": "2 Juan 1:6" },
+  "introduccion": [
+    "2 Juan es una de las cartas más cortas de la Biblia. Está dirigida a \"la señora elegida y a sus hijos\", que puede ser una mujer creyente o una iglesia local.",
+    "Juan la anima a seguir en la verdad y el amor, y le advierte que no reciba a los falsos maestros que niegan que Jesús vino en carne."
+  ],
+  "partes": [
+    {
+      "titulo": "Andar en verdad y amor",
+      "capitulos": "versículos 1 al 6",
+      "parrafos": [
+        "Juan se alegra de haber encontrado a algunos de sus hijos andando en la verdad.",
+        "Recuerda el mandamiento que tenían desde el principio: amarse unos a otros. Y explica que el amor es andar según los mandamientos de Dios."
+      ],
+      "hechos": ["Andando en la verdad", "Amaos unos a otros"]
+    },
+    {
+      "titulo": "Cuidado con los engañadores",
+      "capitulos": "versículos 7 al 13",
+      "parrafos": [
+        "Muchos engañadores han salido por el mundo y no confiesan que Jesucristo vino en carne.",
+        "Juan pide que no los reciban en casa ni los saluden, para no participar de sus malas obras. Espera visitarlos pronto para hablar cara a cara."
+      ],
+      "hechos": ["Los engañadores", "No recibirlos en casa"]
+    }
+  ],
+  "cierre": "2 Juan advierte sobre a quién recibir. 3 Juan, en cambio, alaba a quienes reciben bien a los siervos de Dios.",
+  "temas": [
+    { "nombre": "Verdad", "descripcion": "Permanecer en la enseñanza de Cristo.", "donde": "Vers. 1–4, 9" },
+    { "nombre": "Amor", "descripcion": "El amor se demuestra obedeciendo a Dios.", "donde": "Vers. 5–6" },
+    { "nombre": "Discernimiento", "descripcion": "No apoyar a quienes enseñan error.", "donde": "Vers. 7–11" }
+  ],
+  "personajes": [
+    { "nombre": "Juan", "tipo": "principal", "quien": "El anciano, apóstol", "hizo": "Animó a seguir en la verdad y advirtió contra los engañadores.", "tambien": ["1 Juan", "3 Juan"] },
+    { "nombre": "La señora elegida", "tipo": "principal", "quien": "Destinataria de la carta", "hizo": "Sus hijos andaban en la verdad.", "tambien": [] }
+  ]
+}

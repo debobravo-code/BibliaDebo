@@ -1,0 +1,53 @@
+{
+  "id": "abdias",
+  "nombre": "Abdías",
+  "autor": "Abdías",
+  "capitulos": 1,
+  "abarca": "Una profecía contra Edom por su orgullo y su trato a Judá",
+  "versiculo": { "texto": "Porque cercano está el día de Jehová sobre todas las naciones; como tú hiciste se hará contigo.", "cita": "Abdías 1:15" },
+  "introduccion": [
+    "Abdías es el libro más corto del Antiguo Testamento: un solo capítulo de 21 versículos.",
+    "Está dirigido a Edom, el pueblo descendiente de Esaú, hermano de Jacob. En vez de ayudar a Judá cuando Jerusalén fue atacada, Edom se alegró y colaboró con los enemigos.",
+    "Muestra que Dios juzga el orgullo y defiende a su pueblo."
+  ],
+  "partes": [
+    {
+      "titulo": "El orgullo de Edom",
+      "capitulos": "versículos 1 al 9",
+      "parrafos": [
+        "Edom vive en las alturas de las rocas y se siente seguro. Se pregunta: \"¿Quién me derribará a tierra?\".",
+        "Dios responde que, aunque suba como el águila y ponga su nido entre las estrellas, Él lo derribará. Sus aliados lo traicionarán y sus sabios no podrán salvarlo."
+      ],
+      "hechos": ["Edom confía en sus rocas", "Dios lo derribará"]
+    },
+    {
+      "titulo": "El pecado contra su hermano",
+      "capitulos": "versículos 10 al 14",
+      "parrafos": [
+        "Edom no debió alegrarse del día de la desgracia de su hermano Judá, ni saquear sus bienes, ni entregar a los que huían.",
+        "Por la violencia hecha a Jacob, su hermano, Edom será cubierto de vergüenza."
+      ],
+      "hechos": ["Edom se alegra de la caída de Judá", "Entrega a los que huían"]
+    },
+    {
+      "titulo": "El día de Jehová",
+      "capitulos": "versículos 15 al 21",
+      "parrafos": [
+        "Se acerca el día de Jehová para todas las naciones: lo que Edom hizo, se hará con él.",
+        "En cambio, en el monte Sion habrá salvación. El pueblo de Dios recuperará su tierra, y el reino será de Jehová."
+      ],
+      "hechos": ["Como tú hiciste se hará contigo", "Salvación en Sion", "El reino será de Jehová"]
+    }
+  ],
+  "cierre": "Abdías anuncia que el reino final pertenece a Dios. Le sigue Jonás, el profeta que huyó.",
+  "temas": [
+    { "nombre": "El orgullo", "descripcion": "Dios derriba a quien se cree intocable.", "donde": "Vers. 3–4" },
+    { "nombre": "Lealtad entre hermanos", "descripcion": "Dios juzga a quien se alegra del mal de su hermano.", "donde": "Vers. 10–14" },
+    { "nombre": "Se cosecha lo que se siembra", "descripcion": "Lo que hagas se hará contigo.", "donde": "Vers. 15" },
+    { "nombre": "El reino de Dios", "descripcion": "Al final, el reino será de Jehová.", "donde": "Vers. 21" }
+  ],
+  "personajes": [
+    { "nombre": "Abdías", "tipo": "principal", "quien": "Profeta", "hizo": "Anunció el juicio sobre Edom y la salvación en Sion.", "tambien": [] },
+    { "nombre": "Edom", "tipo": "principal", "quien": "Pueblo descendiente de Esaú", "hizo": "Se alegró de la caída de Judá y ayudó a sus enemigos.", "tambien": ["Génesis", "Malaquías"] }
+  ]
+}

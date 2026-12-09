@@ -1,0 +1,92 @@
+{
+  "id": "hebreos",
+  "nombre": "Hebreos",
+  "autor": "Desconocido",
+  "capitulos": 13,
+  "abarca": "Una carta a creyentes judíos que muestra que Jesús es superior a todo",
+  "versiculo": { "texto": "Es, pues, la fe la certeza de lo que se espera, la convicción de lo que no se ve.", "cita": "Hebreos 11:1" },
+  "introduccion": [
+    "Hebreos fue escrita a cristianos de origen judío que, por la persecución, estaban tentados a volver a la antigua religión con sus sacrificios y su templo.",
+    "El autor muestra que Jesús es superior a los ángeles, a Moisés, a los sacerdotes y a los sacrificios. Todo el Antiguo Testamento era una sombra que apuntaba a Él.",
+    "Combina enseñanza con advertencias y ánimo para no abandonar la fe. Incluye la famosa lista de los héroes de la fe."
+  ],
+  "partes": [
+    {
+      "titulo": "Superior a los ángeles",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Dios habló muchas veces por los profetas, pero en estos últimos días nos ha hablado por el Hijo. Él es el resplandor de su gloria y la imagen misma de su sustancia, y sustenta todas las cosas.",
+        "El Hijo es superior a los ángeles, que son espíritus enviados para servir. Por eso no debemos descuidar una salvación tan grande.",
+        "Jesús se hizo semejante a nosotros en todo para vencer a la muerte y al diablo. Como Él mismo fue tentado, puede ayudar a los que son tentados."
+      ],
+      "hechos": ["Dios nos ha hablado por el Hijo", "Superior a los ángeles", "No descuidar tan grande salvación", "Semejante a sus hermanos"]
+    },
+    {
+      "titulo": "Superior a Moisés",
+      "capitulos": "3 al 4",
+      "parrafos": [
+        "Moisés fue fiel como siervo en la casa de Dios, pero Cristo es fiel como Hijo sobre la casa.",
+        "El autor recuerda a Israel en el desierto, que no entró al reposo por su incredulidad: \"Si oyereis hoy su voz, no endurezcáis vuestros corazones\". Queda un reposo para el pueblo de Dios.",
+        "La palabra de Dios es viva y eficaz, más cortante que una espada de dos filos. Tenemos un gran sumo sacerdote que se compadece de nuestras debilidades, por eso podemos acercarnos confiadamente al trono de la gracia."
+      ],
+      "hechos": ["Siervo e Hijo", "No endurezcáis vuestros corazones", "La palabra viva y eficaz", "El trono de la gracia"]
+    },
+    {
+      "titulo": "Nuestro sumo sacerdote",
+      "capitulos": "5 al 7",
+      "parrafos": [
+        "Jesús fue nombrado sumo sacerdote por Dios, según el orden de Melquisedec. Aprendió la obediencia por lo que padeció.",
+        "El autor reprende a los lectores por no madurar en la fe y les advierte sobre el peligro de apartarse. La esperanza en Dios es como un ancla firme del alma.",
+        "Melquisedec, rey de Salem, era mayor que Abraham, quien le dio el diezmo. Jesús es sacerdote para siempre, vive siempre para interceder por nosotros y puede salvar perpetuamente."
+      ],
+      "hechos": ["Según el orden de Melquisedec", "Llamado a madurar", "La esperanza como ancla", "Sacerdote para siempre"]
+    },
+    {
+      "titulo": "Un mejor pacto y un sacrificio perfecto",
+      "capitulos": "8 al 10",
+      "parrafos": [
+        "Jesús es mediador de un mejor pacto, el nuevo pacto anunciado por Jeremías. El tabernáculo era una copia y sombra de lo celestial.",
+        "Los sacerdotes ofrecían cada año sacrificios que no podían quitar el pecado. Cristo entró una vez para siempre al lugar santísimo con su propia sangre, y obtuvo eterna redención.",
+        "Por eso podemos acercarnos a Dios con corazón sincero. Debemos mantener firme la esperanza, estimularnos al amor y a las buenas obras, y no dejar de congregarnos."
+      ],
+      "hechos": ["Un mejor pacto", "Una vez para siempre", "Acerquémonos", "No dejando de congregarnos"]
+    },
+    {
+      "titulo": "Los héroes de la fe",
+      "capitulos": "11",
+      "parrafos": [
+        "\"La fe es la certeza de lo que se espera\". Sin fe es imposible agradar a Dios.",
+        "Por la fe Abel ofreció un mejor sacrificio, Enoc fue llevado sin ver muerte, Noé construyó el arca, Abraham salió sin saber adónde iba, Sara tuvo un hijo en su vejez y Moisés prefirió sufrir con el pueblo de Dios.",
+        "También se mencionan Isaac, Jacob, José, Rahab, Gedeón, Barac, Sansón, Jefté, David y Samuel. Muchos murieron sin recibir lo prometido, pero lo vieron de lejos."
+      ],
+      "hechos": ["La fe es la certeza", "Sin fe es imposible agradar a Dios", "Abel, Enoc y Noé", "La fe de Abraham", "Moisés y Rahab"]
+    },
+    {
+      "titulo": "Corramos con paciencia",
+      "capitulos": "12 al 13",
+      "parrafos": [
+        "Rodeados de esa gran nube de testigos, debemos despojarnos del peso y del pecado y correr con paciencia, puestos los ojos en Jesús, el autor y consumador de la fe.",
+        "Dios nos disciplina como un padre a sus hijos, para nuestro bien.",
+        "El libro termina con consejos prácticos: amor fraternal, hospitalidad, matrimonio honroso, contentamiento y respeto a los pastores. \"Jesucristo es el mismo ayer, y hoy, y por los siglos\"."
+      ],
+      "hechos": ["Una gran nube de testigos", "Puestos los ojos en Jesús", "La disciplina del Padre", "Jesucristo es el mismo"]
+    }
+  ],
+  "cierre": "Hebreos muestra que Jesús cumple todo el Antiguo Testamento. Santiago enseña cómo se ve la fe en la vida práctica.",
+  "temas": [
+    { "nombre": "La superioridad de Cristo", "descripcion": "Jesús es mayor que los ángeles, Moisés y los sacerdotes.", "donde": "Caps. 1–7" },
+    { "nombre": "Jesús, sumo sacerdote", "descripcion": "Intercede siempre por nosotros y nos comprende.", "donde": "Caps. 4–7" },
+    { "nombre": "El sacrificio perfecto", "descripcion": "La muerte de Cristo quita el pecado una vez para siempre.", "donde": "Caps. 9–10" },
+    { "nombre": "La fe", "descripcion": "Confiar en Dios aunque no veamos el cumplimiento.", "donde": "Cap. 11" },
+    { "nombre": "Perseverar", "descripcion": "No abandonar la fe en la prueba.", "donde": "Caps. 3, 6, 10, 12" }
+  ],
+  "personajes": [
+    { "nombre": "Jesús", "tipo": "principal", "quien": "Hijo de Dios y gran sumo sacerdote", "hizo": "Ofreció el sacrificio perfecto y vive para interceder por nosotros.", "tambien": ["Mateo", "Juan"] },
+    { "nombre": "Melquisedec", "tipo": "principal", "quien": "Rey de Salem y sacerdote", "hizo": "Es figura del sacerdocio eterno de Cristo.", "tambien": ["Génesis", "Salmos"] },
+    { "nombre": "Moisés", "tipo": "principal", "quien": "Siervo fiel de Dios", "hizo": "Es comparado con Cristo, que es superior como Hijo.", "tambien": ["Éxodo", "Deuteronomio"] },
+    { "nombre": "Abraham", "tipo": "principal", "quien": "Padre de la fe", "hizo": "Salió sin saber adónde iba y ofreció a Isaac por la fe.", "tambien": ["Génesis", "Romanos"] },
+    { "nombre": "Abel, Enoc y Noé", "tipo": "secundario", "quien": "Héroes de la fe", "hizo": "Agradaron a Dios por su fe." },
+    { "nombre": "Rahab", "tipo": "secundario", "quien": "Mujer de Jericó", "hizo": "Por la fe recibió a los espías y no pereció." },
+    { "nombre": "Timoteo", "tipo": "secundario", "quien": "Colaborador", "hizo": "Se menciona que fue puesto en libertad." }
+  ]
+}

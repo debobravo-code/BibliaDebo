@@ -1,0 +1,57 @@
+{
+  "id": "judas",
+  "nombre": "Judas",
+  "autor": "Judas, hermano de Santiago y de Jesús",
+  "capitulos": 1,
+  "abarca": "Una carta urgente para defender la fe frente a falsos maestros",
+  "versiculo": { "texto": "Y a aquel que es poderoso para guardaros sin caída, y presentaros sin mancha delante de su gloria con gran alegría.", "cita": "Judas 1:24" },
+  "introduccion": [
+    "Judas, hermano de Santiago y de Jesús (no el Iscariote), quería escribir sobre la salvación. Pero tuvo que escribir con urgencia porque se habían infiltrado en la iglesia personas que usaban la gracia como excusa para pecar.",
+    "Llama a contender por la fe y usa ejemplos del Antiguo Testamento para mostrar que Dios juzga a los rebeldes.",
+    "Termina con una de las alabanzas más hermosas de la Biblia."
+  ],
+  "partes": [
+    {
+      "titulo": "Contender por la fe",
+      "capitulos": "versículos 1 al 4",
+      "parrafos": [
+        "Judas exhorta a contender ardientemente por la fe que fue una vez dada a los santos.",
+        "Algunos hombres impíos se han infiltrado: convierten la gracia de Dios en libertinaje y niegan a Jesucristo como Señor."
+      ],
+      "hechos": ["Contended por la fe", "Hombres infiltrados"]
+    },
+    {
+      "titulo": "Ejemplos de juicio",
+      "capitulos": "versículos 5 al 16",
+      "parrafos": [
+        "Judas recuerda que Dios salvó a Israel de Egipto, pero luego destruyó a los que no creyeron. También juzgó a los ángeles que abandonaron su lugar y a Sodoma y Gomorra.",
+        "Ni siquiera el arcángel Miguel se atrevió a maldecir al diablo, sino que dijo: \"El Señor te reprenda\". Pero estos hombres blasfeman de lo que no conocen.",
+        "Siguen el camino de Caín, el error de Balaam y la rebelión de Coré. Son como nubes sin agua y árboles sin fruto. Enoc ya había profetizado que el Señor vendría a juzgarlos."
+      ],
+      "hechos": ["Israel, los ángeles y Sodoma", "El Señor te reprenda", "Caín, Balaam y Coré", "La profecía de Enoc"]
+    },
+    {
+      "titulo": "Manteneos en el amor de Dios",
+      "capitulos": "versículos 17 al 25",
+      "parrafos": [
+        "Los apóstoles ya habían advertido que vendrían burladores. Judas pide edificarse sobre la fe, orar en el Espíritu Santo y conservarse en el amor de Dios, esperando su misericordia.",
+        "Pide tener misericordia de los que dudan y rescatar a otros como arrebatándolos del fuego.",
+        "Termina alabando a Dios, que es poderoso para guardarnos sin caída y presentarnos sin mancha ante su gloria."
+      ],
+      "hechos": ["Conservaos en el amor de Dios", "Misericordia con los que dudan", "Poderoso para guardaros"]
+    }
+  ],
+  "cierre": "Judas es la última carta del Nuevo Testamento. Apocalipsis cierra la Biblia con la victoria final de Cristo.",
+  "temas": [
+    { "nombre": "Defender la fe", "descripcion": "Hay que proteger la verdad del evangelio.", "donde": "Vers. 3" },
+    { "nombre": "Falsos maestros", "descripcion": "Usan la gracia como excusa para pecar.", "donde": "Vers. 4–16" },
+    { "nombre": "El juicio de Dios", "descripcion": "Dios juzga la rebelión, como en el pasado.", "donde": "Vers. 5–7" },
+    { "nombre": "Perseverancia", "descripcion": "Dios guarda a los suyos y los presenta sin mancha.", "donde": "Vers. 20–25" }
+  ],
+  "personajes": [
+    { "nombre": "Judas", "tipo": "principal", "quien": "Hermano de Santiago y de Jesús", "hizo": "Escribió para que los creyentes defendieran la fe.", "tambien": ["Mateo"] },
+    { "nombre": "Miguel", "tipo": "secundario", "quien": "Arcángel", "hizo": "Discutió con el diablo sin maldecirlo, dejando el juicio al Señor." },
+    { "nombre": "Enoc", "tipo": "secundario", "quien": "Séptimo desde Adán", "hizo": "Profetizó el juicio del Señor." },
+    { "nombre": "Caín, Balaam y Coré", "tipo": "secundario", "quien": "Ejemplos del Antiguo Testamento", "hizo": "Representan la envidia, la avaricia y la rebelión." }
+  ]
+}

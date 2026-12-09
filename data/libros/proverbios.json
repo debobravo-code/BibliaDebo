@@ -1,0 +1,81 @@
+{
+  "id": "proverbios",
+  "nombre": "Proverbios",
+  "autor": "Salomón (también Agur y el rey Lemuel)",
+  "capitulos": 31,
+  "abarca": "Consejos de sabiduría para la vida diaria",
+  "versiculo": { "texto": "Fíate de Jehová de todo tu corazón, y no te apoyes en tu propia prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas.", "cita": "Proverbios 3:5-6" },
+  "introduccion": [
+    "Proverbios es una colección de dichos cortos y consejos para vivir con sabiduría. La mayoría son de Salomón, el rey más sabio de Israel.",
+    "La idea central aparece al inicio: \"El principio de la sabiduría es el temor de Jehová\" (1:7). La verdadera sabiduría comienza con respetar y confiar en Dios.",
+    "Habla de temas muy prácticos: las palabras, el trabajo, el dinero, la familia, las amistades, el orgullo y la sexualidad."
+  ],
+  "partes": [
+    {
+      "titulo": "Consejos de un padre a su hijo",
+      "capitulos": "1 al 9",
+      "parrafos": [
+        "Un padre aconseja a su hijo que escuche la instrucción y no se una a los que hacen el mal. La sabiduría se presenta como una mujer que llama a gritos en las calles a los ingenuos.",
+        "Pide confiar en Dios de todo corazón, honrarlo con los bienes y aceptar su corrección. Advierte varias veces contra la mujer adúltera, cuyo camino lleva a la muerte, y anima a disfrutar del amor en el matrimonio.",
+        "Manda al perezoso a mirar a la hormiga. En el capítulo 8 la Sabiduría habla de sí misma: estaba con Dios cuando creó el mundo. El capítulo 9 compara dos banquetes, el de la sabiduría y el de la necedad."
+      ],
+      "hechos": ["El temor de Jehová", "La sabiduría llama", "Fíate de Jehová", "Ve a la hormiga, oh perezoso", "Los dos banquetes"]
+    },
+    {
+      "titulo": "Proverbios de Salomón",
+      "capitulos": "10 al 22",
+      "parrafos": [
+        "Esta sección reúne cientos de dichos breves, cada uno con una enseñanza propia. Muchos comparan al justo con el malo y al sabio con el necio.",
+        "Hablan del poder de las palabras: \"La blanda respuesta quita la ira\" (15:1). Del trabajo y la pereza, de la honestidad en los negocios y de que el orgullo va antes de la caída (16:18).",
+        "También dan consejos para la familia, como \"Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él\" (22:6)."
+      ],
+      "hechos": ["La blanda respuesta", "El orgullo antes de la caída", "Instruye al niño"]
+    },
+    {
+      "titulo": "Palabras de los sabios",
+      "capitulos": "22 al 24",
+      "parrafos": [
+        "Treinta consejos de otros sabios: no robar al pobre, no juntarse con el que se enoja con facilidad y no envidiar a los malos.",
+        "Advierten contra el exceso de vino y la comida, y animan a rescatar a los que van camino a la muerte."
+      ],
+      "hechos": ["No envidiar a los malos", "Contra la borrachera"]
+    },
+    {
+      "titulo": "Proverbios copiados por los hombres de Ezequías",
+      "capitulos": "25 al 29",
+      "parrafos": [
+        "Más proverbios de Salomón que copiaron los escribas del rey Ezequías. Muchos usan imágenes de la naturaleza y de la vida diaria.",
+        "Hablan de tratar bien al enemigo, de las amistades verdaderas (\"hierro con hierro se aguza\") y de la importancia de la corrección."
+      ],
+      "hechos": ["Dar de comer al enemigo", "Hierro con hierro se aguza"]
+    },
+    {
+      "titulo": "Agur, Lemuel y la mujer virtuosa",
+      "capitulos": "30 al 31",
+      "parrafos": [
+        "Agur reconoce su ignorancia ante Dios y pide no ser ni pobre ni rico, para no olvidarse de Dios ni robar.",
+        "El rey Lemuel transmite los consejos de su madre: no entregarse a las mujeres ni al vino, y defender a los pobres y necesitados.",
+        "El libro termina con el retrato de la mujer virtuosa: trabajadora, generosa, sabia y que teme a Jehová. Su valor supera al de las piedras preciosas."
+      ],
+      "hechos": ["La oración de Agur", "Los consejos de la madre de Lemuel", "La mujer virtuosa"]
+    }
+  ],
+  "cierre": "Proverbios enseña la sabiduría para la vida diaria. Eclesiastés, del mismo autor, reflexiona sobre el sentido de la vida.",
+  "temas": [
+    { "nombre": "El temor de Jehová", "descripcion": "La sabiduría comienza con respetar y confiar en Dios.", "donde": "Caps. 1, 9" },
+    { "nombre": "Las palabras", "descripcion": "La lengua puede dar vida o destruir.", "donde": "Caps. 10, 15, 18" },
+    { "nombre": "Trabajo y pereza", "descripcion": "El trabajo diligente prospera y la pereza empobrece.", "donde": "Caps. 6, 24" },
+    { "nombre": "Dinero y honestidad", "descripcion": "Más vale poco con justicia que mucho con engaño.", "donde": "Caps. 11, 16" },
+    { "nombre": "Familia", "descripcion": "Consejos sobre la crianza, el matrimonio y el respeto a los padres.", "donde": "Caps. 1, 22, 31" },
+    { "nombre": "Amistad", "descripcion": "El amigo verdadero ama en todo tiempo.", "donde": "Caps. 17, 27" },
+    { "nombre": "Humildad", "descripcion": "Dios resiste al soberbio y da gracia al humilde.", "donde": "Caps. 3, 16" }
+  ],
+  "personajes": [
+    { "nombre": "Salomón", "tipo": "principal", "quien": "Rey de Israel", "hizo": "Escribió la mayor parte de los proverbios.", "tambien": ["1 Reyes", "Eclesiastés", "Cantares"] },
+    { "nombre": "La Sabiduría", "tipo": "principal", "quien": "Figura personificada como una mujer", "hizo": "Llama a las personas a seguirla y estaba con Dios en la creación.", "tambien": [] },
+    { "nombre": "La mujer virtuosa", "tipo": "principal", "quien": "Modelo de mujer que teme a Dios", "hizo": "Es trabajadora, generosa y sabia, y su familia la alaba.", "tambien": [] },
+    { "nombre": "Agur", "tipo": "secundario", "quien": "Sabio, hijo de Jaqué", "hizo": "Escribió el capítulo 30." },
+    { "nombre": "El rey Lemuel", "tipo": "secundario", "quien": "Rey desconocido", "hizo": "Transmitió los consejos de su madre en el capítulo 31." },
+    { "nombre": "La mujer extraña", "tipo": "secundario", "quien": "Figura de la adúltera", "hizo": "Representa la tentación que lleva a la ruina." }
+  ]
+}

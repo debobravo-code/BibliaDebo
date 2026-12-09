@@ -1,0 +1,92 @@
+{
+  "id": "daniel",
+  "nombre": "Daniel",
+  "autor": "Daniel",
+  "capitulos": 12,
+  "abarca": "La vida de Daniel en Babilonia y sus visiones sobre los reinos futuros",
+  "versiculo": { "texto": "He aquí nuestro Dios a quien servimos puede librarnos del horno de fuego ardiendo; y de tu mano, oh rey, nos librará.", "cita": "Daniel 3:17" },
+  "introduccion": [
+    "Daniel fue llevado a Babilonia siendo joven, en la primera deportación. Vivió allí cerca de setenta años y sirvió a varios reyes de Babilonia y de Persia.",
+    "La primera mitad del libro (capítulos 1 al 6) cuenta historias de fidelidad a Dios en una tierra extranjera. La segunda (capítulos 7 al 12) contiene visiones sobre el futuro.",
+    "El mensaje central es que Dios gobierna sobre los reinos del mundo y que un día establecerá un reino que nunca será destruido."
+  ],
+  "partes": [
+    {
+      "titulo": "Fieles en Babilonia",
+      "capitulos": "1",
+      "parrafos": [
+        "Nabucodonosor lleva a Babilonia a jóvenes nobles de Judá para educarlos. Entre ellos están Daniel, Ananías, Misael y Azarías, a quienes les cambian el nombre a Beltsasar, Sadrac, Mesac y Abed-nego.",
+        "Daniel decide no contaminarse con la comida del rey. Pide que por diez días les den solo legumbres y agua. Al final se ven más sanos que los demás, y Dios les da gran sabiduría."
+      ],
+      "hechos": ["Llevados a Babilonia", "No contaminarse", "Diez días de prueba"]
+    },
+    {
+      "titulo": "El sueño de la estatua",
+      "capitulos": "2",
+      "parrafos": [
+        "Nabucodonosor tiene un sueño que lo inquieta y exige que sus sabios le digan qué soñó y qué significa. Nadie puede, y manda matarlos a todos.",
+        "Daniel y sus amigos oran, y Dios le revela el sueño: una gran estatua con cabeza de oro, pecho de plata, vientre de bronce, piernas de hierro y pies de hierro y barro. Una piedra, no cortada por mano humana, la destruye y se convierte en un gran monte.",
+        "Daniel explica que son reinos sucesivos, comenzando por Babilonia, y que la piedra es el reino de Dios, que durará para siempre. El rey reconoce al Dios de Daniel."
+      ],
+      "hechos": ["El sueño del rey", "Dios revela el secreto", "La estatua y la piedra"]
+    },
+    {
+      "titulo": "El horno de fuego",
+      "capitulos": "3",
+      "parrafos": [
+        "Nabucodonosor levanta una estatua de oro y ordena que todos se inclinen ante ella. Sadrac, Mesac y Abed-nego se niegan.",
+        "Le dicen al rey que Dios puede librarlos, \"y si no\", igual no adorarán la estatua. Son arrojados a un horno calentado siete veces más.",
+        "El rey ve a cuatro hombres caminando en medio del fuego, y el cuarto parece hijo de los dioses. Salen sin siquiera olor a humo, y el rey alaba a Dios."
+      ],
+      "hechos": ["La estatua de oro", "Y si no", "El cuarto hombre en el fuego"]
+    },
+    {
+      "titulo": "Reyes humillados",
+      "capitulos": "4 al 5",
+      "parrafos": [
+        "Nabucodonosor sueña con un gran árbol que es cortado. Daniel le advierte que se humille. Un año después, el rey se jacta de su grandeza, pierde la razón y vive como un animal en el campo durante siete tiempos. Al final reconoce que el Altísimo gobierna, y es restaurado.",
+        "Años después, el rey Belsasar hace un banquete y usa los vasos sagrados del templo. Aparece una mano que escribe en la pared: MENE, MENE, TEKEL, UPARSIN. Daniel lo interpreta: \"Pesado has sido en balanza, y fuiste hallado falto\". Esa misma noche Belsasar muere y el reino pasa a los medos y persas."
+      ],
+      "hechos": ["Nabucodonosor vive como animal", "El banquete de Belsasar", "La escritura en la pared", "Caída de Babilonia"]
+    },
+    {
+      "titulo": "El foso de los leones",
+      "capitulos": "6",
+      "parrafos": [
+        "Bajo el rey Darío, Daniel es uno de los principales gobernantes. Sus rivales, envidiosos, convencen al rey de firmar una ley: durante treinta días nadie puede orar a otro dios u hombre que no sea el rey.",
+        "Daniel sigue orando tres veces al día con las ventanas abiertas hacia Jerusalén. Es arrojado al foso de los leones. Dios envía su ángel, que cierra la boca de los leones. Darío se alegra, castiga a los acusadores y ordena honrar al Dios de Daniel."
+      ],
+      "hechos": ["La trampa contra Daniel", "Ora tres veces al día", "Los leones con la boca cerrada"]
+    },
+    {
+      "titulo": "Visiones del futuro",
+      "capitulos": "7 al 12",
+      "parrafos": [
+        "Daniel ve cuatro bestias que salen del mar, que representan reinos. Luego ve al Anciano de días en su trono, y a \"uno como un hijo de hombre\" que recibe un reino eterno. Jesús usó este título para sí mismo.",
+        "En otra visión ve un carnero y un macho cabrío, que el ángel Gabriel explica como los reinos de Media y Persia y de Grecia.",
+        "Daniel lee en Jeremías que el exilio durará setenta años. Ora confesando los pecados del pueblo, y Gabriel le revela la profecía de las setenta semanas, que anuncia la venida del Mesías.",
+        "En su última visión, un ser celestial le cuenta que el arcángel Miguel pelea por su pueblo, y le describe guerras futuras entre reyes. Al final de los tiempos muchos resucitarán, y los sabios resplandecerán como las estrellas."
+      ],
+      "hechos": ["Las cuatro bestias", "El Hijo del Hombre", "La oración de Daniel", "Las setenta semanas", "La resurrección final"]
+    }
+  ],
+  "cierre": "Daniel muestra que Dios es soberano sobre la historia. Con él terminan los profetas mayores. Siguen los doce profetas menores, comenzando por Oseas.",
+  "temas": [
+    { "nombre": "Fidelidad en tierra extraña", "descripcion": "Se puede ser fiel a Dios en un ambiente que no lo honra.", "donde": "Caps. 1, 3, 6" },
+    { "nombre": "Dios gobierna los reinos", "descripcion": "El Altísimo pone y quita reyes.", "donde": "Caps. 2, 4, 5, 7" },
+    { "nombre": "La oración", "descripcion": "Daniel ora con constancia, aun cuando arriesga su vida.", "donde": "Caps. 2, 6, 9" },
+    { "nombre": "El orgullo humillado", "descripcion": "Dios humilla a los reyes soberbios.", "donde": "Caps. 4–5" },
+    { "nombre": "El reino eterno", "descripcion": "El reino de Dios vencerá a todos los reinos humanos.", "donde": "Caps. 2, 7" },
+    { "nombre": "Esperanza futura", "descripcion": "Habrá resurrección y vida eterna.", "donde": "Cap. 12" }
+  ],
+  "personajes": [
+    { "nombre": "Daniel", "tipo": "principal", "quien": "Joven judío llevado a Babilonia", "hizo": "Interpretó sueños, fue librado de los leones y recibió visiones del futuro.", "tambien": ["Ezequiel", "Mateo"] },
+    { "nombre": "Sadrac, Mesac y Abed-nego", "tipo": "principal", "quien": "Amigos de Daniel", "hizo": "No adoraron la estatua de oro y Dios los libró del horno de fuego.", "tambien": ["Hebreos"] },
+    { "nombre": "Nabucodonosor", "tipo": "principal", "quien": "Rey de Babilonia", "hizo": "Soñó con la estatua, fue humillado por su orgullo y al final reconoció a Dios.", "tambien": ["2 Reyes", "Jeremías"] },
+    { "nombre": "Belsasar", "tipo": "secundario", "quien": "Último rey de Babilonia", "hizo": "Profanó los vasos del templo y vio la escritura en la pared." },
+    { "nombre": "Darío", "tipo": "secundario", "quien": "Rey de los medos", "hizo": "Fue engañado para echar a Daniel al foso, pero luego honró a Dios." },
+    { "nombre": "Gabriel", "tipo": "secundario", "quien": "Ángel", "hizo": "Explicó a Daniel sus visiones y la profecía de las setenta semanas." },
+    { "nombre": "Miguel", "tipo": "secundario", "quien": "Arcángel", "hizo": "Pelea en favor del pueblo de Dios." },
+    { "nombre": "Aspenaz", "tipo": "secundario", "quien": "Jefe de los oficiales del rey", "hizo": "Estaba a cargo de los jóvenes de Judá." }
+  ]
+}

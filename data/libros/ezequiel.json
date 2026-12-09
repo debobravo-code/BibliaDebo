@@ -1,0 +1,82 @@
+{
+  "id": "ezequiel",
+  "nombre": "Ezequiel",
+  "autor": "Ezequiel",
+  "capitulos": 48,
+  "abarca": "Profecías dadas a los exiliados en Babilonia antes y después de la caída de Jerusalén",
+  "versiculo": { "texto": "Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros; y quitaré de vuestra carne el corazón de piedra, y os daré un corazón de carne.", "cita": "Ezequiel 36:26" },
+  "introduccion": [
+    "Ezequiel era un sacerdote llevado cautivo a Babilonia junto al rey Joaquín. Allí, junto al río Quebar, Dios lo llama como profeta para los exiliados.",
+    "Antes de la caída de Jerusalén, su mensaje es de juicio: la ciudad será destruida por su pecado. Después de la caída, su mensaje es de esperanza: Dios restaurará a su pueblo.",
+    "Es conocido por sus visiones impresionantes y por las acciones simbólicas que realizaba para comunicar el mensaje de Dios."
+  ],
+  "partes": [
+    {
+      "titulo": "La visión y el llamado",
+      "capitulos": "1 al 3",
+      "parrafos": [
+        "Ezequiel ve un torbellino de fuego con cuatro seres vivientes, cada uno con cuatro caras y alas, junto a ruedas llenas de ojos. Encima hay un trono, y sobre él una figura humana rodeada de un resplandor como el arcoíris: la gloria de Jehová.",
+        "Dios lo envía a un pueblo rebelde y le da a comer un rollo, que en su boca es dulce como miel. Lo nombra atalaya: debe advertir al pueblo, y si no lo hace será responsable."
+      ],
+      "hechos": ["Los seres vivientes y las ruedas", "La gloria de Jehová", "Come el rollo", "Ezequiel atalaya"]
+    },
+    {
+      "titulo": "Juicio sobre Jerusalén",
+      "capitulos": "4 al 24",
+      "parrafos": [
+        "Dios le pide a Ezequiel hacer acciones simbólicas: construye una maqueta de Jerusalén sitiada, se acuesta de un lado 390 días y del otro 40, y se rapa el cabello y lo divide en tres partes, mostrando el destino del pueblo.",
+        "En una visión es llevado al templo de Jerusalén y ve la idolatría escondida allí. Luego ve cómo la gloria de Dios se va del templo y de la ciudad.",
+        "Dios enseña que cada persona es responsable de su propio pecado: \"el alma que pecare, esa morirá\", y que Él no quiere la muerte del impío sino que se arrepienta y viva.",
+        "El día que comienza el sitio de Jerusalén muere la esposa de Ezequiel, y Dios le pide no hacer luto, como señal de lo que vivirá el pueblo."
+      ],
+      "hechos": ["La maqueta del sitio", "Idolatría en el templo", "La gloria se va del templo", "El alma que pecare", "Muere la esposa de Ezequiel"]
+    },
+    {
+      "titulo": "Mensajes a las naciones",
+      "capitulos": "25 al 32",
+      "parrafos": [
+        "Ezequiel anuncia juicio sobre Amón, Moab, Edom y los filisteos por alegrarse de la caída de Judá.",
+        "Dedica varios capítulos a Tiro, una ciudad rica y orgullosa, y a su rey, que se creía un dios. También profetiza contra Egipto y su faraón."
+      ],
+      "hechos": ["Juicio sobre los vecinos de Judá", "La caída de Tiro", "Juicio sobre Egipto"]
+    },
+    {
+      "titulo": "La restauración",
+      "capitulos": "33 al 39",
+      "parrafos": [
+        "Llega la noticia de que Jerusalén cayó. Ahora el mensaje es de esperanza. Dios condena a los malos pastores que se aprovecharon de las ovejas y promete que Él mismo las cuidará y pondrá sobre ellas a su siervo David.",
+        "Promete darles un corazón nuevo y un espíritu nuevo, y poner su Espíritu dentro de ellos.",
+        "En una visión, Ezequiel ve un valle lleno de huesos secos. Profetiza sobre ellos, y los huesos se unen, se cubren de carne y cobran vida por el Espíritu de Dios: así Dios levantará a su pueblo.",
+        "Anuncia también una gran batalla final en la que Gog, de la tierra de Magog, será derrotado por Dios."
+      ],
+      "hechos": ["Dios, el buen pastor", "Corazón nuevo", "El valle de los huesos secos", "Gog y Magog"]
+    },
+    {
+      "titulo": "El nuevo templo",
+      "capitulos": "40 al 48",
+      "parrafos": [
+        "Ezequiel es llevado en visión a un monte alto y ve un nuevo templo, que un hombre mide con detalle. La gloria de Dios vuelve a entrar al templo por la puerta oriental.",
+        "Desde el templo brota un río que se hace cada vez más profundo. Por donde pasa da vida, y hasta el mar Muerto queda sano. A sus orillas crecen árboles con fruto cada mes y hojas que sanan.",
+        "La tierra se reparte de nuevo entre las tribus, y la ciudad recibe un nombre: \"Jehová-sama\", que significa \"Jehová allí\"."
+      ],
+      "hechos": ["El nuevo templo", "La gloria vuelve", "El río que da vida", "Jehová-sama"]
+    }
+  ],
+  "cierre": "Ezequiel termina con la promesa de que Dios vivirá para siempre con su pueblo. Le sigue Daniel, otro profeta en el exilio en Babilonia.",
+  "temas": [
+    { "nombre": "La gloria de Dios", "descripcion": "La gloria se va del templo por el pecado y vuelve en la restauración.", "donde": "Caps. 1, 10–11, 43" },
+    { "nombre": "Responsabilidad personal", "descripcion": "Cada uno responde ante Dios por su propio pecado.", "donde": "Cap. 18" },
+    { "nombre": "El atalaya", "descripcion": "Quien conoce la verdad debe advertir a los demás.", "donde": "Caps. 3, 33" },
+    { "nombre": "Corazón nuevo", "descripcion": "Dios transforma el interior por su Espíritu.", "donde": "Caps. 11, 36" },
+    { "nombre": "Dios da vida", "descripcion": "Lo que parece muerto puede revivir por el Espíritu.", "donde": "Cap. 37" },
+    { "nombre": "El buen pastor", "descripcion": "Dios cuida a sus ovejas cuando los líderes fallan.", "donde": "Cap. 34" }
+  ],
+  "personajes": [
+    { "nombre": "Ezequiel", "tipo": "principal", "quien": "Sacerdote y profeta en el exilio", "hizo": "Tuvo visiones de la gloria de Dios, hizo acciones simbólicas y anunció la restauración.", "tambien": [] },
+    { "nombre": "Los seres vivientes", "tipo": "principal", "quien": "Querubines junto al trono de Dios", "hizo": "Aparecen en la visión inicial con cuatro caras y alas.", "tambien": ["Apocalipsis"] },
+    { "nombre": "Gog", "tipo": "secundario", "quien": "Líder de la tierra de Magog", "hizo": "Ataca al pueblo de Dios y es derrotado." },
+    { "nombre": "El rey de Tiro", "tipo": "secundario", "quien": "Gobernante orgulloso", "hizo": "Se creía un dios y fue juzgado." },
+    { "nombre": "La esposa de Ezequiel", "tipo": "secundario", "quien": "\"El deleite de sus ojos\"", "hizo": "Su muerte fue señal para el pueblo." },
+    { "nombre": "Pelatías", "tipo": "secundario", "quien": "Líder de Jerusalén", "hizo": "Murió mientras Ezequiel profetizaba contra los malos consejeros." }
+  ]
+}

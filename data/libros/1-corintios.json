@@ -1,0 +1,91 @@
+{
+  "id": "1-corintios",
+  "nombre": "1 Corintios",
+  "autor": "Pablo",
+  "capitulos": 16,
+  "abarca": "Una carta para corregir problemas en la iglesia de Corinto",
+  "versiculo": { "texto": "Y ahora permanecen la fe, la esperanza y el amor, estos tres; pero el mayor de ellos es el amor.", "cita": "1 Corintios 13:13" },
+  "introduccion": [
+    "Corinto era una ciudad rica, comercial y conocida por su inmoralidad. Pablo había fundado allí una iglesia, pero esta tenía muchos problemas: divisiones, orgullo, pecados sexuales y desorden en el culto.",
+    "Pablo responde a las noticias que le llegaron y a las preguntas que le hicieron por carta.",
+    "Aquí están el famoso capítulo del amor (13) y la enseñanza más completa sobre la resurrección (15)."
+  ],
+  "partes": [
+    {
+      "titulo": "Divisiones en la iglesia",
+      "capitulos": "1 al 4",
+      "parrafos": [
+        "Pablo se entera de que la iglesia está dividida: unos dicen ser de Pablo, otros de Apolos, otros de Pedro. Pregunta: \"¿Acaso está dividido Cristo?\".",
+        "Explica que la palabra de la cruz es locura para los que se pierden, pero poder de Dios para los que se salvan. Dios escogió lo necio y débil del mundo para avergonzar a los sabios.",
+        "Los líderes son solo colaboradores: \"Yo planté, Apolos regó; pero el crecimiento lo ha dado Dios\". La iglesia es templo de Dios, y Cristo es el único fundamento."
+      ],
+      "hechos": ["¿Está dividido Cristo?", "La locura de la cruz", "Yo planté, Apolos regó", "Templo de Dios"]
+    },
+    {
+      "titulo": "Problemas morales",
+      "capitulos": "5 al 7",
+      "parrafos": [
+        "Un hombre de la iglesia vive con la mujer de su padre, y la iglesia lo tolera. Pablo ordena disciplinarlo para que se arrepienta.",
+        "Los hermanos se llevan a juicio ante tribunales paganos. Pablo dice que sería mejor sufrir el agravio.",
+        "Enseña que el cuerpo es templo del Espíritu Santo y que fueron comprados por precio, por lo que deben huir de la inmoralidad sexual. Responde preguntas sobre el matrimonio, el divorcio y la soltería."
+      ],
+      "hechos": ["Disciplina en la iglesia", "Pleitos entre hermanos", "Vuestro cuerpo es templo", "Matrimonio y soltería"]
+    },
+    {
+      "titulo": "Libertad y orden en la adoración",
+      "capitulos": "8 al 11",
+      "parrafos": [
+        "¿Pueden comer carne ofrecida a ídolos? Pablo responde que el ídolo no es nada, pero que el amor debe evitar que un hermano débil tropiece.",
+        "Pablo renuncia a sus derechos por el evangelio: \"a todos me he hecho de todo, para que de todos modos salve a algunos\". Compara la vida cristiana con una carrera para ganar el premio.",
+        "Advierte con el ejemplo de Israel en el desierto y promete que Dios no permitirá tentación más allá de lo que podamos resistir. Corrige el desorden en la Santa Cena, donde unos comían de más y otros pasaban hambre."
+      ],
+      "hechos": ["Carne ofrecida a ídolos", "A todos me he hecho de todo", "Corred para ganar", "Dios dará la salida", "La Santa Cena"]
+    },
+    {
+      "titulo": "Los dones y el amor",
+      "capitulos": "12 al 14",
+      "parrafos": [
+        "El Espíritu da diferentes dones a cada creyente para el bien común. La iglesia es como un cuerpo: todos los miembros son necesarios, aunque sean distintos.",
+        "En el capítulo 13 Pablo explica que sin amor los dones no valen nada. \"El amor es sufrido, es benigno; el amor no tiene envidia… todo lo sufre, todo lo cree, todo lo espera, todo lo soporta. El amor nunca deja de ser\".",
+        "Da instrucciones para usar las lenguas y la profecía con orden en el culto, para que todo edifique a la iglesia."
+      ],
+      "hechos": ["Diversidad de dones", "Un cuerpo, muchos miembros", "El amor es sufrido", "Orden en el culto"]
+    },
+    {
+      "titulo": "La resurrección",
+      "capitulos": "15",
+      "parrafos": [
+        "Algunos decían que no hay resurrección. Pablo recuerda el evangelio: Cristo murió por nuestros pecados, fue sepultado y resucitó al tercer día. Se apareció a Pedro, a los doce, a más de quinientos hermanos a la vez y a Pablo.",
+        "Si Cristo no resucitó, vana es nuestra fe. Pero Cristo ha resucitado, como primicia de los que durmieron.",
+        "Nuestros cuerpos serán transformados en cuerpos incorruptibles. Pablo exclama: \"¿Dónde está, oh muerte, tu aguijón?\" y da gracias a Dios, que nos da la victoria por Jesucristo."
+      ],
+      "hechos": ["Cristo resucitó al tercer día", "Más de quinientos testigos", "Las primicias", "¿Dónde está, oh muerte, tu aguijón?"]
+    },
+    {
+      "titulo": "Despedida",
+      "capitulos": "16",
+      "parrafos": [
+        "Pablo da instrucciones para la ofrenda destinada a los pobres de Jerusalén: apartar algo cada primer día de la semana.",
+        "Comparte sus planes de viaje y saluda a los hermanos. Termina: \"Todas vuestras cosas sean hechas con amor\"."
+      ],
+      "hechos": ["La ofrenda para Jerusalén", "Hacedlo todo con amor"]
+    }
+  ],
+  "cierre": "En 2 Corintios, Pablo vuelve a escribir a esta iglesia, ahora con un tono más personal.",
+  "temas": [
+    { "nombre": "Unidad", "descripcion": "Cristo no está dividido, y su iglesia tampoco debe estarlo.", "donde": "Caps. 1–3, 12" },
+    { "nombre": "La cruz", "descripcion": "El mensaje de la cruz es el poder de Dios.", "donde": "Caps. 1–2" },
+    { "nombre": "Santidad", "descripcion": "El cuerpo pertenece a Dios y es templo del Espíritu.", "donde": "Caps. 5–6" },
+    { "nombre": "El amor", "descripcion": "El amor es más importante que cualquier don.", "donde": "Cap. 13" },
+    { "nombre": "Los dones espirituales", "descripcion": "Cada uno tiene un don para servir a los demás.", "donde": "Caps. 12, 14" },
+    { "nombre": "La resurrección", "descripcion": "Cristo resucitó y nosotros también resucitaremos.", "donde": "Cap. 15" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol, fundador de la iglesia en Corinto", "hizo": "Corrigió los problemas de la iglesia con firmeza y amor.", "tambien": ["Hechos", "2 Corintios"] },
+    { "nombre": "Apolos", "tipo": "principal", "quien": "Predicador elocuente", "hizo": "Enseñó en Corinto. Algunos se hacían sus seguidores en lugar de seguir a Cristo.", "tambien": ["Hechos", "Tito"] },
+    { "nombre": "Cefas (Pedro)", "tipo": "secundario", "quien": "Apóstol", "hizo": "Algunos en Corinto decían ser sus seguidores." },
+    { "nombre": "Sóstenes", "tipo": "secundario", "quien": "Hermano en la fe", "hizo": "Escribió la carta junto a Pablo." },
+    { "nombre": "Los de Cloé", "tipo": "secundario", "quien": "Familia de la iglesia", "hizo": "Informaron a Pablo sobre las divisiones." },
+    { "nombre": "Timoteo", "tipo": "secundario", "quien": "Colaborador de Pablo", "hizo": "Fue enviado a Corinto." }
+  ]
+}

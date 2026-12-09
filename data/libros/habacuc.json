@@ -1,0 +1,47 @@
+{
+  "id": "habacuc",
+  "nombre": "Habacuc",
+  "autor": "Habacuc",
+  "capitulos": 3,
+  "abarca": "Un diálogo entre el profeta y Dios sobre la injusticia, antes de la invasión babilónica",
+  "versiculo": { "texto": "Mas el justo por su fe vivirá.", "cita": "Habacuc 2:4" },
+  "introduccion": [
+    "Habacuc es distinto a otros profetas: en lugar de hablar al pueblo de parte de Dios, habla con Dios acerca del pueblo. Le hace preguntas difíciles.",
+    "¿Por qué Dios permite la injusticia en Judá? Y cuando Dios responde que usará a Babilonia, ¿cómo puede usar a un pueblo aún peor?",
+    "El libro pasa de la queja a la confianza, y contiene una frase clave para la fe cristiana: \"el justo por su fe vivirá\"."
+  ],
+  "partes": [
+    {
+      "titulo": "Las preguntas del profeta",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Habacuc pregunta: \"¿Hasta cuándo, oh Jehová, clamaré, y no oirás?\". Ve violencia e injusticia en Judá y siente que Dios no hace nada.",
+        "Dios responde que levantará a los caldeos (babilonios) para castigar a Judá. Habacuc no lo entiende: ¿cómo puede Dios usar a un pueblo más malvado que el suyo?",
+        "Habacuc se pone en su torre a esperar la respuesta. Dios le dice que escriba la visión, porque se cumplirá a su tiempo. El orgulloso no es recto, \"mas el justo por su fe vivirá\".",
+        "Dios pronuncia cinco ayes contra Babilonia por su codicia, violencia e idolatría. Y concluye: \"Jehová está en su santo templo; calle delante de él toda la tierra\"."
+      ],
+      "hechos": ["¿Hasta cuándo, oh Jehová?", "Dios usará a Babilonia", "Escribe la visión", "El justo por su fe vivirá"]
+    },
+    {
+      "titulo": "La oración de fe",
+      "capitulos": "3",
+      "parrafos": [
+        "Habacuc ora pidiendo que Dios avive su obra en medio de los tiempos y que en la ira se acuerde de la misericordia.",
+        "Recuerda las grandes obras de Dios en el pasado, cuando liberó a su pueblo.",
+        "Termina con una declaración de fe: aunque la higuera no florezca, no haya fruto en las vides y falte el ganado, \"con todo, yo me alegraré en Jehová, y me gozaré en el Dios de mi salvación\"."
+      ],
+      "hechos": ["Aviva tu obra", "Aunque la higuera no florezca", "Con todo, yo me alegraré"]
+    }
+  ],
+  "cierre": "Habacuc enseña a confiar en Dios aun sin entenderlo todo. Le sigue Sofonías, que anuncia el día de Jehová.",
+  "temas": [
+    { "nombre": "Preguntar a Dios", "descripcion": "Dios recibe las dudas sinceras de sus hijos.", "donde": "Cap. 1" },
+    { "nombre": "Vivir por la fe", "descripcion": "El justo confía en Dios. Pablo usa esta frase en Romanos y Gálatas.", "donde": "Cap. 2" },
+    { "nombre": "Esperar el tiempo de Dios", "descripcion": "La visión se cumplirá aunque tarde.", "donde": "Cap. 2" },
+    { "nombre": "Gozo en la escasez", "descripcion": "La alegría del creyente está en Dios, no en las circunstancias.", "donde": "Cap. 3" }
+  ],
+  "personajes": [
+    { "nombre": "Habacuc", "tipo": "principal", "quien": "Profeta", "hizo": "Preguntó a Dios por la injusticia y terminó alegrándose en Él.", "tambien": ["Romanos", "Gálatas", "Hebreos"] },
+    { "nombre": "Los caldeos", "tipo": "secundario", "quien": "Los babilonios", "hizo": "Dios los usó para castigar a Judá y luego los juzgó." }
+  ]
+}

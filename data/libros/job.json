@@ -1,0 +1,82 @@
+{
+  "id": "job",
+  "nombre": "Job",
+  "autor": "Desconocido",
+  "capitulos": 42,
+  "abarca": "La prueba de un hombre justo que lo pierde todo y su encuentro con Dios",
+  "versiculo": { "texto": "Yo sé que mi Redentor vive, y al fin se levantará sobre el polvo.", "cita": "Job 19:25" },
+  "introduccion": [
+    "Job trata una de las preguntas más difíciles: ¿por qué sufren las personas buenas? Cuenta la historia de un hombre justo que pierde sus bienes, sus hijos y su salud.",
+    "La mayor parte del libro es un largo debate en poesía entre Job y sus amigos, que insisten en que sufre porque pecó. Job defiende su inocencia y pide respuestas a Dios.",
+    "Al final Dios habla, no para explicar cada razón, sino para mostrar su grandeza. Job aprende a confiar en Él aunque no lo entienda todo."
+  ],
+  "partes": [
+    {
+      "titulo": "La prueba",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Job vive en la tierra de Uz. Es un hombre justo, que teme a Dios y se aparta del mal, y es muy rico. Tiene siete hijos y tres hijas.",
+        "Satanás se presenta ante Dios y dice que Job solo es fiel porque Dios lo bendice. Dios le permite probarlo. En un solo día Job pierde sus animales, sus siervos y sus diez hijos. Job se postra y dice: \"Jehová dio, y Jehová quitó; sea el nombre de Jehová bendito\".",
+        "Satanás vuelve a acusarlo, y Dios le permite tocar su salud. Job se llena de llagas de pies a cabeza. Su esposa le dice que maldiga a Dios y muera, pero Job no peca con sus labios.",
+        "Tres amigos, Elifaz, Bildad y Zofar, vienen a consolarlo. Al verlo, se sientan con él siete días en silencio."
+      ],
+      "hechos": ["Satanás acusa a Job", "Job lo pierde todo", "Jehová dio, y Jehová quitó", "Los tres amigos llegan"]
+    },
+    {
+      "titulo": "El debate con los amigos",
+      "capitulos": "3 al 31",
+      "parrafos": [
+        "Job rompe el silencio maldiciendo el día en que nació. Sus amigos responden por turnos con una misma idea: Dios castiga a los malos y bendice a los buenos, así que Job debe haber pecado y tiene que arrepentirse.",
+        "Job insiste en que es inocente. Se queja de su dolor, siente que Dios lo ataca y desea presentarse ante Él para defender su caso. Acusa a sus amigos de ser \"consoladores molestos\".",
+        "En medio de su angustia aparecen destellos de fe, como cuando declara: \"Yo sé que mi Redentor vive\".",
+        "Job reflexiona sobre dónde se encuentra la verdadera sabiduría y concluye que es el temor del Señor. Luego recuerda su vida pasada, describe su sufrimiento presente y jura que ha vivido con integridad."
+      ],
+      "hechos": ["Job maldice su día", "Los amigos lo acusan", "Mi Redentor vive", "Job defiende su integridad"]
+    },
+    {
+      "titulo": "Habla Eliú",
+      "capitulos": "32 al 37",
+      "parrafos": [
+        "Eliú, un joven que había escuchado en silencio, se enoja con Job por justificarse a sí mismo y con los amigos por no tener respuestas.",
+        "Explica que Dios puede usar el sufrimiento para enseñar y corregir, no solo para castigar. Termina describiendo el poder de Dios en la tormenta."
+      ],
+      "hechos": ["Eliú interviene", "El sufrimiento que enseña"]
+    },
+    {
+      "titulo": "Dios responde",
+      "capitulos": "38 al 41",
+      "parrafos": [
+        "Dios habla a Job desde un torbellino. No le explica la conversación con Satanás, sino que le hace preguntas: \"¿Dónde estabas tú cuando yo fundaba la tierra?\".",
+        "Le muestra el mar, las estrellas, la lluvia y los animales salvajes, y le describe al behemot y al leviatán, criaturas enormes que solo Dios controla.",
+        "Job entiende su pequeñez y se tapa la boca: no tiene cómo responder ante la sabiduría de Dios."
+      ],
+      "hechos": ["Dios habla desde el torbellino", "¿Dónde estabas tú?", "Behemot y leviatán"]
+    },
+    {
+      "titulo": "La restauración",
+      "capitulos": "42",
+      "parrafos": [
+        "Job se arrepiente y dice: \"De oídas te había oído; mas ahora mis ojos te ven\".",
+        "Dios reprende a los tres amigos por no haber hablado con verdad de Él y les pide que Job ore por ellos. Cuando Job ora por sus amigos, Dios le devuelve el doble de lo que tenía.",
+        "Tiene otros siete hijos y tres hijas, las más hermosas de la tierra, y vive 140 años más."
+      ],
+      "hechos": ["Ahora mis ojos te ven", "Job ora por sus amigos", "Dios restaura a Job"]
+    }
+  ],
+  "cierre": "Job enseña que se puede confiar en Dios aun sin entender el sufrimiento. Le siguen los Salmos, donde también se expresa el dolor y la alabanza ante Dios.",
+  "temas": [
+    { "nombre": "El sufrimiento del justo", "descripcion": "No todo sufrimiento es castigo por un pecado.", "donde": "Todo el libro" },
+    { "nombre": "La soberanía de Dios", "descripcion": "Dios gobierna sobre todo, incluso sobre Satanás.", "donde": "Caps. 1–2, 38–41" },
+    { "nombre": "Fe en la prueba", "descripcion": "Job no entiende, pero no abandona a Dios.", "donde": "Caps. 1, 13, 19" },
+    { "nombre": "Cómo no consolar", "descripcion": "Los amigos hablan mucho y culpan sin saber.", "donde": "Caps. 4–25" },
+    { "nombre": "Conocer a Dios de verdad", "descripcion": "Job pasa de conocer a Dios de oídas a verlo por sí mismo.", "donde": "Cap. 42" }
+  ],
+  "personajes": [
+    { "nombre": "Job", "tipo": "principal", "quien": "Hombre justo de la tierra de Uz", "hizo": "Perdió todo, se mantuvo fiel aunque se quejó, y fue restaurado al encontrarse con Dios.", "tambien": ["Ezequiel", "Santiago"] },
+    { "nombre": "Satanás", "tipo": "principal", "quien": "El adversario", "hizo": "Acusó a Job ante Dios y lo probó con permiso de Dios.", "tambien": ["Zacarías", "Mateo", "Apocalipsis"] },
+    { "nombre": "Elifaz, Bildad y Zofar", "tipo": "principal", "quien": "Amigos de Job", "hizo": "Vinieron a consolarlo, pero lo acusaron de pecado. Dios los reprendió.", "tambien": [] },
+    { "nombre": "Eliú", "tipo": "secundario", "quien": "Joven que escuchaba", "hizo": "Habló del sufrimiento como enseñanza de Dios." },
+    { "nombre": "La esposa de Job", "tipo": "secundario", "quien": "Esposa de Job", "hizo": "En medio del dolor le dijo que maldijera a Dios." },
+    { "nombre": "Jemima, Cesia y Keren-hapuc", "tipo": "secundario", "quien": "Hijas de Job tras la restauración", "hizo": "Fueron las mujeres más hermosas de la tierra y recibieron herencia." }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "2-pedro",
+  "nombre": "2 Pedro",
+  "autor": "Pedro, apóstol",
+  "capitulos": 3,
+  "abarca": "La última carta de Pedro, sobre crecer en la fe y estar alerta ante falsos maestros",
+  "versiculo": { "texto": "El Señor no retarda su promesa, según algunos la tienen por tardanza, sino que es paciente para con nosotros, no queriendo que ninguno perezca, sino que todos procedan al arrepentimiento.", "cita": "2 Pedro 3:9" },
+  "introduccion": [
+    "Pedro escribe sabiendo que pronto morirá. Quiere dejar a los creyentes un recordatorio de lo que es importante.",
+    "Los anima a crecer en la fe, les advierte de falsos maestros que entrarán en la iglesia y responde a quienes se burlan de la promesa de la venida de Cristo."
+  ],
+  "partes": [
+    {
+      "titulo": "Crecer en la fe",
+      "capitulos": "1",
+      "parrafos": [
+        "Dios nos ha dado todo lo que necesitamos para la vida y la piedad, y preciosas promesas.",
+        "Pedro pide añadir a la fe virtud, conocimiento, dominio propio, paciencia, piedad, afecto fraternal y amor. Así no serán ociosos ni sin fruto.",
+        "Recuerda que no siguió fábulas: fue testigo de la majestad de Jesús en el monte de la transfiguración. Ninguna profecía vino por voluntad humana, sino que hombres hablaron siendo inspirados por el Espíritu Santo."
+      ],
+      "hechos": ["Preciosas promesas", "Añadid a vuestra fe", "Testigo de la transfiguración", "La profecía inspirada"]
+    },
+    {
+      "titulo": "Los falsos maestros",
+      "capitulos": "2",
+      "parrafos": [
+        "Así como hubo falsos profetas en Israel, habrá falsos maestros que introducirán herejías y negarán al Señor. Muchos los seguirán por avaricia y deseos.",
+        "Dios no perdonó a los ángeles que pecaron, al mundo antiguo en el diluvio, ni a Sodoma y Gomorra, pero sí libró al justo Noé y a Lot. Sabe librar de tentación a los piadosos.",
+        "Los falsos maestros son como Balaam, que amó el pago de la maldad. Prometen libertad, pero ellos mismos son esclavos de la corrupción."
+      ],
+      "hechos": ["Falsos maestros", "Noé y Lot librados", "El camino de Balaam"]
+    },
+    {
+      "titulo": "La promesa de su venida",
+      "capitulos": "3",
+      "parrafos": [
+        "En los últimos días vendrán burladores preguntando dónde está la promesa de su venida. Pero para el Señor un día es como mil años, y mil años como un día.",
+        "El Señor no tarda: es paciente porque no quiere que nadie perezca, sino que todos se arrepientan. El día del Señor vendrá como ladrón, y esperamos cielos nuevos y tierra nueva donde mora la justicia.",
+        "Pedro menciona que las cartas de Pablo tienen cosas difíciles de entender. Termina: \"creced en la gracia y el conocimiento de nuestro Señor y Salvador Jesucristo\"."
+      ],
+      "hechos": ["Los burladores", "Un día como mil años", "No quiere que nadie perezca", "Cielos nuevos y tierra nueva", "Creced en la gracia"]
+    }
+  ],
+  "cierre": "2 Pedro anima a crecer y esperar con paciencia. 1 Juan habla de la seguridad de la salvación y del amor.",
+  "temas": [
+    { "nombre": "Crecimiento espiritual", "descripcion": "La fe debe desarrollar un carácter maduro.", "donde": "Cap. 1" },
+    { "nombre": "La Escritura inspirada", "descripcion": "Los profetas hablaron movidos por el Espíritu Santo.", "donde": "Cap. 1" },
+    { "nombre": "Falsos maestros", "descripcion": "Hay que estar alerta a enseñanzas que niegan al Señor.", "donde": "Cap. 2" },
+    { "nombre": "La segunda venida", "descripcion": "Cristo vendrá. Su aparente demora es paciencia.", "donde": "Cap. 3" }
+  ],
+  "personajes": [
+    { "nombre": "Pedro", "tipo": "principal", "quien": "Apóstol", "hizo": "Escribió su última carta como recordatorio antes de morir.", "tambien": ["Hechos", "1 Pedro"] },
+    { "nombre": "Noé", "tipo": "secundario", "quien": "Pregonero de justicia", "hizo": "Fue librado del diluvio." },
+    { "nombre": "Lot", "tipo": "secundario", "quien": "Sobrino de Abraham", "hizo": "Fue librado de Sodoma." },
+    { "nombre": "Balaam", "tipo": "secundario", "quien": "Adivino", "hizo": "Es ejemplo de los que sirven por dinero." },
+    { "nombre": "Pablo", "tipo": "secundario", "quien": "Apóstol", "hizo": "Pedro lo llama hermano amado y menciona sus cartas." }
+  ]
+}

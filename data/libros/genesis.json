@@ -1,0 +1,106 @@
+{
+  "id": "genesis",
+  "nombre": "Génesis",
+  "autor": "Moisés",
+  "capitulos": 50,
+  "abarca": "Desde la creación del mundo hasta la muerte de José en Egipto",
+  "versiculo": {
+    "texto": "En el principio creó Dios los cielos y la tierra.",
+    "cita": "Génesis 1:1"
+  },
+  "introduccion": [
+    "Génesis significa \"origen\" o \"principio\". Es el primer libro de la Biblia y cuenta cómo empezó todo: el mundo, la humanidad, el pecado y el pueblo de Israel.",
+    "El libro tiene dos grandes bloques. Los capítulos 1 al 11 hablan de los inicios de toda la humanidad. Los capítulos 12 al 50 se centran en una sola familia: Abraham, su hijo Isaac, su nieto Jacob y su bisnieto José.",
+    "Fue escrito para que el pueblo de Israel conociera su origen. También muestra quién es Dios y por qué eligió a esta familia para bendecir a todas las naciones."
+  ],
+  "partes": [
+    {
+      "titulo": "Los orígenes",
+      "capitulos": "1 al 11",
+      "parrafos": [
+        "Dios crea el mundo en seis días y descansa el séptimo. Forma al hombre y a la mujer a su imagen y los pone en el jardín del Edén. Engañados por la serpiente, Adán y Eva desobedecen y comen del árbol prohibido.",
+        "Por eso son expulsados del jardín, aunque Dios ya anuncia que un descendiente de la mujer vencerá a la serpiente. Fuera del Edén, Caín mata por envidia a su hermano Abel.",
+        "La maldad crece en la tierra hasta que Dios decide enviar un diluvio. Noé, hombre justo, construye un arca y se salva con su familia y los animales. Después, Dios hace un pacto con él y pone el arcoíris como señal de que no volverá a destruir la tierra con agua.",
+        "Más tarde, los hombres intentan construir en Babel una torre que llegue al cielo. Dios confunde sus idiomas y se dispersan por el mundo. La parte termina con la genealogía que lleva hasta Abram."
+      ],
+      "hechos": ["La Creación", "Caída en el Edén", "Caín y Abel", "El diluvio y el pacto con Noé", "Torre de Babel"]
+    },
+    {
+      "titulo": "Abraham, el padre de la fe",
+      "capitulos": "12 al 25",
+      "parrafos": [
+        "Dios llama a Abram a dejar su tierra e ir a Canaán. Le promete una tierra, una gran descendencia y que en él serán benditas todas las naciones. Abram obedece y parte con su esposa Sarai y su sobrino Lot.",
+        "Por falta de pastos, Abram y Lot se separan, y Lot elige vivir cerca de Sodoma. Cuando Lot es capturado en una guerra, Abram lo rescata. A su regreso, el sacerdote Melquisedec lo bendice.",
+        "Dios hace un pacto con Abram. Abram le cree, y eso le es contado por justicia. Como Sarai no puede tener hijos, le da a su sierva Agar, y nace Ismael.",
+        "Dios cambia sus nombres a Abraham y Sara, y establece la circuncisión como señal del pacto. Tres visitantes anuncian que Sara tendrá un hijo. Abraham intercede por Sodoma, pero la ciudad y Gomorra son destruidas por su maldad. Lot se salva, y su esposa se convierte en estatua de sal por mirar atrás.",
+        "En la vejez de ambos nace Isaac, el hijo prometido. Agar e Ismael son despedidos, pero Dios los cuida. Luego Dios prueba a Abraham pidiéndole sacrificar a Isaac en el monte Moriah. En el último momento lo detiene y le da un carnero para el sacrificio.",
+        "Muere Sara y Abraham compra la cueva de Macpela para sepultarla. Su siervo encuentra a Rebeca como esposa para Isaac. Abraham muere y es sepultado junto a Sara."
+      ],
+      "hechos": ["El llamado de Abram", "Separación de Lot", "El pacto de Dios", "Nacimiento de Ismael", "Sodoma y Gomorra", "Nacimiento de Isaac", "La prueba en Moriah"]
+    },
+    {
+      "titulo": "Isaac y Jacob",
+      "capitulos": "25 al 36",
+      "parrafos": [
+        "Rebeca da a luz gemelos: Esaú y Jacob. Esaú, el mayor, vende su derecho de primogénito a Jacob por un plato de guiso. Ya anciano y casi ciego, Isaac es engañado por Jacob y Rebeca, y bendice a Jacob creyendo que es Esaú.",
+        "Jacob huye de la furia de su hermano hacia la casa de su tío Labán. En el camino, en Betel, sueña con una escalera que llega al cielo y Dios le repite las promesas hechas a Abraham.",
+        "Jacob se enamora de Raquel y trabaja siete años por ella. Labán lo engaña y le da a Lea, por lo que trabaja siete años más por Raquel. Allí nacen la mayoría de sus hijos, que darán origen a las tribus de Israel.",
+        "Al volver a Canaán, Jacob lucha toda una noche con un ser enviado por Dios en Peniel. Recibe un nuevo nombre: Israel. Luego se reconcilia con Esaú.",
+        "Su hija Dina es deshonrada en Siquem, y sus hermanos Simeón y Leví se vengan con violencia. Raquel muere al dar a luz a Benjamín, el hijo número doce. Muere Isaac y es sepultado por Esaú y Jacob."
+      ],
+      "hechos": ["Esaú vende la primogenitura", "La bendición con engaño", "La escalera de Betel", "Jacob se casa con Lea y Raquel", "Jacob pasa a llamarse Israel", "Reconciliación con Esaú"]
+    },
+    {
+      "titulo": "José",
+      "capitulos": "37 al 50",
+      "parrafos": [
+        "José es el hijo preferido de Jacob, quien le regala una túnica de colores. José sueña que su familia se inclina ante él, y sus hermanos lo odian. Lo venden como esclavo a unos mercaderes y le hacen creer a Jacob que una fiera lo mató.",
+        "En Egipto, José sirve en la casa de Potifar. La esposa de Potifar lo acusa falsamente y José termina en la cárcel. Allí interpreta los sueños del copero y del panadero del faraón.",
+        "Años después, el faraón tiene sueños que nadie entiende. José los interpreta: vendrán siete años de abundancia y luego siete de hambre. El faraón lo nombra gobernador de Egipto, y José guarda alimento durante los años buenos.",
+        "Cuando llega el hambre, sus hermanos viajan a Egipto a comprar comida sin reconocerlo. José los pone a prueba y les pide traer a Benjamín. Al ver que han cambiado, se da a conocer entre lágrimas y los perdona.",
+        "Jacob y toda su familia se van a vivir a Egipto, en la tierra de Gosén. Antes de morir, Jacob bendice a los hijos de José y a cada uno de sus propios hijos. Anuncia que de Judá vendrán los reyes.",
+        "Tras la muerte de Jacob, los hermanos temen una venganza. José les responde que ellos quisieron hacerle mal, pero Dios lo convirtió en bien. José muere en Egipto y pide que, cuando Dios los saque de allí, se lleven sus huesos."
+      ],
+      "hechos": ["José vendido por sus hermanos", "La acusación y la cárcel", "Los sueños del faraón", "José gobernador de Egipto", "El reencuentro y el perdón", "La familia se va a Egipto"]
+    }
+  ],
+  "cierre": "Génesis termina con la familia de Israel viviendo en Egipto, protegida gracias a José. Las promesas de tierra y descendencia siguen pendientes. Esto conecta con Éxodo, donde el pueblo crece, es esclavizado y Dios lo libera por medio de Moisés.",
+  "temas": [
+    { "nombre": "Dios creador", "descripcion": "Dios crea todo con su palabra y el ser humano es hecho a su imagen.", "donde": "Caps. 1–2" },
+    { "nombre": "El pecado y sus consecuencias", "descripcion": "La desobediencia trae muerte, separación de Dios y violencia entre personas.", "donde": "Caps. 3–11" },
+    { "nombre": "Las promesas y el pacto", "descripcion": "Dios se compromete con Noé y con Abraham: tierra, descendencia y bendición para todas las naciones.", "donde": "Caps. 9, 12, 15, 17" },
+    { "nombre": "La fe y la obediencia", "descripcion": "Abraham confía en Dios sin ver aún lo prometido, incluso cuando se le pide entregar a Isaac.", "donde": "Caps. 12–22" },
+    { "nombre": "La elección de Dios", "descripcion": "Dios suele escoger al menor o al menos esperado: Isaac, Jacob, José, Judá.", "donde": "Caps. 21–49" },
+    { "nombre": "La providencia de Dios", "descripcion": "Dios usa incluso el mal que otros hacen para cumplir su plan.", "donde": "Caps. 37–50" },
+    { "nombre": "Conflictos en la familia", "descripcion": "Celos y engaños entre hermanos: Caín y Abel, Esaú y Jacob, José y sus hermanos.", "donde": "Todo el libro" },
+    { "nombre": "Perdón y reconciliación", "descripcion": "Esaú y Jacob se reconcilian, y José perdona a sus hermanos.", "donde": "Caps. 33, 45, 50" }
+  ],
+  "personajes": [
+    { "nombre": "Adán", "tipo": "principal", "quien": "El primer hombre", "hizo": "Fue puesto en el Edén, desobedeció junto a Eva y fue expulsado.", "tambien": ["Romanos", "1 Corintios"] },
+    { "nombre": "Eva", "tipo": "principal", "quien": "La primera mujer, esposa de Adán", "hizo": "Fue engañada por la serpiente y comió del árbol prohibido. Madre de Caín, Abel y Set.", "tambien": ["2 Corintios", "1 Timoteo"] },
+    { "nombre": "Noé", "tipo": "principal", "quien": "Hombre justo de su generación", "hizo": "Construyó el arca y se salvó del diluvio con su familia. Dios hizo un pacto con él.", "tambien": ["Mateo", "Hebreos", "1 Pedro", "2 Pedro"] },
+    { "nombre": "Abraham (Abram)", "tipo": "principal", "quien": "Padre del pueblo de Israel", "hizo": "Dejó su tierra por obedecer a Dios, recibió las promesas y estuvo dispuesto a entregar a Isaac.", "tambien": ["Romanos", "Gálatas", "Hebreos", "Santiago"] },
+    { "nombre": "Sara (Sarai)", "tipo": "principal", "quien": "Esposa de Abraham", "hizo": "Fue madre de Isaac en su vejez, cumpliendo la promesa de Dios.", "tambien": ["Hebreos", "1 Pedro"] },
+    { "nombre": "Isaac", "tipo": "principal", "quien": "Hijo prometido de Abraham y Sara", "hizo": "Fue ofrecido en Moriah y salvado. Se casó con Rebeca y fue padre de Esaú y Jacob.", "tambien": ["Romanos", "Hebreos"] },
+    { "nombre": "Jacob (Israel)", "tipo": "principal", "quien": "Hijo de Isaac", "hizo": "Obtuvo la bendición con engaño, luchó con Dios y recibió el nombre de Israel. Sus doce hijos dan origen a las tribus.", "tambien": ["Éxodo", "Oseas", "Romanos"] },
+    { "nombre": "José", "tipo": "principal", "quien": "Hijo preferido de Jacob", "hizo": "Fue vendido por sus hermanos, llegó a gobernador de Egipto y salvó a su familia del hambre. Los perdonó.", "tambien": ["Éxodo", "Hechos", "Hebreos"] },
+
+    { "nombre": "Caín", "tipo": "secundario", "quien": "Hijo mayor de Adán y Eva", "hizo": "Mató a su hermano Abel por envidia." },
+    { "nombre": "Abel", "tipo": "secundario", "quien": "Hijo de Adán y Eva", "hizo": "Ofreció a Dios un sacrificio agradable y fue asesinado por Caín." },
+    { "nombre": "Set", "tipo": "secundario", "quien": "Hijo de Adán y Eva", "hizo": "Nació después de la muerte de Abel. De él desciende Noé." },
+    { "nombre": "Enoc", "tipo": "secundario", "quien": "Descendiente de Set", "hizo": "Caminó con Dios y Dios se lo llevó sin que muriera." },
+    { "nombre": "Lot", "tipo": "secundario", "quien": "Sobrino de Abraham", "hizo": "Vivió en Sodoma y fue rescatado antes de su destrucción." },
+    { "nombre": "Melquisedec", "tipo": "secundario", "quien": "Rey de Salem y sacerdote de Dios", "hizo": "Bendijo a Abraham, que le dio el diezmo." },
+    { "nombre": "Agar", "tipo": "secundario", "quien": "Sierva egipcia de Sara", "hizo": "Madre de Ismael. Dios la cuidó en el desierto." },
+    { "nombre": "Ismael", "tipo": "secundario", "quien": "Hijo de Abraham y Agar", "hizo": "Fue despedido con su madre. Dios prometió hacer de él una gran nación." },
+    { "nombre": "Rebeca", "tipo": "secundario", "quien": "Esposa de Isaac", "hizo": "Madre de Esaú y Jacob. Ayudó a Jacob a obtener la bendición." },
+    { "nombre": "Esaú", "tipo": "secundario", "quien": "Hijo mayor de Isaac", "hizo": "Vendió su primogenitura y luego se reconcilió con Jacob. Padre de los edomitas." },
+    { "nombre": "Labán", "tipo": "secundario", "quien": "Hermano de Rebeca, tío de Jacob", "hizo": "Engañó a Jacob dándole a Lea en vez de Raquel." },
+    { "nombre": "Lea", "tipo": "secundario", "quien": "Primera esposa de Jacob", "hizo": "Madre de seis de sus hijos, entre ellos Judá y Leví." },
+    { "nombre": "Raquel", "tipo": "secundario", "quien": "Esposa amada de Jacob", "hizo": "Madre de José y Benjamín. Murió al dar a luz a Benjamín." },
+    { "nombre": "Judá", "tipo": "secundario", "quien": "Hijo de Jacob y Lea", "hizo": "Propuso vender a José y luego se ofreció como esclavo en lugar de Benjamín. De él vendrán los reyes." },
+    { "nombre": "Benjamín", "tipo": "secundario", "quien": "Hijo menor de Jacob", "hizo": "Su viaje a Egipto llevó al reencuentro con José." },
+    { "nombre": "Potifar", "tipo": "secundario", "quien": "Oficial del faraón", "hizo": "Compró a José y lo encarceló tras la falsa acusación de su esposa." },
+    { "nombre": "Faraón", "tipo": "secundario", "quien": "Rey de Egipto", "hizo": "Nombró a José gobernador después de que interpretara sus sueños." }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "filemon",
+  "nombre": "Filemón",
+  "autor": "Pablo",
+  "capitulos": 1,
+  "abarca": "Una carta personal pidiendo perdón para un esclavo que había huido",
+  "versiculo": { "texto": "no ya como esclavo, sino como más que esclavo, como hermano amado.", "cita": "Filemón 1:16" },
+  "introduccion": [
+    "Filemón es la carta más corta de Pablo. Está dirigida a Filemón, un cristiano de Colosas en cuya casa se reunía la iglesia.",
+    "Onésimo, esclavo de Filemón, había huido y probablemente le había robado. En Roma conoció a Pablo y se convirtió a Cristo.",
+    "Pablo lo envía de vuelta con esta carta, pidiendo a Filemón que lo reciba ya no como esclavo, sino como hermano en Cristo."
+  ],
+  "partes": [
+    {
+      "titulo": "Gratitud por Filemón",
+      "capitulos": "versículos 1 al 7",
+      "parrafos": [
+        "Pablo saluda a Filemón, a Apia, a Arquipo y a la iglesia que se reúne en su casa.",
+        "Agradece a Dios por el amor y la fe de Filemón, que han reconfortado los corazones de los creyentes."
+      ],
+      "hechos": ["La iglesia en su casa", "El amor de Filemón"]
+    },
+    {
+      "titulo": "La petición por Onésimo",
+      "capitulos": "versículos 8 al 21",
+      "parrafos": [
+        "Aunque podría ordenarlo, Pablo prefiere rogarle por amor. Intercede por Onésimo, a quien engendró en la fe estando en prisión. Su nombre significa \"útil\": antes fue inútil a Filemón, pero ahora es útil a ambos.",
+        "Le pide recibirlo como recibiría al mismo Pablo, no ya como esclavo sino como hermano amado.",
+        "\"Si en algo te dañó, o te debe, ponlo a mi cuenta\". Pablo se ofrece a pagar, confiando en que Filemón hará aún más de lo que le pide."
+      ],
+      "hechos": ["Pablo ruega por amor", "Antes inútil, ahora útil", "Como hermano amado", "Ponlo a mi cuenta"]
+    },
+    {
+      "titulo": "Saludos finales",
+      "capitulos": "versículos 22 al 25",
+      "parrafos": [
+        "Pablo pide a Filemón que le prepare alojamiento, porque espera ser liberado gracias a sus oraciones.",
+        "Envía saludos de Epafras, Marcos, Aristarco, Demas y Lucas."
+      ],
+      "hechos": ["Prepárame alojamiento", "Saludos de los colaboradores"]
+    }
+  ],
+  "cierre": "Filemón muestra el poder del evangelio para reconciliar. Con ella terminan las cartas de Pablo. Le sigue Hebreos.",
+  "temas": [
+    { "nombre": "Perdón", "descripcion": "Pablo pide perdonar a quien hizo daño.", "donde": "Vers. 10–17" },
+    { "nombre": "Reconciliación", "descripcion": "El evangelio transforma las relaciones.", "donde": "Vers. 15–16" },
+    { "nombre": "Intercesión", "descripcion": "Pablo se ofrece a pagar la deuda, como Cristo pagó la nuestra.", "donde": "Vers. 18–19" },
+    { "nombre": "Hermandad en Cristo", "descripcion": "En Cristo, amo y esclavo son hermanos.", "donde": "Vers. 16" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol, preso", "hizo": "Intercedió por Onésimo ante Filemón.", "tambien": ["Hechos", "Colosenses"] },
+    { "nombre": "Filemón", "tipo": "principal", "quien": "Cristiano de Colosas, dueño de Onésimo", "hizo": "Abría su casa a la iglesia y recibió la petición de Pablo.", "tambien": [] },
+    { "nombre": "Onésimo", "tipo": "principal", "quien": "Esclavo que huyó", "hizo": "Se convirtió en Roma y volvió a su amo como hermano en Cristo.", "tambien": ["Colosenses"] },
+    { "nombre": "Apia y Arquipo", "tipo": "secundario", "quien": "Miembros de la casa de Filemón", "hizo": "Pablo los saluda al comienzo." },
+    { "nombre": "Epafras", "tipo": "secundario", "quien": "Compañero de prisiones de Pablo", "hizo": "Envió saludos a Filemón." }
+  ]
+}

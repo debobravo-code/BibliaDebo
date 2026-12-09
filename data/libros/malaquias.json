@@ -1,0 +1,67 @@
+{
+  "id": "malaquias",
+  "nombre": "Malaquías",
+  "autor": "Malaquías",
+  "capitulos": 4,
+  "abarca": "El último mensaje profético del Antiguo Testamento, unos cien años después del regreso del exilio",
+  "versiculo": { "texto": "Traed todos los diezmos al alfolí y haya alimento en mi casa; y probadme ahora en esto, dice Jehová de los ejércitos, si no os abriré las ventanas de los cielos, y derramaré sobre vosotros bendición hasta que sobreabunde.", "cita": "Malaquías 3:10" },
+  "introduccion": [
+    "Malaquías significa \"mi mensajero\". Habla a un pueblo que ya reconstruyó el templo, pero cuya fe se ha enfriado: ofrecen lo peor a Dios, los sacerdotes son descuidados y los matrimonios se rompen.",
+    "El libro está escrito como un diálogo: Dios hace una afirmación, el pueblo responde con una pregunta (\"¿En qué…?\"), y Dios explica.",
+    "Termina anunciando un mensajero que preparará el camino del Señor. Después de Malaquías, Dios no envía profetas por unos 400 años, hasta Juan el Bautista."
+  ],
+  "partes": [
+    {
+      "titulo": "El amor de Dios y las ofrendas defectuosas",
+      "capitulos": "1 al 2:9",
+      "parrafos": [
+        "Dios comienza diciendo: \"Yo os he amado\". El pueblo responde: \"¿En qué nos amaste?\". Dios les recuerda que eligió a Jacob.",
+        "Los sacerdotes desprecian el nombre de Dios ofreciendo animales ciegos, cojos y enfermos, que no se atreverían a regalar a su gobernador. Dios preferiría que cerraran las puertas del templo.",
+        "Les recuerda que el sacerdote debía guardar la verdad y enseñar la ley, pero ellos se apartaron del camino."
+      ],
+      "hechos": ["Yo os he amado", "Ofrendas defectuosas", "Sacerdotes infieles"]
+    },
+    {
+      "titulo": "Infidelidad en el matrimonio",
+      "capitulos": "2:10 al 2:17",
+      "parrafos": [
+        "Los hombres se casan con mujeres que adoran otros dioses y abandonan a la esposa de su juventud. Dios dice que Él fue testigo de ese pacto y que aborrece el repudio.",
+        "El pueblo cansa a Dios al decir que todo el que hace el mal es bueno a sus ojos, o preguntando dónde está el Dios de justicia."
+      ],
+      "hechos": ["La esposa de tu juventud", "Dios aborrece el repudio"]
+    },
+    {
+      "titulo": "El mensajero y los diezmos",
+      "capitulos": "3",
+      "parrafos": [
+        "Dios anuncia: \"Yo envío mi mensajero, el cual preparará el camino delante de mí\". Luego vendrá el Señor a su templo como fuego purificador, como el que refina la plata.",
+        "Dios declara: \"Yo Jehová no cambio\". Acusa al pueblo de robarle en los diezmos y las ofrendas, y lo desafía a traer todos los diezmos y probarlo, para ver si no abre las ventanas de los cielos.",
+        "Los que temen a Dios hablan entre sí, y Dios escribe un libro de memoria para ellos: serán su especial tesoro."
+      ],
+      "hechos": ["Envío mi mensajero", "Como fuego purificador", "Yo Jehová no cambio", "Traed todos los diezmos", "El libro de memoria"]
+    },
+    {
+      "titulo": "El día de Jehová",
+      "capitulos": "4",
+      "parrafos": [
+        "Viene el día que arderá como un horno para los soberbios. Pero para los que temen el nombre de Dios nacerá el Sol de justicia, con salvación en sus alas.",
+        "Dios pide recordar la ley de Moisés y promete enviar al profeta Elías antes del gran día de Jehová. Él hará volver el corazón de los padres hacia los hijos, y el de los hijos hacia los padres.",
+        "Jesús enseñó que Juan el Bautista vino con el espíritu de Elías."
+      ],
+      "hechos": ["El Sol de justicia", "Vendrá el profeta Elías", "El corazón de padres e hijos"]
+    }
+  ],
+  "cierre": "Malaquías cierra el Antiguo Testamento esperando al mensajero. El Nuevo Testamento comienza con Mateo, donde aparece Juan el Bautista preparando el camino de Jesús.",
+  "temas": [
+    { "nombre": "El amor de Dios", "descripcion": "El libro empieza recordando que Dios ama a su pueblo.", "donde": "Cap. 1" },
+    { "nombre": "Dar lo mejor a Dios", "descripcion": "Dios merece ofrendas sinceras, no lo que sobra.", "donde": "Caps. 1, 3" },
+    { "nombre": "Fidelidad en el matrimonio", "descripcion": "El matrimonio es un pacto ante Dios.", "donde": "Cap. 2" },
+    { "nombre": "Los diezmos", "descripcion": "Dios invita a confiar en Él dando con fidelidad.", "donde": "Cap. 3" },
+    { "nombre": "El mensajero que viene", "descripcion": "Anuncia a Juan el Bautista y la venida del Señor.", "donde": "Caps. 3–4" }
+  ],
+  "personajes": [
+    { "nombre": "Malaquías", "tipo": "principal", "quien": "Último profeta del Antiguo Testamento", "hizo": "Confrontó la fe fría del pueblo y anunció al mensajero que vendría.", "tambien": [] },
+    { "nombre": "Elías", "tipo": "secundario", "quien": "Profeta", "hizo": "Dios promete enviarlo antes del día de Jehová." },
+    { "nombre": "El mensajero", "tipo": "secundario", "quien": "El que prepara el camino", "hizo": "Se cumple en Juan el Bautista." }
+  ]
+}

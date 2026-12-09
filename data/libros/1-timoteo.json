@@ -1,0 +1,76 @@
+{
+  "id": "1-timoteo",
+  "nombre": "1 Timoteo",
+  "autor": "Pablo",
+  "capitulos": 6,
+  "abarca": "Instrucciones a Timoteo para guiar la iglesia de Éfeso",
+  "versiculo": { "texto": "Ninguno tenga en poco tu juventud, sino sé ejemplo de los creyentes en palabra, conducta, amor, espíritu, fe y pureza.", "cita": "1 Timoteo 4:12" },
+  "introduccion": [
+    "Timoteo era un joven discípulo de Pablo, como un hijo en la fe. Pablo lo dejó en Éfeso para corregir a falsos maestros y ordenar la iglesia.",
+    "Es una de las tres \"cartas pastorales\", junto con 2 Timoteo y Tito. Da consejos prácticos sobre la oración, los líderes, el cuidado de las viudas y el dinero.",
+    "Anima a Timoteo a no dejarse intimidar por su juventud y a pelear la buena batalla de la fe."
+  ],
+  "partes": [
+    {
+      "titulo": "Contra la falsa doctrina",
+      "capitulos": "1",
+      "parrafos": [
+        "Pablo pide a Timoteo detener a los que enseñan doctrinas extrañas y discusiones inútiles. El propósito de la enseñanza es el amor.",
+        "Cuenta su testimonio: fue blasfemo y perseguidor, pero recibió misericordia. \"Cristo Jesús vino al mundo para salvar a los pecadores, de los cuales yo soy el primero\".",
+        "Encarga a Timoteo pelear la buena batalla manteniendo la fe y la buena conciencia."
+      ],
+      "hechos": ["Contra las doctrinas extrañas", "El primero de los pecadores", "Pelea la buena batalla"]
+    },
+    {
+      "titulo": "La oración y el culto",
+      "capitulos": "2",
+      "parrafos": [
+        "Pide orar por todos, incluidos los reyes y autoridades, porque Dios quiere que todos sean salvos. Hay un solo Dios y un solo mediador entre Dios y los hombres: Jesucristo hombre.",
+        "Da instrucciones sobre la actitud de hombres y mujeres en la adoración: orar sin ira y vestir con modestia y buenas obras."
+      ],
+      "hechos": ["Orad por las autoridades", "Un solo mediador"]
+    },
+    {
+      "titulo": "Los líderes de la iglesia",
+      "capitulos": "3",
+      "parrafos": [
+        "Pablo describe las cualidades de los obispos (ancianos o pastores): irreprensibles, maridos de una sola mujer, sobrios, hospitalarios, aptos para enseñar, no amantes del dinero y que gobiernen bien su casa.",
+        "También describe a los diáconos. Termina con un himno sobre Cristo: Dios fue manifestado en carne, justificado en el Espíritu y recibido arriba en gloria."
+      ],
+      "hechos": ["Requisitos para obispos", "Requisitos para diáconos", "El misterio de la piedad"]
+    },
+    {
+      "titulo": "Un buen ministro",
+      "capitulos": "4 al 5",
+      "parrafos": [
+        "En los últimos tiempos algunos se apartarán de la fe. Timoteo debe ejercitarse para la piedad, que es útil para todo.",
+        "No debe dejar que nadie lo menosprecie por ser joven, sino ser ejemplo en palabra, conducta, amor, fe y pureza. Debe ocuparse en la lectura, la exhortación y la enseñanza, y no descuidar su don.",
+        "Da consejos sobre cómo tratar a ancianos, jóvenes y viudas, y sobre honrar a los líderes que trabajan bien."
+      ],
+      "hechos": ["Ejercítate para la piedad", "Sé ejemplo de los creyentes", "No descuides el don", "El cuidado de las viudas"]
+    },
+    {
+      "titulo": "El dinero y la buena batalla",
+      "capitulos": "6",
+      "parrafos": [
+        "\"Gran ganancia es la piedad acompañada de contentamiento\", porque nada trajimos al mundo y nada podremos sacar. \"Raíz de todos los males es el amor al dinero\".",
+        "Pablo exhorta a Timoteo a huir de esas cosas y seguir la justicia, la fe y el amor: \"Pelea la buena batalla de la fe\".",
+        "A los ricos les manda no ser altivos ni confiar en las riquezas, sino hacer el bien y ser generosos."
+      ],
+      "hechos": ["Piedad con contentamiento", "El amor al dinero", "Pelea la buena batalla de la fe", "Consejo a los ricos"]
+    }
+  ],
+  "cierre": "1 Timoteo da instrucciones para la vida de la iglesia. 2 Timoteo es la última carta de Pablo antes de morir.",
+  "temas": [
+    { "nombre": "La sana doctrina", "descripcion": "La iglesia debe guardar la verdad del evangelio.", "donde": "Caps. 1, 4, 6" },
+    { "nombre": "La gracia de Dios", "descripcion": "Cristo vino a salvar a los pecadores, empezando por Pablo.", "donde": "Cap. 1" },
+    { "nombre": "El liderazgo", "descripcion": "Los líderes deben tener un carácter probado.", "donde": "Cap. 3" },
+    { "nombre": "El ejemplo personal", "descripcion": "La juventud no impide ser ejemplo.", "donde": "Cap. 4" },
+    { "nombre": "El dinero", "descripcion": "El amor al dinero es peligroso; el contentamiento es ganancia.", "donde": "Cap. 6" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol y mentor de Timoteo", "hizo": "Dio instrucciones para guiar la iglesia y compartió su testimonio.", "tambien": ["Hechos", "2 Timoteo"] },
+    { "nombre": "Timoteo", "tipo": "principal", "quien": "Joven pastor en Éfeso", "hizo": "Recibió la misión de corregir errores y ordenar la iglesia.", "tambien": ["Hechos", "Filipenses", "2 Timoteo"] },
+    { "nombre": "Himeneo y Alejandro", "tipo": "secundario", "quien": "Hombres que naufragaron en la fe", "hizo": "Pablo los menciona como advertencia." }
+  ]
+}

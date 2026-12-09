@@ -1,0 +1,57 @@
+{
+  "id": "amos",
+  "nombre": "Amós",
+  "autor": "Amós",
+  "capitulos": 9,
+  "abarca": "Profecías contra la injusticia en el reino del norte, en tiempos de prosperidad",
+  "versiculo": { "texto": "Pero corra el juicio como las aguas, y la justicia como impetuoso arroyo.", "cita": "Amós 5:24" },
+  "introduccion": [
+    "Amós era un pastor y cultivador de higos de Tecoa, en Judá. No era profeta de profesión, pero Dios lo envió a hablar al reino del norte, Israel.",
+    "Israel vivía un tiempo de riqueza bajo el rey Jeroboam II, pero los ricos oprimían a los pobres y su religión era solo apariencia.",
+    "Amós es conocido como el profeta de la justicia social: Dios no acepta la adoración de quien maltrata al necesitado."
+  ],
+  "partes": [
+    {
+      "titulo": "Juicio sobre las naciones e Israel",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Amós comienza anunciando juicio sobre las naciones vecinas con la frase \"por tres pecados… y por el cuarto, no revocaré su castigo\": Damasco, Gaza, Tiro, Edom, Amón, Moab y Judá.",
+        "Cuando sus oyentes ya estaban de acuerdo, termina con Israel: venden al justo por dinero y al pobre por un par de zapatos, y oprimen a los humildes."
+      ],
+      "hechos": ["Por tres pecados y por el cuarto", "Venden al pobre por un par de zapatos"]
+    },
+    {
+      "titulo": "Mensajes contra Israel",
+      "capitulos": "3 al 6",
+      "parrafos": [
+        "Dios recuerda que eligió a Israel, y por eso le pedirá cuentas. Llama \"vacas de Basán\" a las mujeres ricas que oprimen a los pobres.",
+        "Aunque Dios envió sequía, plagas y hambre, el pueblo no se volvió a Él: \"prepárate para venir al encuentro de tu Dios\".",
+        "Dios rechaza sus fiestas y cantos mientras no haya justicia. Les dice: \"Buscadme, y viviréis\". Advierte a los que viven cómodos en Sion sin preocuparse por la ruina del pueblo."
+      ],
+      "hechos": ["Las vacas de Basán", "Prepárate para encontrarte con tu Dios", "Buscadme, y viviréis", "Corra el juicio como las aguas"]
+    },
+    {
+      "titulo": "Visiones y esperanza",
+      "capitulos": "7 al 9",
+      "parrafos": [
+        "Amós ve cinco visiones: langostas, fuego, una plomada, un canastillo de fruta madura y al Señor junto al altar. Por dos veces intercede y Dios detiene el castigo, pero la plomada muestra que el pueblo está torcido.",
+        "Amasías, sacerdote de Bet-el, lo acusa de conspirar y lo echa. Amós responde que él no era profeta sino pastor, y que Dios lo envió.",
+        "Anuncia un hambre de oír la palabra de Jehová. Pero el libro termina con esperanza: Dios levantará el tabernáculo caído de David y restaurará a su pueblo."
+      ],
+      "hechos": ["La plomada", "Amasías echa a Amós", "Hambre de la palabra", "El tabernáculo de David restaurado"]
+    }
+  ],
+  "cierre": "Amós muestra que la fe verdadera incluye la justicia. Le sigue Abdías, el libro más corto del Antiguo Testamento.",
+  "temas": [
+    { "nombre": "Justicia social", "descripcion": "Dios defiende a los pobres y condena a los opresores.", "donde": "Caps. 2, 4, 5, 8" },
+    { "nombre": "Religión vacía", "descripcion": "Las fiestas y cantos no sirven sin justicia.", "donde": "Cap. 5" },
+    { "nombre": "Mayor privilegio, mayor responsabilidad", "descripcion": "Israel conocía a Dios y debía rendir más cuentas.", "donde": "Cap. 3" },
+    { "nombre": "Dios usa a personas sencillas", "descripcion": "Un pastor es enviado a hablar a los poderosos.", "donde": "Caps. 1, 7" },
+    { "nombre": "Restauración", "descripcion": "Después del juicio, Dios promete levantar a su pueblo.", "donde": "Cap. 9" }
+  ],
+  "personajes": [
+    { "nombre": "Amós", "tipo": "principal", "quien": "Pastor de Tecoa", "hizo": "Denunció la injusticia en Israel y anunció su juicio y restauración.", "tambien": ["Hechos"] },
+    { "nombre": "Amasías", "tipo": "secundario", "quien": "Sacerdote de Bet-el", "hizo": "Acusó a Amós y le ordenó irse de Israel." },
+    { "nombre": "Jeroboam II", "tipo": "secundario", "quien": "Rey de Israel", "hizo": "Reinaba en el tiempo próspero en que profetizó Amós." }
+  ]
+}

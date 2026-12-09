@@ -1,0 +1,92 @@
+{
+  "id": "lucas",
+  "nombre": "Lucas",
+  "autor": "Lucas, médico y compañero de Pablo",
+  "capitulos": 24,
+  "abarca": "Un relato ordenado de la vida de Jesús, desde los anuncios de su nacimiento hasta su ascensión",
+  "versiculo": { "texto": "Porque el Hijo del Hombre vino a buscar y a salvar lo que se había perdido.", "cita": "Lucas 19:10" },
+  "introduccion": [
+    "Lucas era médico y no fue testigo directo de Jesús. Investigó todo con cuidado y lo escribió en orden para un hombre llamado Teófilo. También escribió el libro de Hechos.",
+    "Su evangelio muestra el amor de Jesús por los marginados: pobres, mujeres, enfermos, samaritanos y pecadores.",
+    "Tiene historias que no aparecen en los otros evangelios, como el nacimiento en el pesebre, el buen samaritano, el hijo pródigo y Zaqueo."
+  ],
+  "partes": [
+    {
+      "titulo": "Los nacimientos de Juan y Jesús",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "El ángel Gabriel anuncia al sacerdote Zacarías que su esposa Elisabet, anciana y estéril, tendrá un hijo: Juan. Zacarías duda y queda mudo hasta el nacimiento.",
+        "Gabriel visita a María en Nazaret y le anuncia que concebirá por el Espíritu Santo al Hijo del Altísimo. Ella responde: \"He aquí la sierva del Señor\". María visita a Elisabet y canta el Magníficat.",
+        "Por un censo, José y María viajan a Belén. Jesús nace y es acostado en un pesebre porque no había lugar en el mesón. Unos ángeles anuncian a los pastores: \"os ha nacido hoy… un Salvador\".",
+        "En el templo, el anciano Simeón y la profetisa Ana reconocen al niño. A los doce años, Jesús se queda en el templo conversando con los maestros: \"en los negocios de mi Padre me es necesario estar\"."
+      ],
+      "hechos": ["Anuncio a Zacarías", "Anuncio a María", "El Magníficat", "Nacimiento en el pesebre", "Los pastores y los ángeles", "Jesús a los doce años"]
+    },
+    {
+      "titulo": "La preparación",
+      "capitulos": "3 al 4",
+      "parrafos": [
+        "Juan el Bautista predica el arrepentimiento y bautiza a Jesús. Lucas da la genealogía de Jesús hasta Adán, mostrando que vino para toda la humanidad.",
+        "Jesús es tentado en el desierto. En la sinagoga de Nazaret lee Isaías: \"El Espíritu del Señor está sobre mí… para dar buenas nuevas a los pobres\", y dice que hoy se ha cumplido. La gente se enoja e intenta despeñarlo."
+      ],
+      "hechos": ["Juan el Bautista", "Genealogía hasta Adán", "Las tentaciones", "Jesús en Nazaret"]
+    },
+    {
+      "titulo": "El ministerio en Galilea",
+      "capitulos": "5 al 9",
+      "parrafos": [
+        "Después de una pesca milagrosa, Pedro cae a los pies de Jesús y deja todo para seguirlo. Jesús sana a un leproso y a un paralítico, llama a Leví y elige a los doce.",
+        "Enseña: amad a vuestros enemigos y sed misericordiosos. Sana al siervo de un centurión y resucita al hijo único de una viuda en Naín.",
+        "Una mujer pecadora llora a sus pies, los seca con su cabello y los unge. Jesús le dice: \"Tus pecados te son perdonados\". Varias mujeres lo acompañan y sostienen con sus bienes.",
+        "Calma la tempestad, libera a un endemoniado, sana a una mujer y resucita a la hija de Jairo. Alimenta a cinco mil, Pedro confiesa que Jesús es el Cristo y ocurre la transfiguración."
+      ],
+      "hechos": ["La pesca milagrosa", "El hijo de la viuda de Naín", "La mujer que ungió sus pies", "Alimenta a cinco mil", "La transfiguración"]
+    },
+    {
+      "titulo": "El camino a Jerusalén",
+      "capitulos": "9:51 al 19:27",
+      "parrafos": [
+        "Jesús afirma su rostro para ir a Jerusalén. Envía a setenta discípulos. Cuenta la parábola del buen samaritano para enseñar quién es nuestro prójimo. En casa de Marta y María, dice que María escogió la buena parte al escucharlo.",
+        "Enseña el Padre Nuestro y cuenta la parábola del rico insensato que acumuló sin ser rico para con Dios.",
+        "En el capítulo 15 cuenta tres parábolas de lo perdido: la oveja, la moneda y el hijo pródigo, que vuelve a casa y es recibido con abrazos por su padre. También cuenta la del rico y Lázaro.",
+        "Sana a diez leprosos, pero solo uno, un samaritano, vuelve a dar gracias. Contrasta la oración del fariseo orgulloso con la del publicano humilde. En Jericó, Zaqueo, jefe de los cobradores de impuestos, sube a un árbol para verlo, recibe a Jesús en su casa y devuelve lo que robó."
+      ],
+      "hechos": ["El buen samaritano", "Marta y María", "El hijo pródigo", "El rico y Lázaro", "Los diez leprosos", "Zaqueo"]
+    },
+    {
+      "titulo": "La cruz, la resurrección y la ascensión",
+      "capitulos": "19:28 al 24",
+      "parrafos": [
+        "Jesús entra en Jerusalén y llora por la ciudad. Purifica el templo y enseña allí cada día. En la última cena instituye la Santa Cena y enseña que el mayor es el que sirve.",
+        "En el monte de los Olivos ora con tanta angustia que su sudor es como grandes gotas de sangre. Es arrestado, Pedro lo niega, y es llevado ante Pilato y ante Herodes Antipas.",
+        "En la cruz perdona: \"Padre, perdónalos, porque no saben lo que hacen\". A uno de los malhechores arrepentido le promete: \"hoy estarás conmigo en el paraíso\". Muere diciendo: \"Padre, en tus manos encomiendo mi espíritu\".",
+        "Al tercer día resucita. Camina con dos discípulos hacia Emaús y lo reconocen al partir el pan. Se aparece a los once, les abre el entendimiento y, en Betania, asciende al cielo mientras los bendice."
+      ],
+      "hechos": ["Jesús llora por Jerusalén", "Sudor como gotas de sangre", "Padre, perdónalos", "El ladrón arrepentido", "El camino a Emaús", "La ascensión"]
+    }
+  ],
+  "cierre": "Lucas termina con los discípulos alabando a Dios en el templo. Su segundo libro, Hechos, continúa la historia con la iglesia.",
+  "temas": [
+    { "nombre": "Salvación para los perdidos", "descripcion": "Jesús busca a los que otros desprecian.", "donde": "Caps. 15, 19" },
+    { "nombre": "Los pobres y marginados", "descripcion": "Jesús trae buenas noticias a los pobres, enfermos y excluidos.", "donde": "Caps. 4, 6, 14" },
+    { "nombre": "Las mujeres", "descripcion": "Lucas destaca el lugar de las mujeres en la historia de Jesús.", "donde": "Caps. 1–2, 7–8, 10" },
+    { "nombre": "La oración", "descripcion": "Jesús ora en los momentos importantes y enseña a orar.", "donde": "Caps. 3, 6, 11, 18, 22" },
+    { "nombre": "El Espíritu Santo", "descripcion": "El Espíritu guía el nacimiento y el ministerio de Jesús.", "donde": "Caps. 1, 3, 4" },
+    { "nombre": "El gozo", "descripcion": "Hay alegría en el cielo por cada pecador que se arrepiente.", "donde": "Caps. 2, 15" }
+  ],
+  "personajes": [
+    { "nombre": "Jesús", "tipo": "principal", "quien": "El Salvador, Hijo del Hombre", "hizo": "Buscó a los perdidos, murió perdonando, resucitó y ascendió al cielo.", "tambien": ["Mateo", "Marcos", "Juan", "Hechos"] },
+    { "nombre": "María", "tipo": "principal", "quien": "Madre de Jesús", "hizo": "Aceptó el plan de Dios, cantó el Magníficat y dio a luz a Jesús en Belén.", "tambien": ["Mateo", "Juan", "Hechos"] },
+    { "nombre": "Zacarías y Elisabet", "tipo": "principal", "quien": "Padres de Juan el Bautista", "hizo": "Recibieron en su vejez el hijo prometido.", "tambien": [] },
+    { "nombre": "Juan el Bautista", "tipo": "principal", "quien": "Profeta, primo de Jesús", "hizo": "Preparó el camino del Señor.", "tambien": ["Mateo", "Marcos", "Juan"] },
+    { "nombre": "Pedro", "tipo": "principal", "quien": "Apóstol", "hizo": "Dejó todo tras la pesca milagrosa y luego negó a Jesús.", "tambien": ["Mateo", "Juan", "Hechos"] },
+    { "nombre": "Zaqueo", "tipo": "secundario", "quien": "Jefe de cobradores de impuestos", "hizo": "Recibió a Jesús en su casa y devolvió lo robado." },
+    { "nombre": "Simeón y Ana", "tipo": "secundario", "quien": "Ancianos fieles del templo", "hizo": "Reconocieron al niño Jesús como el Salvador." },
+    { "nombre": "Marta y María", "tipo": "secundario", "quien": "Hermanas de Betania", "hizo": "Recibieron a Jesús. María escuchó sus enseñanzas." },
+    { "nombre": "Gabriel", "tipo": "secundario", "quien": "Ángel", "hizo": "Anunció los nacimientos de Juan y de Jesús." },
+    { "nombre": "El ladrón arrepentido", "tipo": "secundario", "quien": "Malhechor crucificado junto a Jesús", "hizo": "Pidió a Jesús que se acordara de él y recibió la promesa del paraíso." },
+    { "nombre": "Herodes Antipas", "tipo": "secundario", "quien": "Gobernador de Galilea", "hizo": "Se burló de Jesús durante su juicio." },
+    { "nombre": "Cleofas", "tipo": "secundario", "quien": "Discípulo", "hizo": "Caminó con Jesús resucitado hacia Emaús." },
+    { "nombre": "Teófilo", "tipo": "secundario", "quien": "Destinatario del libro", "hizo": "Lucas le escribió para que conociera la verdad." }
+  ]
+}

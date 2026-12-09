@@ -1,0 +1,70 @@
+{
+  "id": "1-pedro",
+  "nombre": "1 Pedro",
+  "autor": "Pedro, apóstol",
+  "capitulos": 5,
+  "abarca": "Una carta de esperanza para cristianos que sufren por su fe",
+  "versiculo": { "texto": "echando toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros.", "cita": "1 Pedro 5:7" },
+  "introduccion": [
+    "Pedro escribió a creyentes dispersos en varias regiones de Asia Menor, que sufrían rechazo y persecución por ser cristianos.",
+    "Les recuerda que son extranjeros en este mundo y que tienen una esperanza viva por la resurrección de Jesús.",
+    "Les enseña a sufrir con buena conducta, siguiendo el ejemplo de Cristo."
+  ],
+  "partes": [
+    {
+      "titulo": "Una esperanza viva",
+      "capitulos": "1 al 2:10",
+      "parrafos": [
+        "Dios nos hizo renacer para una esperanza viva por la resurrección de Jesús, para una herencia que no se corrompe. Las pruebas son como el fuego que prueba el oro, y hacen la fe más preciosa.",
+        "Pedro pide ser santos en toda la manera de vivir, porque fueron rescatados no con oro ni plata, sino con la sangre preciosa de Cristo.",
+        "Los creyentes son piedras vivas edificadas sobre Cristo, la piedra angular. Son linaje escogido, real sacerdocio y nación santa."
+      ],
+      "hechos": ["Una esperanza viva", "La fe probada como el oro", "Rescatados con sangre preciosa", "Piedras vivas", "Real sacerdocio"]
+    },
+    {
+      "titulo": "Buena conducta",
+      "capitulos": "2:11 al 3:12",
+      "parrafos": [
+        "Como extranjeros en el mundo, deben mantener una buena conducta para que otros glorifiquen a Dios.",
+        "Pide respetar a las autoridades y a los amos, aun cuando sean injustos, siguiendo el ejemplo de Cristo, que padeció sin responder con amenazas y llevó nuestros pecados en la cruz.",
+        "Da consejos a las esposas y a los maridos, y pide a todos tener compasión, humildad y no devolver mal por mal."
+      ],
+      "hechos": ["Extranjeros en el mundo", "El ejemplo de Cristo", "Esposas y maridos", "No devolver mal por mal"]
+    },
+    {
+      "titulo": "Sufrir por hacer el bien",
+      "capitulos": "3:13 al 4",
+      "parrafos": [
+        "Si sufren por hacer el bien, son bienaventurados. Deben estar siempre preparados para dar razón de la esperanza que hay en ellos, con mansedumbre.",
+        "Cristo padeció una sola vez por los pecados, el justo por los injustos, para llevarnos a Dios.",
+        "No deben sorprenderse por el fuego de la prueba, sino gozarse de participar de los sufrimientos de Cristo. Pide amarse intensamente, porque el amor cubre multitud de pecados, y usar los dones para servirse unos a otros."
+      ],
+      "hechos": ["Dar razón de la esperanza", "El justo por los injustos", "El fuego de la prueba", "El amor cubre multitud de pecados"]
+    },
+    {
+      "titulo": "Pastores humildes",
+      "capitulos": "5",
+      "parrafos": [
+        "Pedro pide a los ancianos apacentar la grey de Dios con buena voluntad y como ejemplo, no por ganancia. Cuando aparezca el Príncipe de los pastores recibirán una corona de gloria.",
+        "Todos deben revestirse de humildad, porque Dios resiste a los soberbios y da gracia a los humildes. Pueden echar toda su ansiedad sobre Dios, porque Él cuida de ellos.",
+        "Advierte que el diablo anda como león rugiente buscando a quién devorar, y pide resistirlo firmes en la fe."
+      ],
+      "hechos": ["Apacentad la grey", "Dios da gracia a los humildes", "Echad vuestra ansiedad sobre Él", "El diablo como león rugiente"]
+    }
+  ],
+  "cierre": "1 Pedro da esperanza en el sufrimiento. En 2 Pedro, el apóstol advierte contra los falsos maestros.",
+  "temas": [
+    { "nombre": "Esperanza viva", "descripcion": "La resurrección de Jesús garantiza nuestra herencia.", "donde": "Cap. 1" },
+    { "nombre": "Sufrimiento", "descripcion": "Sufrir por hacer el bien tiene sentido y recompensa.", "donde": "Caps. 2–4" },
+    { "nombre": "Identidad del creyente", "descripcion": "Somos pueblo escogido y real sacerdocio.", "donde": "Cap. 2" },
+    { "nombre": "El ejemplo de Cristo", "descripcion": "Jesús sufrió sin pecar y nos dejó ejemplo.", "donde": "Caps. 2–3" },
+    { "nombre": "Humildad", "descripcion": "Dios exalta al humilde y cuida de él.", "donde": "Cap. 5" }
+  ],
+  "personajes": [
+    { "nombre": "Pedro", "tipo": "principal", "quien": "Apóstol de Jesús", "hizo": "Animó a los creyentes perseguidos con la esperanza de la resurrección.", "tambien": ["Mateo", "Juan", "Hechos", "2 Pedro"] },
+    { "nombre": "Silvano", "tipo": "secundario", "quien": "Hermano fiel", "hizo": "Ayudó a Pedro a escribir la carta." },
+    { "nombre": "Marcos", "tipo": "secundario", "quien": "\"Mi hijo\", según Pedro", "hizo": "Envió saludos junto a Pedro." },
+    { "nombre": "Sara", "tipo": "secundario", "quien": "Esposa de Abraham", "hizo": "Es puesta como ejemplo para las esposas." },
+    { "nombre": "Noé", "tipo": "secundario", "quien": "Constructor del arca", "hizo": "Su salvación en el arca se compara con el bautismo." }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "2-samuel",
+  "nombre": "2 Samuel",
+  "autor": "Desconocido (tradición: Natán y Gad)",
+  "capitulos": 24,
+  "abarca": "Los 40 años del reinado de David",
+  "versiculo": { "texto": "Y será afirmada tu casa y tu reino para siempre delante de tu rostro, y tu trono será estable eternamente.", "cita": "2 Samuel 7:16" },
+  "introduccion": [
+    "2 Samuel cuenta el reinado de David, el rey más importante de Israel. Comienza con sus triunfos: une a las tribus, conquista Jerusalén y recibe una promesa eterna de Dios.",
+    "En la mitad del libro todo cambia por su pecado con Betsabé. Aunque David se arrepiente y es perdonado, las consecuencias golpean a su familia y a su reino.",
+    "Muestra a un rey real, con grandes virtudes y grandes caídas, y a un Dios que mantiene su promesa."
+  ],
+  "partes": [
+    {
+      "titulo": "David, rey de Judá",
+      "capitulos": "1 al 4",
+      "parrafos": [
+        "David llora la muerte de Saúl y de Jonatán con un lamento. Luego es ungido rey de la tribu de Judá en Hebrón.",
+        "Abner, general de Saúl, pone a Is-boset, hijo de Saúl, como rey del resto de Israel. Hay una larga guerra entre ambos bandos. Abner se pasa al lado de David, pero Joab, general de David, lo mata por venganza.",
+        "Is-boset es asesinado por dos de sus capitanes. David castiga a los asesinos, porque no quería llegar al trono por medio de la violencia."
+      ],
+      "hechos": ["Lamento por Saúl y Jonatán", "David rey en Hebrón", "Muerte de Abner", "Muerte de Is-boset"]
+    },
+    {
+      "titulo": "David, rey de todo Israel",
+      "capitulos": "5 al 10",
+      "parrafos": [
+        "Todas las tribus ungen a David como rey. Conquista Jerusalén, la fortaleza de Sion, y la hace su capital: la ciudad de David.",
+        "Lleva el arca a Jerusalén. En el camino, Uza la toca y muere. Después, David danza con todas sus fuerzas delante del arca, y su esposa Mical lo desprecia.",
+        "David quiere construir un templo para Dios. Por medio del profeta Natán, Dios le responde que Él le construirá una \"casa\" a David: un linaje y un reino que durarán para siempre. Esta promesa apunta al Mesías.",
+        "David vence a filisteos, moabitas, sirios y amonitas. Por amor a Jonatán, trata con bondad a su hijo lisiado Mefi-boset y lo sienta a su mesa."
+      ],
+      "hechos": ["Conquista de Jerusalén", "El arca llega a Jerusalén", "La promesa a David", "Bondad con Mefi-boset"]
+    },
+    {
+      "titulo": "El pecado de David",
+      "capitulos": "11 al 12",
+      "parrafos": [
+        "Mientras su ejército está en guerra, David ve a Betsabé bañándose y la toma, aunque es esposa de Urías, uno de sus soldados. Ella queda embarazada.",
+        "Para ocultarlo, David hace que Urías sea puesto al frente de la batalla, donde muere. Luego se casa con Betsabé.",
+        "Dios envía al profeta Natán, que le cuenta la historia de un rico que le roba la única oveja a un pobre. David se enoja y Natán le dice: \"Tú eres aquel hombre\". David confiesa su pecado y Dios lo perdona, pero el niño muere y la espada no se apartará de su casa. Después nace Salomón."
+      ],
+      "hechos": ["David y Betsabé", "Muerte de Urías", "Tú eres aquel hombre", "Nace Salomón"]
+    },
+    {
+      "titulo": "Problemas en la familia",
+      "capitulos": "13 al 20",
+      "parrafos": [
+        "Amnón, hijo de David, abusa de su media hermana Tamar. Absalón, hermano de Tamar, espera dos años y mata a Amnón. Luego huye por tres años.",
+        "Al volver, Absalón se gana el corazón del pueblo y se rebela contra su padre. David huye de Jerusalén llorando. Absalón toma la ciudad.",
+        "En la batalla, el cabello de Absalón se enreda en una encina mientras huye, y Joab lo mata contra la orden de David. David llora desconsolado: \"¡Hijo mío Absalón!\".",
+        "David vuelve a Jerusalén, pero estalla otra rebelión dirigida por Seba, que termina con su muerte."
+      ],
+      "hechos": ["Amnón y Tamar", "Rebelión de Absalón", "David huye", "Muerte de Absalón"]
+    },
+    {
+      "titulo": "Últimas palabras de David",
+      "capitulos": "21 al 24",
+      "parrafos": [
+        "El libro cierra con varios relatos: una hambruna, las hazañas de los valientes de David y un cántico de alabanza donde David llama a Dios su roca y libertador.",
+        "Al final, David hace un censo del pueblo por orgullo. Dios envía una peste, y David pide que el castigo caiga sobre él. Compra la era de Arauna y ofrece allí un sacrificio, y la plaga se detiene. En ese lugar se construirá después el templo."
+      ],
+      "hechos": ["El cántico de David", "Los valientes de David", "El censo y la peste", "La era de Arauna"]
+    }
+  ],
+  "cierre": "2 Samuel termina con David anciano y su sucesión aún pendiente. 1 Reyes cuenta cómo Salomón llega al trono.",
+  "temas": [
+    { "nombre": "El pacto con David", "descripcion": "Dios promete un reino eterno a la descendencia de David, cumplido en Jesús.", "donde": "Cap. 7" },
+    { "nombre": "Pecado y consecuencias", "descripcion": "El perdón es real, pero el pecado deja heridas en la familia.", "donde": "Caps. 11–18" },
+    { "nombre": "Arrepentimiento", "descripcion": "David reconoce su pecado sin excusas. El Salmo 51 nace de este momento.", "donde": "Cap. 12" },
+    { "nombre": "Adoración con alegría", "descripcion": "David danza ante Dios sin importarle el qué dirán.", "donde": "Cap. 6" },
+    { "nombre": "Bondad y lealtad", "descripcion": "David cumple su promesa a Jonatán cuidando a Mefi-boset.", "donde": "Cap. 9" }
+  ],
+  "personajes": [
+    { "nombre": "David", "tipo": "principal", "quien": "Rey de Israel", "hizo": "Unió a las tribus, conquistó Jerusalén, recibió la promesa de un reino eterno y pecó con Betsabé.", "tambien": ["1 Samuel", "1 Crónicas", "Salmos", "Mateo"] },
+    { "nombre": "Betsabé", "tipo": "principal", "quien": "Esposa de Urías y luego de David", "hizo": "Fue tomada por David y luego fue madre de Salomón.", "tambien": ["1 Reyes", "Mateo"] },
+    { "nombre": "Natán", "tipo": "principal", "quien": "Profeta", "hizo": "Anunció a David la promesa de Dios y lo confrontó por su pecado.", "tambien": ["1 Reyes", "1 Crónicas"] },
+    { "nombre": "Absalón", "tipo": "principal", "quien": "Hijo de David", "hizo": "Mató a Amnón, se rebeló contra su padre y murió colgado de una encina.", "tambien": [] },
+    { "nombre": "Joab", "tipo": "principal", "quien": "General del ejército de David", "hizo": "Ganó muchas batallas, pero mató a Abner y a Absalón por su cuenta.", "tambien": ["1 Reyes"] },
+    { "nombre": "Urías heteo", "tipo": "secundario", "quien": "Soldado fiel de David", "hizo": "Fue enviado a morir en batalla para ocultar el pecado del rey." },
+    { "nombre": "Mefi-boset", "tipo": "secundario", "quien": "Hijo lisiado de Jonatán", "hizo": "Fue recibido por David a comer en su mesa." },
+    { "nombre": "Abner", "tipo": "secundario", "quien": "General de Saúl", "hizo": "Apoyó a Is-boset, luego se unió a David y fue asesinado por Joab." },
+    { "nombre": "Mical", "tipo": "secundario", "quien": "Hija de Saúl, esposa de David", "hizo": "Despreció a David por danzar delante del arca." },
+    { "nombre": "Amnón", "tipo": "secundario", "quien": "Hijo mayor de David", "hizo": "Abusó de Tamar y fue asesinado por Absalón." },
+    { "nombre": "Tamar", "tipo": "secundario", "quien": "Hija de David", "hizo": "Fue víctima de su medio hermano Amnón." },
+    { "nombre": "Uza", "tipo": "secundario", "quien": "Israelita", "hizo": "Tocó el arca para sostenerla y murió." },
+    { "nombre": "Is-boset", "tipo": "secundario", "quien": "Hijo de Saúl", "hizo": "Reinó sobre parte de Israel hasta ser asesinado." },
+    { "nombre": "Arauna", "tipo": "secundario", "quien": "Jebuseo dueño de una era", "hizo": "Vendió a David el terreno donde luego se construyó el templo." }
+  ]
+}

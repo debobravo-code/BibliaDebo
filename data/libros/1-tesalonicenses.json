@@ -1,0 +1,66 @@
+{
+  "id": "1-tesalonicenses",
+  "nombre": "1 Tesalonicenses",
+  "autor": "Pablo (con Silvano y Timoteo)",
+  "capitulos": 5,
+  "abarca": "Una carta de ánimo a una iglesia joven y perseguida que espera la venida de Cristo",
+  "versiculo": { "texto": "Estad siempre gozosos. Orad sin cesar. Dad gracias en todo, porque esta es la voluntad de Dios para con vosotros en Cristo Jesús.", "cita": "1 Tesalonicenses 5:16-18" },
+  "introduccion": [
+    "Es probablemente una de las primeras cartas de Pablo. Él había fundado la iglesia de Tesalónica, pero tuvo que salir rápido por la persecución.",
+    "Preocupado, envió a Timoteo a ver cómo estaban. Al recibir buenas noticias de su fe, escribe para animarlos y responder sus dudas.",
+    "Una de sus preguntas era qué pasaría con los creyentes que morían antes de la venida de Cristo."
+  ],
+  "partes": [
+    {
+      "titulo": "Una iglesia ejemplar",
+      "capitulos": "1 al 3",
+      "parrafos": [
+        "Pablo agradece su fe que obra, su amor que trabaja y su esperanza que persevera. Se convirtieron de los ídolos a Dios y su fe se conoce en toda la región.",
+        "Recuerda cómo trabajó entre ellos con cariño, como una madre que cuida a sus hijos y como un padre que anima. Recibieron el mensaje como palabra de Dios, aunque sufrieron persecución.",
+        "Timoteo le trae buenas noticias de su fe y su amor, y Pablo se llena de consuelo."
+      ],
+      "hechos": ["Fe, amor y esperanza", "Se convirtieron de los ídolos", "Como una madre y un padre", "Las buenas noticias de Timoteo"]
+    },
+    {
+      "titulo": "Una vida que agrada a Dios",
+      "capitulos": "4:1 al 4:12",
+      "parrafos": [
+        "La voluntad de Dios es su santificación: que se aparten de la inmoralidad sexual y cada uno sepa controlar su cuerpo en santidad.",
+        "Les anima a amarse cada vez más, a vivir tranquilos, ocuparse de sus asuntos y trabajar con sus manos."
+      ],
+      "hechos": ["La voluntad de Dios es vuestra santificación", "Vivir tranquilos y trabajar"]
+    },
+    {
+      "titulo": "La venida del Señor",
+      "capitulos": "4:13 al 5:11",
+      "parrafos": [
+        "Pablo no quiere que se entristezcan por los que han muerto como los que no tienen esperanza. Cuando el Señor descienda del cielo con voz de mando y trompeta de Dios, los muertos en Cristo resucitarán primero.",
+        "Luego los que estén vivos serán arrebatados juntamente con ellos para recibir al Señor en el aire, y estarán siempre con Él. Por eso deben alentarse unos a otros con estas palabras.",
+        "El día del Señor vendrá como ladrón en la noche. Por eso hay que velar y vivir como hijos de luz."
+      ],
+      "hechos": ["No os entristezcáis como los que no tienen esperanza", "Los muertos en Cristo resucitarán primero", "Arrebatados para recibir al Señor", "Como ladrón en la noche"]
+    },
+    {
+      "titulo": "Consejos finales",
+      "capitulos": "5:12 al 5:28",
+      "parrafos": [
+        "Pide respetar a los que los guían, vivir en paz, animar a los de poco ánimo y sostener a los débiles.",
+        "Les da una serie de consejos breves: estad siempre gozosos, orad sin cesar, dad gracias en todo, no apaguéis el Espíritu y absteneos de toda especie de mal."
+      ],
+      "hechos": ["Estad siempre gozosos", "Orad sin cesar", "Dad gracias en todo"]
+    }
+  ],
+  "cierre": "1 Tesalonicenses da esperanza ante la muerte. En 2 Tesalonicenses, Pablo aclara dudas sobre el día del Señor.",
+  "temas": [
+    { "nombre": "La segunda venida", "descripcion": "Cristo volverá y los creyentes estarán siempre con Él.", "donde": "Caps. 4–5" },
+    { "nombre": "Esperanza ante la muerte", "descripcion": "Los creyentes que mueren resucitarán.", "donde": "Cap. 4" },
+    { "nombre": "Santidad", "descripcion": "Vivir para agradar a Dios en el cuerpo y en el trabajo.", "donde": "Cap. 4" },
+    { "nombre": "Cuidado pastoral", "descripcion": "Pablo ama a la iglesia como una madre y un padre.", "donde": "Cap. 2" },
+    { "nombre": "Gozo y gratitud", "descripcion": "Dar gracias en todo es la voluntad de Dios.", "donde": "Cap. 5" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol, fundador de la iglesia", "hizo": "Animó a la iglesia y enseñó sobre la venida del Señor.", "tambien": ["Hechos", "2 Tesalonicenses"] },
+    { "nombre": "Timoteo", "tipo": "principal", "quien": "Colaborador de Pablo", "hizo": "Visitó a la iglesia y trajo buenas noticias.", "tambien": ["Hechos", "1 Timoteo"] },
+    { "nombre": "Silvano (Silas)", "tipo": "secundario", "quien": "Compañero de Pablo", "hizo": "Ayudó a fundar la iglesia en Tesalónica." }
+  ]
+}

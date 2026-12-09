@@ -1,0 +1,70 @@
+{
+  "id": "2-corintios",
+  "nombre": "2 Corintios",
+  "autor": "Pablo",
+  "capitulos": 13,
+  "abarca": "Una carta muy personal de Pablo a la iglesia de Corinto, defendiendo su ministerio",
+  "versiculo": { "texto": "Y me ha dicho: Bástate mi gracia; porque mi poder se perfecciona en la debilidad.", "cita": "2 Corintios 12:9" },
+  "introduccion": [
+    "Es la carta más personal de Pablo. Después de 1 Corintios hubo tensiones: algunos en la iglesia lo criticaban y unos falsos apóstoles ponían en duda su autoridad.",
+    "Pablo abre su corazón, habla de sus sufrimientos y explica qué significa servir a Dios.",
+    "Su gran enseñanza es que el poder de Dios se muestra en la debilidad humana."
+  ],
+  "partes": [
+    {
+      "titulo": "Consuelo en la aflicción",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Pablo alaba al \"Dios de toda consolación\", que nos consuela para que podamos consolar a otros. Cuenta que en Asia sufrió tanto que perdió la esperanza de vivir, pero aprendió a confiar en Dios.",
+        "Explica por qué cambió sus planes de visitarlos y les pide perdonar y consolar al hermano que había causado tristeza en la iglesia."
+      ],
+      "hechos": ["El Dios de toda consolación", "Sufrimiento en Asia", "Perdonar al que se arrepiente"]
+    },
+    {
+      "titulo": "El ministerio del nuevo pacto",
+      "capitulos": "3 al 7",
+      "parrafos": [
+        "Los corintios son una carta de Cristo, escrita no con tinta sino con el Espíritu en los corazones. El nuevo pacto tiene una gloria mayor que el de Moisés.",
+        "Tenemos este tesoro en vasos de barro, para que se vea que el poder es de Dios. Estamos atribulados, pero no angustiados; perseguidos, pero no desamparados. Nuestra leve tribulación produce un eterno peso de gloria.",
+        "\"Si alguno está en Cristo, nueva criatura es\". Dios nos reconcilió consigo y nos dio el ministerio de la reconciliación.",
+        "Pablo les pide no unirse en yugo desigual con los incrédulos y se alegra porque su carta anterior los llevó al arrepentimiento."
+      ],
+      "hechos": ["Cartas escritas en el corazón", "Tesoro en vasos de barro", "Nueva criatura", "El ministerio de la reconciliación"]
+    },
+    {
+      "titulo": "La generosidad",
+      "capitulos": "8 al 9",
+      "parrafos": [
+        "Pablo pone de ejemplo a las iglesias de Macedonia, que siendo pobres dieron con generosidad para los hermanos de Jerusalén.",
+        "Recuerda que Cristo, siendo rico, se hizo pobre por nosotros. Enseña que cada uno dé como propuso en su corazón, no con tristeza, porque Dios ama al dador alegre."
+      ],
+      "hechos": ["La generosidad de Macedonia", "Cristo se hizo pobre", "Dios ama al dador alegre"]
+    },
+    {
+      "titulo": "Pablo defiende su ministerio",
+      "capitulos": "10 al 13",
+      "parrafos": [
+        "Pablo responde a los que lo critican. Las armas de su milicia no son humanas, sino poderosas en Dios. Advierte contra los falsos apóstoles, que se disfrazan como Satanás se disfraza de ángel de luz.",
+        "Aunque no le gusta jactarse, enumera sus sufrimientos: cárceles, azotes, apedreamiento, tres naufragios, peligros, hambre y frío, además de su preocupación por las iglesias.",
+        "Cuenta que fue arrebatado al tercer cielo. Para que no se enalteciera, recibió un aguijón en la carne. Pidió tres veces que se lo quitara, y Dios le respondió: \"Bástate mi gracia\". Por eso Pablo se gloría en su debilidad: \"cuando soy débil, entonces soy fuerte\".",
+        "Termina pidiéndoles examinarse a sí mismos antes de su próxima visita."
+      ],
+      "hechos": ["Los falsos apóstoles", "Los sufrimientos de Pablo", "El tercer cielo", "El aguijón en la carne", "Cuando soy débil, soy fuerte"]
+    }
+  ],
+  "cierre": "2 Corintios muestra el corazón de un siervo de Dios. En Gálatas, Pablo defiende con fuerza el evangelio de la gracia.",
+  "temas": [
+    { "nombre": "Consuelo", "descripcion": "Dios nos consuela para que consolemos a otros.", "donde": "Cap. 1" },
+    { "nombre": "Poder en la debilidad", "descripcion": "La gracia de Dios basta en nuestras limitaciones.", "donde": "Caps. 4, 12" },
+    { "nombre": "Nueva criatura", "descripcion": "En Cristo, todo es hecho nuevo.", "donde": "Cap. 5" },
+    { "nombre": "Reconciliación", "descripcion": "Dios nos reconcilia y nos envía a reconciliar a otros.", "donde": "Cap. 5" },
+    { "nombre": "Dar con alegría", "descripcion": "La generosidad nace de la gracia recibida.", "donde": "Caps. 8–9" },
+    { "nombre": "Ministerio auténtico", "descripcion": "El verdadero siervo sufre por amor a la iglesia.", "donde": "Caps. 10–13" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol", "hizo": "Defendió su ministerio, habló de sus sufrimientos y del aguijón en su carne.", "tambien": ["Hechos", "1 Corintios", "Gálatas"] },
+    { "nombre": "Tito", "tipo": "principal", "quien": "Colaborador de Pablo", "hizo": "Llevó noticias de Corinto y organizó la ofrenda.", "tambien": ["Gálatas", "Tito"] },
+    { "nombre": "Timoteo", "tipo": "secundario", "quien": "Colaborador de Pablo", "hizo": "Escribió la carta junto a Pablo." },
+    { "nombre": "Los falsos apóstoles", "tipo": "secundario", "quien": "Maestros que se oponían a Pablo", "hizo": "Engañaban a la iglesia con otro evangelio." }
+  ]
+}

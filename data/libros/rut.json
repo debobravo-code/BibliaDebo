@@ -1,0 +1,62 @@
+{
+  "id": "rut",
+  "nombre": "Rut",
+  "autor": "Desconocido (tradición: Samuel)",
+  "capitulos": 4,
+  "abarca": "La historia de Rut y Noemí en la época de los jueces",
+  "versiculo": { "texto": "Tu pueblo será mi pueblo, y tu Dios mi Dios.", "cita": "Rut 1:16" },
+  "introduccion": [
+    "Rut es una historia corta de lealtad y amor que ocurre en la época de los jueces. En contraste con el caos de ese tiempo, muestra a personas fieles en la vida diaria.",
+    "Rut es una extranjera, de Moab, que elige al Dios de Israel. Por medio de un pariente redentor, Booz, pasa a ser parte del pueblo de Dios.",
+    "Termina con una sorpresa: Rut es la bisabuela del rey David, y por lo tanto antepasada de Jesús."
+  ],
+  "partes": [
+    {
+      "titulo": "Noemí y Rut",
+      "capitulos": "1",
+      "parrafos": [
+        "Por una hambruna, Elimelec, su esposa Noemí y sus dos hijos dejan Belén y se van a Moab. Allí los hijos se casan con dos moabitas, Orfa y Rut. Con los años mueren Elimelec y sus dos hijos.",
+        "Noemí decide volver a Belén y les pide a sus nueras que se queden con sus familias. Orfa se despide, pero Rut se niega: \"a dondequiera que tú fueres, iré yo… tu pueblo será mi pueblo, y tu Dios mi Dios\".",
+        "Llegan a Belén al comienzo de la cosecha de cebada. Noemí, amargada por sus pérdidas, pide que la llamen Mara, que significa \"amarga\"."
+      ],
+      "hechos": ["Mueren el esposo y los hijos de Noemí", "La lealtad de Rut", "Regreso a Belén"]
+    },
+    {
+      "titulo": "En los campos de Booz",
+      "capitulos": "2 al 3",
+      "parrafos": [
+        "Para conseguir comida, Rut va a recoger las espigas que dejan los segadores. Sin saberlo, llega al campo de Booz, un hombre rico y pariente de Elimelec. Booz ha oído de su lealtad, la protege y manda dejarle espigas a propósito.",
+        "Noemí ve la mano de Dios y le explica que Booz es un pariente redentor: alguien que podía rescatar la tierra de la familia y casarse con la viuda para darle descendencia.",
+        "Siguiendo el consejo de Noemí, Rut va de noche a la era y se acuesta a los pies de Booz, pidiéndole que la cubra con su manto. Booz acepta redimirla, pero hay otro pariente más cercano que tiene el primer derecho."
+      ],
+      "hechos": ["Rut recoge espigas", "La bondad de Booz", "Rut a los pies de Booz"]
+    },
+    {
+      "titulo": "El redentor y la nueva familia",
+      "capitulos": "4",
+      "parrafos": [
+        "En la puerta de la ciudad, ante los ancianos, Booz ofrece al pariente más cercano comprar la tierra. Este acepta, pero al saber que debe casarse con Rut, renuncia y le entrega su sandalia como señal.",
+        "Booz se casa con Rut y nace un hijo, Obed. Las mujeres de Belén alaban a Dios porque Noemí tiene de nuevo familia y esperanza.",
+        "El libro termina con una genealogía: Obed fue padre de Isaí, e Isaí fue padre del rey David."
+      ],
+      "hechos": ["Booz redime a Rut", "Boda de Booz y Rut", "Nacimiento de Obed", "Antepasados de David"]
+    }
+  ],
+  "cierre": "Rut termina mostrando cómo Dios, en lo cotidiano, preparaba la llegada del rey David. 1 Samuel cuenta cómo Israel pasa de los jueces a los reyes.",
+  "temas": [
+    { "nombre": "Lealtad y amor", "descripcion": "Rut se queda con Noemí cuando nada la obligaba.", "donde": "Cap. 1" },
+    { "nombre": "El pariente redentor", "descripcion": "Booz rescata a Rut y su familia. Anuncia a Cristo como nuestro Redentor.", "donde": "Caps. 3–4" },
+    { "nombre": "Dios en lo cotidiano", "descripcion": "Sin milagros visibles, Dios guía cada detalle de la historia.", "donde": "Todo el libro" },
+    { "nombre": "Los extranjeros en el plan de Dios", "descripcion": "Una moabita entra al linaje del Mesías.", "donde": "Cap. 4" },
+    { "nombre": "De la amargura a la esperanza", "descripcion": "Noemí pasa de vaciarse a ver su vida llena otra vez.", "donde": "Caps. 1, 4" }
+  ],
+  "personajes": [
+    { "nombre": "Rut", "tipo": "principal", "quien": "Moabita, nuera de Noemí", "hizo": "Dejó su tierra por amor a Noemí y a Dios, se casó con Booz y fue bisabuela de David.", "tambien": ["Mateo"] },
+    { "nombre": "Noemí", "tipo": "principal", "quien": "Viuda israelita de Belén", "hizo": "Perdió a su esposo e hijos, volvió a Belén y guió a Rut hacia Booz.", "tambien": [] },
+    { "nombre": "Booz", "tipo": "principal", "quien": "Hombre rico de Belén, pariente de Elimelec", "hizo": "Protegió a Rut, la redimió y se casó con ella.", "tambien": ["Mateo", "Lucas"] },
+    { "nombre": "Orfa", "tipo": "secundario", "quien": "Moabita, la otra nuera de Noemí", "hizo": "Se despidió de Noemí y volvió a su pueblo." },
+    { "nombre": "Elimelec", "tipo": "secundario", "quien": "Esposo de Noemí", "hizo": "Llevó a su familia a Moab, donde murió." },
+    { "nombre": "Obed", "tipo": "secundario", "quien": "Hijo de Booz y Rut", "hizo": "Fue abuelo del rey David." },
+    { "nombre": "El pariente cercano", "tipo": "secundario", "quien": "Familiar de Elimelec", "hizo": "Renunció a redimir a Rut y entregó su sandalia." }
+  ]
+}

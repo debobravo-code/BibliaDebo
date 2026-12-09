@@ -1,0 +1,47 @@
+{
+  "id": "hageo",
+  "nombre": "Hageo",
+  "autor": "Hageo",
+  "capitulos": 2,
+  "abarca": "Cuatro mensajes en el año 520 a.C. para animar a reconstruir el templo",
+  "versiculo": { "texto": "La gloria postrera de esta casa será mayor que la primera, ha dicho Jehová de los ejércitos; y daré paz en este lugar.", "cita": "Hageo 2:9" },
+  "introduccion": [
+    "Hageo habló a los judíos que habían vuelto del exilio. Habían comenzado a reconstruir el templo, pero llevaban unos dieciséis años con la obra detenida.",
+    "El pueblo se ocupaba de sus propias casas mientras la casa de Dios seguía en ruinas. Hageo los llama a poner a Dios en primer lugar.",
+    "En solo cuatro mensajes, el pueblo responde y retoma la obra."
+  ],
+  "partes": [
+    {
+      "titulo": "Meditad sobre vuestros caminos",
+      "capitulos": "1",
+      "parrafos": [
+        "El pueblo dice que no es el tiempo de construir la casa de Jehová. Dios pregunta: ¿es tiempo para que ustedes vivan en casas bien terminadas mientras mi casa está desierta?",
+        "Les pide meditar sobre sus caminos: siembran mucho y recogen poco, comen y no se sacian, y el salario se les va como en saco roto.",
+        "El gobernador Zorobabel, el sumo sacerdote Josué y todo el pueblo obedecen y vuelven a trabajar. Dios les dice: \"Yo estoy con vosotros\"."
+      ],
+      "hechos": ["Casas terminadas y el templo en ruinas", "Meditad sobre vuestros caminos", "El pueblo obedece", "Yo estoy con vosotros"]
+    },
+    {
+      "titulo": "Ánimo y promesas",
+      "capitulos": "2",
+      "parrafos": [
+        "Algunos ancianos que recordaban el templo de Salomón se desaniman, porque este parece poca cosa. Dios les dice: \"Esforzaos… y trabajad; porque yo estoy con vosotros\". Promete que la gloria de esta casa será mayor que la primera.",
+        "Hageo explica que lo impuro contamina, pero lo santo no se transmite solo por contacto. Desde el día en que retomaron la obra, Dios los bendecirá.",
+        "El último mensaje es para Zorobabel: Dios lo tomará como su anillo de sellar, porque lo ha escogido."
+      ],
+      "hechos": ["Esforzaos y trabajad", "La gloria postrera será mayor", "Desde hoy os bendeciré", "Zorobabel como anillo de sellar"]
+    }
+  ],
+  "cierre": "Hageo logra que el pueblo vuelva a construir. Le sigue Zacarías, su compañero, que los anima con visiones.",
+  "temas": [
+    { "nombre": "Dios primero", "descripcion": "Poner los propios intereses antes que Dios trae insatisfacción.", "donde": "Cap. 1" },
+    { "nombre": "Obediencia", "descripcion": "El pueblo escucha y actúa de inmediato.", "donde": "Cap. 1" },
+    { "nombre": "La presencia de Dios", "descripcion": "Dios promete estar con los que trabajan en su obra.", "donde": "Caps. 1–2" },
+    { "nombre": "Ánimo ante lo pequeño", "descripcion": "Dios valora la obra aunque parezca menor que la del pasado.", "donde": "Cap. 2" }
+  ],
+  "personajes": [
+    { "nombre": "Hageo", "tipo": "principal", "quien": "Profeta después del exilio", "hizo": "Animó al pueblo a reconstruir el templo.", "tambien": ["Esdras"] },
+    { "nombre": "Zorobabel", "tipo": "principal", "quien": "Gobernador de Judá, descendiente de David", "hizo": "Dirigió la reconstrucción y fue elegido por Dios como su anillo de sellar.", "tambien": ["Esdras", "Zacarías", "Mateo"] },
+    { "nombre": "Josué", "tipo": "secundario", "quien": "Sumo sacerdote", "hizo": "Trabajó junto a Zorobabel en el templo." }
+  ]
+}

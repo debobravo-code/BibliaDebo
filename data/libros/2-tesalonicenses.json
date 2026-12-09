@@ -1,0 +1,55 @@
+{
+  "id": "2-tesalonicenses",
+  "nombre": "2 Tesalonicenses",
+  "autor": "Pablo (con Silvano y Timoteo)",
+  "capitulos": 3,
+  "abarca": "Una segunda carta para corregir confusiones sobre el día del Señor",
+  "versiculo": { "texto": "Pero fiel es el Señor, que os afirmará y guardará del mal.", "cita": "2 Tesalonicenses 3:3" },
+  "introduccion": [
+    "Poco después de la primera carta, a la iglesia de Tesalónica le llegó la falsa idea de que el día del Señor ya había llegado. Algunos estaban asustados y otros habían dejado de trabajar.",
+    "Pablo escribe para animarlos en la persecución, aclarar qué debe pasar antes de la venida de Cristo y corregir a los ociosos."
+  ],
+  "partes": [
+    {
+      "titulo": "Ánimo en la persecución",
+      "capitulos": "1",
+      "parrafos": [
+        "Pablo se gloría de la paciencia y la fe de los tesalonicenses en medio de las persecuciones.",
+        "Les asegura que Dios es justo: cuando Jesús se manifieste desde el cielo con sus ángeles, dará descanso a los que sufren y juzgará a los que no conocen a Dios."
+      ],
+      "hechos": ["Fe en la persecución", "Dios hará justicia"]
+    },
+    {
+      "titulo": "El hombre de pecado",
+      "capitulos": "2",
+      "parrafos": [
+        "Pablo les pide no turbarse por quienes dicen que el día del Señor ya llegó. Antes vendrá la apostasía y se manifestará el hombre de pecado, que se opondrá a Dios y se sentará en el templo como si fuera Dios.",
+        "Algo lo detiene ahora, pero cuando aparezca, el Señor lo destruirá con el resplandor de su venida.",
+        "Pablo da gracias porque Dios los escogió para salvación y les pide estar firmes y retener la enseñanza recibida."
+      ],
+      "hechos": ["El día del Señor no ha llegado", "La apostasía", "El hombre de pecado", "Estad firmes"]
+    },
+    {
+      "titulo": "Trabajar y hacer el bien",
+      "capitulos": "3",
+      "parrafos": [
+        "Pablo pide oración para que la palabra corra libre. Confía en que el Señor es fiel y los guardará del mal.",
+        "Corrige a los que andan desordenadamente sin trabajar. Recuerda que él mismo trabajó para no ser carga: \"Si alguno no quiere trabajar, tampoco coma\".",
+        "Les dice: \"no os canséis de hacer bien\"."
+      ],
+      "hechos": ["Fiel es el Señor", "Si alguno no quiere trabajar, tampoco coma", "No os canséis de hacer bien"]
+    }
+  ],
+  "cierre": "2 Tesalonicenses llama a esperar la venida del Señor trabajando con fidelidad. Le sigue 1 Timoteo, la primera carta a un joven pastor.",
+  "temas": [
+    { "nombre": "La justicia de Dios", "descripcion": "Dios dará descanso a los que sufren y juzgará a los malos.", "donde": "Cap. 1" },
+    { "nombre": "Los últimos tiempos", "descripcion": "Antes de la venida habrá apostasía y aparecerá el hombre de pecado.", "donde": "Cap. 2" },
+    { "nombre": "Firmeza", "descripcion": "No dejarse engañar ni asustar por falsas enseñanzas.", "donde": "Cap. 2" },
+    { "nombre": "El valor del trabajo", "descripcion": "Esperar a Cristo no es excusa para la pereza.", "donde": "Cap. 3" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol", "hizo": "Corrigió las confusiones sobre el día del Señor.", "tambien": ["1 Tesalonicenses"] },
+    { "nombre": "El hombre de pecado", "tipo": "principal", "quien": "Figura de los últimos tiempos", "hizo": "Se opondrá a Dios y será destruido por Cristo en su venida.", "tambien": [] },
+    { "nombre": "Silvano y Timoteo", "tipo": "secundario", "quien": "Colaboradores de Pablo", "hizo": "Escribieron la carta junto a él." }
+  ]
+}

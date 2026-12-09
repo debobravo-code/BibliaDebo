@@ -1,0 +1,85 @@
+{
+  "id": "jeremias",
+  "nombre": "Jeremías",
+  "autor": "Jeremías (con su ayudante Baruc)",
+  "capitulos": 52,
+  "abarca": "Unos 40 años de profecía antes y durante la caída de Jerusalén",
+  "versiculo": { "texto": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis.", "cita": "Jeremías 29:11" },
+  "introduccion": [
+    "Jeremías es llamado \"el profeta llorón\" porque sufrió profundamente al anunciar la destrucción de su propio pueblo. Profetizó desde el rey Josías hasta después de la caída de Jerusalén.",
+    "Su mensaje era duro: Judá sería conquistada por Babilonia por su idolatría. Por eso fue rechazado, golpeado, encarcelado y tratado como traidor.",
+    "Pero también anunció esperanza: después de setenta años el pueblo volvería, y Dios haría un nuevo pacto, escribiendo su ley en el corazón."
+  ],
+  "partes": [
+    {
+      "titulo": "El llamado de Jeremías",
+      "capitulos": "1",
+      "parrafos": [
+        "Dios le dice a Jeremías: \"Antes que te formase en el vientre te conocí\", y lo nombra profeta a las naciones. Jeremías responde que es solo un niño y no sabe hablar.",
+        "Dios toca su boca, pone sus palabras en ella y le promete estar con él. Le muestra una vara de almendro y una olla hirviendo que viene del norte, señal de la invasión que vendrá."
+      ],
+      "hechos": ["Antes que te formase te conocí", "Dios toca su boca", "La olla que viene del norte"]
+    },
+    {
+      "titulo": "Advertencias a Judá",
+      "capitulos": "2 al 25",
+      "parrafos": [
+        "Dios acusa a su pueblo de dejarlo a Él, \"fuente de agua viva\", para cavar cisternas rotas que no retienen agua. Los compara con una esposa infiel.",
+        "En la puerta del templo, Jeremías advierte que el templo no los protegerá si siguen en el pecado. Usa señales: un cinto de lino podrido y una vasija rota en pedazos.",
+        "En la casa del alfarero aprende que Dios puede rehacer a su pueblo como el barro en las manos del alfarero. Por sus mensajes, el sacerdote Pasur lo golpea y lo pone en el cepo. Jeremías se lamenta, pero dice que la palabra de Dios es como fuego ardiente metido en sus huesos.",
+        "Anuncia que Judá servirá a Babilonia setenta años."
+      ],
+      "hechos": ["Las cisternas rotas", "El sermón del templo", "La casa del alfarero", "Fuego en los huesos", "Setenta años de exilio"]
+    },
+    {
+      "titulo": "Conflictos y esperanza",
+      "capitulos": "26 al 45",
+      "parrafos": [
+        "Jeremías es amenazado de muerte por sus palabras. Se pone un yugo de madera para mostrar que deben someterse a Babilonia, y el falso profeta Hananías lo rompe y anuncia paz. Hananías muere ese mismo año.",
+        "Jeremías escribe una carta a los exiliados en Babilonia: que construyan casas, planten huertos y busquen la paz de la ciudad, porque Dios tiene planes de bien para ellos.",
+        "Anuncia el nuevo pacto, en el que Dios escribirá su ley en el corazón y perdonará su pecado. Mientras Jerusalén está sitiada, compra un campo como señal de que el pueblo volverá a la tierra.",
+        "El rey Joacim quema el rollo con sus profecías, y Baruc lo vuelve a escribir. Jeremías es echado en una cisterna llena de lodo, y el etíope Ebed-melec lo rescata. Jerusalén cae, Jeremías es liberado, y tras el asesinato del gobernador Gedalías el pueblo huye a Egipto, llevándolo contra su voluntad."
+      ],
+      "hechos": ["El yugo de madera", "Carta a los exiliados", "El nuevo pacto", "Joacim quema el rollo", "Jeremías en la cisterna", "Caída de Jerusalén"]
+    },
+    {
+      "titulo": "Mensajes a las naciones",
+      "capitulos": "46 al 51",
+      "parrafos": [
+        "Jeremías anuncia juicio sobre Egipto, los filisteos, Moab, Amón, Edom, Damasco y otras naciones.",
+        "El mensaje más largo es contra Babilonia: aunque Dios la usó para disciplinar a Judá, también será juzgada por su orgullo y su crueldad."
+      ],
+      "hechos": ["Juicio sobre las naciones", "La caída de Babilonia"]
+    },
+    {
+      "titulo": "La caída de Jerusalén",
+      "capitulos": "52",
+      "parrafos": [
+        "El libro termina con un relato histórico de la destrucción de Jerusalén y del templo por Nabucodonosor, y la deportación del pueblo.",
+        "Al final, el rey Joaquín es liberado de la cárcel en Babilonia, una pequeña señal de esperanza."
+      ],
+      "hechos": ["Destrucción del templo", "Joaquín liberado"]
+    }
+  ],
+  "cierre": "Jeremías termina con Jerusalén en ruinas. Lamentaciones expresa el dolor por esa destrucción.",
+  "temas": [
+    { "nombre": "Llamado desde antes de nacer", "descripcion": "Dios conoce y elige a sus siervos desde el vientre.", "donde": "Cap. 1" },
+    { "nombre": "Infidelidad del pueblo", "descripcion": "Judá deja a Dios por ídolos que no pueden salvar.", "donde": "Caps. 2–3" },
+    { "nombre": "Religión vacía", "descripcion": "Ir al templo no sirve si el corazón sigue en el pecado.", "donde": "Cap. 7" },
+    { "nombre": "El nuevo pacto", "descripcion": "Dios escribirá su ley en el corazón. Se cumple en Cristo.", "donde": "Cap. 31" },
+    { "nombre": "Fidelidad en el sufrimiento", "descripcion": "Jeremías sigue hablando aunque lo rechacen y lo persigan.", "donde": "Caps. 20, 37–38" },
+    { "nombre": "Esperanza en el exilio", "descripcion": "Dios tiene planes de bien aun en medio del castigo.", "donde": "Caps. 29, 32" }
+  ],
+  "personajes": [
+    { "nombre": "Jeremías", "tipo": "principal", "quien": "Profeta de Anatot", "hizo": "Anunció la caída de Jerusalén, sufrió persecución y prometió un nuevo pacto.", "tambien": ["2 Crónicas", "Lamentaciones", "Mateo"] },
+    { "nombre": "Baruc", "tipo": "principal", "quien": "Escriba y ayudante de Jeremías", "hizo": "Escribió las profecías de Jeremías y las volvió a escribir cuando el rey quemó el rollo.", "tambien": [] },
+    { "nombre": "Sedequías", "tipo": "principal", "quien": "Último rey de Judá", "hizo": "Consultaba a Jeremías en secreto, pero no le obedeció.", "tambien": ["2 Reyes"] },
+    { "nombre": "Joacim", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "Quemó el rollo de las profecías de Jeremías." },
+    { "nombre": "Ebed-melec", "tipo": "secundario", "quien": "Funcionario etíope del palacio", "hizo": "Rescató a Jeremías de la cisterna." },
+    { "nombre": "Hananías", "tipo": "secundario", "quien": "Falso profeta", "hizo": "Rompió el yugo de Jeremías y anunció una paz falsa." },
+    { "nombre": "Pasur", "tipo": "secundario", "quien": "Sacerdote", "hizo": "Golpeó a Jeremías y lo puso en el cepo." },
+    { "nombre": "Gedalías", "tipo": "secundario", "quien": "Gobernador puesto por Babilonia", "hizo": "Fue asesinado, y el pueblo huyó a Egipto." },
+    { "nombre": "Nabucodonosor", "tipo": "secundario", "quien": "Rey de Babilonia", "hizo": "Conquistó y destruyó Jerusalén." },
+    { "nombre": "Josías", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "Reinaba cuando Jeremías fue llamado." }
+  ]
+}

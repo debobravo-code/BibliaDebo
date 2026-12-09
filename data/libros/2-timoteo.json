@@ -1,0 +1,72 @@
+{
+  "id": "2-timoteo",
+  "nombre": "2 Timoteo",
+  "autor": "Pablo",
+  "capitulos": 4,
+  "abarca": "La última carta de Pablo, escrita desde la prisión poco antes de su muerte",
+  "versiculo": { "texto": "Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia.", "cita": "2 Timoteo 3:16" },
+  "introduccion": [
+    "Pablo está preso en Roma por segunda vez y sabe que pronto morirá. Muchos lo han abandonado. Escribe a Timoteo, su hijo amado en la fe, como un último encargo.",
+    "Le pide no avergonzarse del evangelio, estar dispuesto a sufrir, aferrarse a la Escritura y predicar la palabra.",
+    "Es una carta emotiva que termina con la famosa frase: \"He peleado la buena batalla, he acabado la carrera, he guardado la fe\"."
+  ],
+  "partes": [
+    {
+      "titulo": "No te avergüences",
+      "capitulos": "1",
+      "parrafos": [
+        "Pablo recuerda la fe sincera de Timoteo, que habitó primero en su abuela Loida y en su madre Eunice. Le pide avivar el don de Dios que hay en él.",
+        "\"No nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio\". Le pide no avergonzarse del testimonio del Señor ni de Pablo, su prisionero.",
+        "Menciona que muchos lo abandonaron, pero que Onesíforo lo buscó en Roma y no se avergonzó de sus cadenas."
+      ],
+      "hechos": ["La fe de Loida y Eunice", "Aviva el don", "Espíritu de poder, amor y dominio propio", "Onesíforo"]
+    },
+    {
+      "titulo": "Buen soldado de Jesucristo",
+      "capitulos": "2",
+      "parrafos": [
+        "Timoteo debe enseñar a hombres fieles que puedan enseñar a otros. Usa tres imágenes: el soldado que sufre, el atleta que compite según las reglas y el labrador que trabaja.",
+        "Le pide procurar presentarse a Dios como obrero aprobado, que usa bien la palabra de verdad, evitando discusiones inútiles.",
+        "Debe huir de las pasiones juveniles y seguir la justicia, la fe, el amor y la paz, corrigiendo con mansedumbre a los que se oponen."
+      ],
+      "hechos": ["Enseña a hombres fieles", "Soldado, atleta y labrador", "Obrero aprobado", "Huye de las pasiones juveniles"]
+    },
+    {
+      "titulo": "Tiempos difíciles y la Escritura",
+      "capitulos": "3",
+      "parrafos": [
+        "En los postreros días habrá tiempos peligrosos: hombres amadores de sí mismos, avaros, soberbios, desobedientes a los padres, que tendrán apariencia de piedad pero negarán su eficacia.",
+        "Todos los que quieran vivir piadosamente padecerán persecución. Pero Timoteo debe permanecer en lo que aprendió desde niño en las Sagradas Escrituras, que son inspiradas por Dios y útiles para enseñar, corregir e instruir en justicia."
+      ],
+      "hechos": ["Los postreros días", "Apariencia de piedad", "Toda la Escritura es inspirada"]
+    },
+    {
+      "titulo": "El último encargo",
+      "capitulos": "4",
+      "parrafos": [
+        "Pablo encarga solemnemente: \"que prediques la palabra; que instes a tiempo y fuera de tiempo\", porque vendrá un tiempo en que la gente no soportará la sana doctrina.",
+        "Sabe que su partida está cerca: \"He peleado la buena batalla, he acabado la carrera, he guardado la fe\". Le espera la corona de justicia.",
+        "Pide a Timoteo venir pronto. Demas lo abandonó por amor al mundo, y solo Lucas está con él. Le pide traer a Marcos, su capote y los libros. Aunque nadie lo acompañó en su defensa, el Señor estuvo a su lado y le dio fuerzas."
+      ],
+      "hechos": ["Predica la palabra", "He peleado la buena batalla", "La corona de justicia", "Solo Lucas está conmigo", "El Señor estuvo a mi lado"]
+    }
+  ],
+  "cierre": "2 Timoteo es la despedida de Pablo. Tito, otra carta pastoral, da instrucciones para la iglesia en Creta.",
+  "temas": [
+    { "nombre": "Fidelidad hasta el final", "descripcion": "Pablo termina su vida guardando la fe.", "donde": "Cap. 4" },
+    { "nombre": "Valentía", "descripcion": "Dios no nos dio un espíritu de cobardía.", "donde": "Cap. 1" },
+    { "nombre": "Formar a otros", "descripcion": "La fe se transmite de generación en generación.", "donde": "Caps. 1–2" },
+    { "nombre": "La Palabra de Dios", "descripcion": "La Escritura es inspirada y suficiente.", "donde": "Cap. 3" },
+    { "nombre": "Sufrir por el evangelio", "descripcion": "Seguir a Cristo trae persecución, pero Dios fortalece.", "donde": "Caps. 2–4" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol preso en Roma", "hizo": "Escribió su última carta antes de morir, animando a Timoteo a seguir fiel.", "tambien": ["Hechos", "1 Timoteo"] },
+    { "nombre": "Timoteo", "tipo": "principal", "quien": "Hijo amado en la fe", "hizo": "Recibió el último encargo de Pablo.", "tambien": ["Hechos", "1 Timoteo"] },
+    { "nombre": "Loida y Eunice", "tipo": "secundario", "quien": "Abuela y madre de Timoteo", "hizo": "Le transmitieron una fe sincera desde niño." },
+    { "nombre": "Onesíforo", "tipo": "secundario", "quien": "Hermano fiel", "hizo": "Buscó a Pablo en Roma y no se avergonzó de sus cadenas." },
+    { "nombre": "Demas", "tipo": "secundario", "quien": "Antiguo colaborador", "hizo": "Abandonó a Pablo por amor al mundo." },
+    { "nombre": "Lucas", "tipo": "secundario", "quien": "Médico", "hizo": "Fue el único que se quedó con Pablo." },
+    { "nombre": "Marcos", "tipo": "secundario", "quien": "Colaborador", "hizo": "Pablo lo pidió porque le era útil para el ministerio." },
+    { "nombre": "Alejandro el calderero", "tipo": "secundario", "quien": "Opositor", "hizo": "Causó muchos males a Pablo." }
+  ]
+}

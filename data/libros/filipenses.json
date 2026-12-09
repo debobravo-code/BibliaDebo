@@ -1,0 +1,69 @@
+{
+  "id": "filipenses",
+  "nombre": "Filipenses",
+  "autor": "Pablo",
+  "capitulos": 4,
+  "abarca": "Una carta de gratitud y gozo escrita desde la prisión",
+  "versiculo": { "texto": "Todo lo puedo en Cristo que me fortalece.", "cita": "Filipenses 4:13" },
+  "introduccion": [
+    "La iglesia de Filipos fue la primera que Pablo fundó en Europa, con personas como Lidia y el carcelero. Era una iglesia muy querida que siempre lo apoyó.",
+    "Pablo escribe desde la cárcel para agradecer una ofrenda que le enviaron. A pesar de estar preso, la carta está llena de alegría: la palabra \"gozo\" y \"regocijarse\" aparece muchas veces.",
+    "Muestra que el gozo cristiano no depende de las circunstancias sino de Cristo."
+  ],
+  "partes": [
+    {
+      "titulo": "Gozo en la prisión",
+      "capitulos": "1",
+      "parrafos": [
+        "Pablo da gracias por los filipenses y está seguro de que el que comenzó en ellos la buena obra la terminará.",
+        "Cuenta que su prisión ha servido para que el evangelio avance, incluso entre los guardias del palacio. Algunos predican por envidia, pero se alegra de que Cristo sea anunciado.",
+        "No sabe si vivirá o morirá: \"para mí el vivir es Cristo, y el morir es ganancia\". Les pide vivir como es digno del evangelio, unidos y sin miedo."
+      ],
+      "hechos": ["El que comenzó la buena obra", "El evangelio avanza", "Para mí el vivir es Cristo"]
+    },
+    {
+      "titulo": "El ejemplo de Cristo",
+      "capitulos": "2",
+      "parrafos": [
+        "Pablo pide unidad y humildad, estimando a los demás como superiores. Presenta el ejemplo de Cristo: siendo Dios, se despojó, tomó forma de siervo, se humilló y fue obediente hasta la muerte de cruz.",
+        "Por eso Dios lo exaltó, para que en el nombre de Jesús se doble toda rodilla y toda lengua confiese que Jesucristo es el Señor.",
+        "Les pide hacer todo sin murmuraciones, brillando como luminares en el mundo. Elogia a Timoteo y a Epafrodito, que casi murió sirviendo."
+      ],
+      "hechos": ["El sentir de Cristo", "Se humilló hasta la cruz", "Toda rodilla se doblará", "Timoteo y Epafrodito"]
+    },
+    {
+      "titulo": "Conocer a Cristo",
+      "capitulos": "3",
+      "parrafos": [
+        "Pablo advierte contra los que confían en la circuncisión. Él tenía muchas razones para presumir como judío, pero todo lo considera pérdida, incluso basura, por el valor de conocer a Cristo.",
+        "No pretende haberlo alcanzado todo: \"olvidando ciertamente lo que queda atrás, y extendiéndome a lo que está delante, prosigo a la meta\". Nuestra ciudadanía está en los cielos."
+      ],
+      "hechos": ["Todo lo tengo por pérdida", "Prosigo a la meta", "Ciudadanos del cielo"]
+    },
+    {
+      "titulo": "Paz y contentamiento",
+      "capitulos": "4",
+      "parrafos": [
+        "Pablo pide a Evodia y Síntique que se pongan de acuerdo. \"Regocijaos en el Señor siempre\".",
+        "\"Por nada estéis afanosos\", sino presenten sus peticiones a Dios con oración y gratitud, y la paz de Dios guardará sus corazones. Les pide pensar en todo lo verdadero, honesto, justo, puro y amable.",
+        "Agradece la ofrenda y dice que aprendió a contentarse en cualquier situación, en abundancia o en necesidad: \"Todo lo puedo en Cristo que me fortalece\". Dios suplirá todo lo que les falte."
+      ],
+      "hechos": ["Regocijaos siempre", "Por nada estéis afanosos", "En esto pensad", "Todo lo puedo en Cristo", "Dios suplirá"]
+    }
+  ],
+  "cierre": "Filipenses enseña el gozo en toda circunstancia. Colosenses muestra la grandeza y suficiencia de Cristo.",
+  "temas": [
+    { "nombre": "Gozo", "descripcion": "La alegría del creyente está en Cristo, aun en la prisión.", "donde": "Todo el libro" },
+    { "nombre": "Humildad", "descripcion": "Cristo es el ejemplo supremo de humildad.", "donde": "Cap. 2" },
+    { "nombre": "Conocer a Cristo", "descripcion": "Nada vale tanto como conocerlo.", "donde": "Cap. 3" },
+    { "nombre": "Paz en la ansiedad", "descripcion": "La oración trae la paz de Dios.", "donde": "Cap. 4" },
+    { "nombre": "Contentamiento", "descripcion": "Se aprende a estar contento con mucho o con poco.", "donde": "Cap. 4" }
+  ],
+  "personajes": [
+    { "nombre": "Pablo", "tipo": "principal", "quien": "Apóstol, preso en Roma", "hizo": "Escribió con gozo desde la cárcel y agradeció el apoyo de los filipenses.", "tambien": ["Hechos", "Efesios"] },
+    { "nombre": "Timoteo", "tipo": "principal", "quien": "Colaborador de Pablo", "hizo": "Se preocupaba sinceramente por los filipenses.", "tambien": ["Hechos", "1 Timoteo", "2 Timoteo"] },
+    { "nombre": "Epafrodito", "tipo": "secundario", "quien": "Mensajero de la iglesia de Filipos", "hizo": "Llevó la ofrenda a Pablo y casi murió por servir." },
+    { "nombre": "Evodia y Síntique", "tipo": "secundario", "quien": "Mujeres de la iglesia", "hizo": "Pablo les pidió reconciliarse." },
+    { "nombre": "Clemente", "tipo": "secundario", "quien": "Colaborador", "hizo": "Trabajó con Pablo en el evangelio." }
+  ]
+}

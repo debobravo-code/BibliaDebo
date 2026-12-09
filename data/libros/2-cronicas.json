@@ -1,0 +1,86 @@
+{
+  "id": "2-cronicas",
+  "nombre": "2 Crónicas",
+  "autor": "Esdras (tradición)",
+  "capitulos": 36,
+  "abarca": "Desde Salomón hasta el exilio en Babilonia y el decreto de Ciro",
+  "versiculo": { "texto": "si se humillare mi pueblo, sobre el cual mi nombre es invocado, y oraren, y buscaren mi rostro, y se convirtieren de sus malos caminos; entonces yo oiré desde los cielos, y perdonaré sus pecados, y sanaré su tierra.", "cita": "2 Crónicas 7:14" },
+  "introduccion": [
+    "2 Crónicas continúa la historia desde el reinado de Salomón hasta el exilio. Se centra solo en el reino de Judá y en los reyes de la línea de David.",
+    "Evalúa a cada rey según su fidelidad a Dios y al templo. Muestra que cuando el pueblo busca a Dios hay bendición, y cuando lo abandona viene la derrota.",
+    "Termina con esperanza: el decreto del rey Ciro que permite volver a Jerusalén."
+  ],
+  "partes": [
+    {
+      "titulo": "Salomón y el templo",
+      "capitulos": "1 al 9",
+      "parrafos": [
+        "Salomón pide sabiduría y Dios se la da junto con riquezas. Construye el templo en el monte Moriah, donde David compró la era.",
+        "En la dedicación, los cantores alaban a Dios a una voz y la gloria de Dios llena la casa como una nube. Salomón ora, y desciende fuego del cielo sobre los sacrificios.",
+        "Dios se aparece a Salomón y le promete que, si el pueblo se humilla, ora y se aparta del mal, Él perdonará y sanará su tierra. La reina de Sabá visita a Salomón."
+      ],
+      "hechos": ["Construcción del templo", "La gloria llena el templo", "Si se humillare mi pueblo", "Visita de la reina de Sabá"]
+    },
+    {
+      "titulo": "Los primeros reyes de Judá",
+      "capitulos": "10 al 20",
+      "parrafos": [
+        "Tras la división del reino, Roboam reina en Judá. Abías vence a Israel porque confía en Dios. Asa quita los ídolos y Dios le da paz, aunque al final confía en un rey extranjero en lugar de Dios.",
+        "Josafat envía maestros a enseñar la ley por todo Judá. Cuando un gran ejército de moabitas y amonitas lo ataca, ora reconociendo que no sabe qué hacer, pero que sus ojos están en Dios.",
+        "Dios responde que la batalla no es de ellos sino suya. Josafat pone cantores al frente del ejército, y mientras alaban, los enemigos se destruyen entre sí."
+      ],
+      "hechos": ["Reinado de Asa", "Josafat enseña la ley", "La batalla es de Dios", "Victoria cantando"]
+    },
+    {
+      "titulo": "Reyes fieles e infieles",
+      "capitulos": "21 al 28",
+      "parrafos": [
+        "Joram y Ocozías siguen los caminos de Acab. Atalía usurpa el trono, pero Joás es salvado y coronado. Joás sirve a Dios mientras vive el sacerdote Joiada, pero después se aparta y hace apedrear a Zacarías, hijo de Joiada.",
+        "Uzías prospera mientras busca a Dios, pero se enorgullece, entra a quemar incienso en el templo, algo reservado a los sacerdotes, y queda leproso hasta su muerte.",
+        "Jotam es fiel. Acaz, en cambio, cierra las puertas del templo y adora a dioses extranjeros."
+      ],
+      "hechos": ["Joás y el sacerdote Joiada", "Zacarías apedreado", "El orgullo de Uzías", "Acaz cierra el templo"]
+    },
+    {
+      "titulo": "Las reformas de Ezequías y Josías",
+      "capitulos": "29 al 35",
+      "parrafos": [
+        "Ezequías abre y purifica el templo, restaura la adoración e invita incluso a los del norte a celebrar una gran Pascua. Cuando Asiria ataca, Dios libra a Jerusalén.",
+        "Manasés llena el país de idolatría, pero es llevado preso a Babilonia. Allí se humilla, ora a Dios, y Dios lo restaura a su reino. Manasés quita los ídolos al volver.",
+        "Josías busca a Dios desde joven. Se encuentra el libro de la ley, y Josías renueva el pacto y celebra la Pascua más grande desde los días de Samuel. Muere en batalla contra el faraón Necao."
+      ],
+      "hechos": ["Ezequías purifica el templo", "Una gran Pascua", "Manasés se arrepiente", "La reforma de Josías"]
+    },
+    {
+      "titulo": "El exilio y la esperanza",
+      "capitulos": "36",
+      "parrafos": [
+        "Los últimos reyes no escuchan a los profetas que Dios les envía con insistencia. Nabucodonosor destruye Jerusalén y el templo, y el pueblo es llevado a Babilonia.",
+        "La tierra descansa setenta años, como había anunciado Jeremías. Al final, Ciro, rey de Persia, proclama que Dios le ha encargado reconstruir su casa en Jerusalén y permite que el pueblo regrese."
+      ],
+      "hechos": ["Destrucción de Jerusalén", "Setenta años de exilio", "El decreto de Ciro"]
+    }
+  ],
+  "cierre": "2 Crónicas termina con el decreto de Ciro, justo donde comienza el libro de Esdras: el regreso del pueblo a Jerusalén.",
+  "temas": [
+    { "nombre": "Buscar a Dios", "descripcion": "Los reyes que buscan a Dios prosperan, y los que lo abandonan fracasan.", "donde": "Todo el libro" },
+    { "nombre": "Humillarse y orar", "descripcion": "Dios promete perdonar y sanar cuando su pueblo se arrepiente.", "donde": "Cap. 7" },
+    { "nombre": "La alabanza", "descripcion": "La música y la alabanza ocupan un lugar central en la vida del pueblo.", "donde": "Caps. 5, 20, 29" },
+    { "nombre": "El orgullo", "descripcion": "Reyes que empezaron bien cayeron por orgullo.", "donde": "Caps. 24, 26" },
+    { "nombre": "Arrepentimiento verdadero", "descripcion": "Incluso Manasés, el peor rey, fue perdonado al humillarse.", "donde": "Cap. 33" },
+    { "nombre": "Dios cumple su palabra", "descripcion": "El exilio y el regreso suceden como anunciaron los profetas.", "donde": "Cap. 36" }
+  ],
+  "personajes": [
+    { "nombre": "Salomón", "tipo": "principal", "quien": "Rey de Israel", "hizo": "Construyó y dedicó el templo.", "tambien": ["1 Reyes", "1 Crónicas"] },
+    { "nombre": "Josafat", "tipo": "principal", "quien": "Rey de Judá", "hizo": "Enseñó la ley al pueblo y venció a sus enemigos poniendo cantores al frente.", "tambien": ["1 Reyes"] },
+    { "nombre": "Ezequías", "tipo": "principal", "quien": "Rey de Judá", "hizo": "Purificó el templo y celebró una gran Pascua.", "tambien": ["2 Reyes", "Isaías"] },
+    { "nombre": "Josías", "tipo": "principal", "quien": "Rey de Judá", "hizo": "Renovó el pacto tras encontrar el libro de la ley.", "tambien": ["2 Reyes"] },
+    { "nombre": "Manasés", "tipo": "principal", "quien": "Rey de Judá", "hizo": "Fue muy malvado, pero se arrepintió en Babilonia y fue restaurado.", "tambien": ["2 Reyes"] },
+    { "nombre": "Asa", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "Quitó los ídolos, pero al final no confió en Dios." },
+    { "nombre": "Uzías", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "Prosperó, pero se enorgulleció y quedó leproso." },
+    { "nombre": "Joás", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "Reparó el templo, pero luego mandó apedrear a Zacarías." },
+    { "nombre": "Joiada", "tipo": "secundario", "quien": "Sumo sacerdote", "hizo": "Protegió a Joás y lo hizo rey." },
+    { "nombre": "Roboam", "tipo": "secundario", "quien": "Hijo de Salomón", "hizo": "Reinó en Judá tras la división." },
+    { "nombre": "Ciro", "tipo": "secundario", "quien": "Rey de Persia", "hizo": "Permitió que los judíos volvieran a reconstruir el templo." }
+  ]
+}

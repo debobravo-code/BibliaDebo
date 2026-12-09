@@ -1,0 +1,45 @@
+{
+  "id": "3-juan",
+  "nombre": "3 Juan",
+  "autor": "Juan, \"el anciano\"",
+  "capitulos": 1,
+  "abarca": "Una carta personal a Gayo sobre la hospitalidad y un líder orgulloso",
+  "versiculo": { "texto": "No tengo yo mayor gozo que este, el oír que mis hijos andan en la verdad.", "cita": "3 Juan 1:4" },
+  "introduccion": [
+    "3 Juan es la carta más corta del Nuevo Testamento. Juan escribe a su amigo Gayo, un creyente generoso.",
+    "Lo alaba por recibir a los misioneros, critica a Diótrefes, un líder orgulloso, y recomienda a Demetrio."
+  ],
+  "partes": [
+    {
+      "titulo": "Gayo, un amigo fiel",
+      "capitulos": "versículos 1 al 8",
+      "parrafos": [
+        "Juan desea que Gayo sea prosperado en todo y tenga salud, así como prospera su alma. No tiene mayor gozo que saber que sus hijos andan en la verdad.",
+        "Lo felicita por recibir con amor a los hermanos que viajaban predicando, aunque no los conocía. Al ayudarlos, colabora con la verdad."
+      ],
+      "hechos": ["Que seas prosperado", "Mis hijos andan en la verdad", "La hospitalidad de Gayo"]
+    },
+    {
+      "titulo": "Diótrefes y Demetrio",
+      "capitulos": "versículos 9 al 15",
+      "parrafos": [
+        "Diótrefes quiere ser el primero en la iglesia: no recibe a Juan, habla mal de él, no recibe a los hermanos y expulsa a quienes lo hacen.",
+        "Juan aconseja: \"no imites lo malo, sino lo bueno\". En cambio, Demetrio tiene buen testimonio de todos. Juan espera ver pronto a Gayo."
+      ],
+      "hechos": ["El orgullo de Diótrefes", "No imites lo malo", "El buen testimonio de Demetrio"]
+    }
+  ],
+  "cierre": "3 Juan muestra el valor de la hospitalidad. Judas advierte sobre los que se infiltran en la iglesia.",
+  "temas": [
+    { "nombre": "Hospitalidad", "descripcion": "Recibir y ayudar a los que sirven a Dios.", "donde": "Vers. 5–8" },
+    { "nombre": "Andar en la verdad", "descripcion": "La mayor alegría de un líder es ver a otros fieles.", "donde": "Vers. 3–4" },
+    { "nombre": "Orgullo en el liderazgo", "descripcion": "Querer ser el primero daña a la iglesia.", "donde": "Vers. 9–10" },
+    { "nombre": "Buen testimonio", "descripcion": "Imitar lo bueno y no lo malo.", "donde": "Vers. 11–12" }
+  ],
+  "personajes": [
+    { "nombre": "Juan", "tipo": "principal", "quien": "El anciano, apóstol", "hizo": "Escribió para animar a Gayo y advertir sobre Diótrefes.", "tambien": ["1 Juan", "2 Juan"] },
+    { "nombre": "Gayo", "tipo": "principal", "quien": "Creyente amado", "hizo": "Recibió con generosidad a los misioneros.", "tambien": [] },
+    { "nombre": "Diótrefes", "tipo": "principal", "quien": "Líder orgulloso", "hizo": "Rechazaba a Juan y a los hermanos para ser el primero.", "tambien": [] },
+    { "nombre": "Demetrio", "tipo": "secundario", "quien": "Creyente", "hizo": "Tenía buen testimonio de todos." }
+  ]
+}

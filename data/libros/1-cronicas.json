@@ -1,0 +1,73 @@
+{
+  "id": "1-cronicas",
+  "nombre": "1 Crónicas",
+  "autor": "Esdras (tradición)",
+  "capitulos": 29,
+  "abarca": "Las genealogías desde Adán y el reinado de David",
+  "versiculo": { "texto": "Tuya es, oh Jehová, la magnificencia y el poder, la gloria, la victoria y el honor; porque todas las cosas que están en los cielos y en la tierra son tuyas.", "cita": "1 Crónicas 29:11" },
+  "introduccion": [
+    "1 Crónicas vuelve a contar la historia de Israel, pero escrita para los judíos que regresaron del exilio. Su propósito era recordarles su identidad y la importancia del templo y la adoración.",
+    "Comienza con largas genealogías desde Adán y luego se centra en el reinado de David, destacando la llegada del arca a Jerusalén y la preparación del templo.",
+    "A diferencia de Samuel, omite el pecado de David con Betsabé y se enfoca en su papel como fundador de la adoración en el templo."
+  ],
+  "partes": [
+    {
+      "titulo": "Las genealogías",
+      "capitulos": "1 al 9",
+      "parrafos": [
+        "Las listas comienzan con Adán y siguen por Noé, Abraham, Isaac y Jacob, hasta las doce tribus de Israel. La tribu de Judá, de donde viene David, ocupa un lugar destacado.",
+        "En medio de los nombres aparece la oración de Jabes, que pide a Dios que lo bendiga y lo libre del mal, y Dios le concede lo que pidió (4:10).",
+        "La parte termina con la lista de quienes volvieron a vivir en Jerusalén después del exilio."
+      ],
+      "hechos": ["De Adán a las doce tribus", "La oración de Jabes", "Los que volvieron a Jerusalén"]
+    },
+    {
+      "titulo": "David llega al trono",
+      "capitulos": "10 al 16",
+      "parrafos": [
+        "Saúl muere en el monte Gilboa por su infidelidad a Dios. Todo Israel unge a David como rey en Hebrón, y David conquista Jerusalén.",
+        "Se mencionan los valientes que lo apoyaron. David intenta llevar el arca a Jerusalén, pero Uza la toca y muere. Tres meses después la llevan de la forma correcta, cargada por los levitas, con música y gran alegría.",
+        "David organiza a los levitas como cantores y músicos, y entrega un salmo de acción de gracias."
+      ],
+      "hechos": ["Muerte de Saúl", "David rey de Israel", "Los valientes de David", "El arca llega a Jerusalén"]
+    },
+    {
+      "titulo": "La promesa y las victorias",
+      "capitulos": "17 al 21",
+      "parrafos": [
+        "David quiere construir un templo. Por medio de Natán, Dios le promete que su hijo lo construirá y que su trono será establecido para siempre. David ora agradecido.",
+        "David vence a filisteos, moabitas, sirios, edomitas y amonitas.",
+        "Satanás incita a David a hacer un censo del pueblo. Dios envía una peste. David compra la era de Ornán y ofrece sacrificios, y Dios responde con fuego del cielo. Ese lugar será donde se construya el templo."
+      ],
+      "hechos": ["La promesa a David", "Victorias de David", "El censo y la peste", "La era de Ornán"]
+    },
+    {
+      "titulo": "David prepara el templo",
+      "capitulos": "22 al 29",
+      "parrafos": [
+        "Dios no le permite a David construir el templo porque ha derramado mucha sangre en guerras, pero David junta grandes cantidades de oro, plata, bronce, hierro, madera y piedra para su hijo Salomón.",
+        "Organiza a los levitas, los sacerdotes, los cantores, los porteros y los tesoreros, y entrega a Salomón los planos del templo.",
+        "El pueblo ofrenda con alegría y generosidad. David alaba a Dios reconociendo que todo viene de Él. Salomón es ungido rey, y David muere \"en buena vejez, lleno de días, de riquezas y de gloria\"."
+      ],
+      "hechos": ["David reúne los materiales", "Organización de los levitas", "La ofrenda del pueblo", "Muerte de David"]
+    }
+  ],
+  "cierre": "1 Crónicas termina con Salomón en el trono y todo listo para construir el templo. 2 Crónicas cuenta su construcción y la historia de los reyes de Judá.",
+  "temas": [
+    { "nombre": "Identidad del pueblo", "descripcion": "Las genealogías recuerdan a los que volvieron del exilio que siguen siendo el pueblo de Dios.", "donde": "Caps. 1–9" },
+    { "nombre": "La adoración", "descripcion": "David organiza la música y el servicio para alabar a Dios.", "donde": "Caps. 15–16, 23–26" },
+    { "nombre": "El pacto con David", "descripcion": "Dios promete un trono eterno a la descendencia de David.", "donde": "Cap. 17" },
+    { "nombre": "Dar con generosidad", "descripcion": "Todo lo que tenemos viene de Dios y a Él lo devolvemos.", "donde": "Cap. 29" },
+    { "nombre": "La oración", "descripcion": "Jabes y David muestran que Dios escucha a quien le pide.", "donde": "Caps. 4, 17, 29" }
+  ],
+  "personajes": [
+    { "nombre": "David", "tipo": "principal", "quien": "Rey de Israel", "hizo": "Llevó el arca a Jerusalén, organizó la adoración y preparó todo para el templo.", "tambien": ["1 Samuel", "2 Samuel", "Salmos"] },
+    { "nombre": "Salomón", "tipo": "principal", "quien": "Hijo de David", "hizo": "Fue elegido para construir el templo y ungido rey.", "tambien": ["1 Reyes", "2 Crónicas"] },
+    { "nombre": "Natán", "tipo": "secundario", "quien": "Profeta", "hizo": "Comunicó a David la promesa de un reino eterno." },
+    { "nombre": "Jabes", "tipo": "secundario", "quien": "Descendiente de Judá", "hizo": "Oró pidiendo bendición y Dios se la concedió." },
+    { "nombre": "Ornán", "tipo": "secundario", "quien": "Jebuseo dueño de una era", "hizo": "Vendió a David el lugar donde se construiría el templo." },
+    { "nombre": "Asaf", "tipo": "secundario", "quien": "Levita y músico", "hizo": "Dirigió la alabanza ante el arca." },
+    { "nombre": "Joab", "tipo": "secundario", "quien": "General de David", "hizo": "Lideró el ejército y se opuso al censo." },
+    { "nombre": "Uza", "tipo": "secundario", "quien": "Israelita", "hizo": "Tocó el arca y murió." }
+  ]
+}

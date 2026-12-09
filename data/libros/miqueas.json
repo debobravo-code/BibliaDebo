@@ -1,0 +1,55 @@
+{
+  "id": "miqueas",
+  "nombre": "Miqueas",
+  "autor": "Miqueas",
+  "capitulos": 7,
+  "abarca": "Profecías a Judá e Israel sobre juicio, justicia y el Mesías que nacería en Belén",
+  "versiculo": { "texto": "Oh hombre, él te ha declarado lo que es bueno, y qué pide Jehová de ti: solamente hacer justicia, y amar misericordia, y humillarte ante tu Dios.", "cita": "Miqueas 6:8" },
+  "introduccion": [
+    "Miqueas era de un pueblo pequeño llamado Moreset y profetizó en la misma época que Isaías. Habló tanto a Samaria, capital del norte, como a Jerusalén.",
+    "Denuncia a los líderes corruptos, a los ricos que roban tierras y a los falsos profetas que hablan por dinero.",
+    "Alterna mensajes de juicio y de esperanza, y anuncia que el Mesías nacería en Belén."
+  ],
+  "partes": [
+    {
+      "titulo": "Juicio sobre los líderes",
+      "capitulos": "1 al 3",
+      "parrafos": [
+        "Dios sale de su lugar para juzgar a Samaria y a Jerusalén por su idolatría.",
+        "Los poderosos planean el mal en sus camas y al amanecer lo ejecutan: codician campos y casas y los roban. Los falsos profetas anuncian paz a quien les da de comer.",
+        "Los jueces y sacerdotes trabajan por soborno. Por eso Sion será arada como un campo."
+      ],
+      "hechos": ["Juicio sobre Samaria", "Los ricos roban tierras", "Profetas por dinero"]
+    },
+    {
+      "titulo": "Esperanza y el gobernante de Belén",
+      "capitulos": "4 al 5",
+      "parrafos": [
+        "En los últimos días, el monte de Jehová será el más alto, y las naciones subirán a aprender sus caminos. Convertirán sus espadas en azadones, y cada uno se sentará bajo su vid y su higuera sin miedo.",
+        "Dios anuncia: \"Pero tú, Belén Efrata, pequeña para estar entre las familias de Judá, de ti me saldrá el que será Señor en Israel\". Sus orígenes son desde la eternidad. Cuando nació Jesús, los sacerdotes y escribas le citaron este texto a Herodes."
+      ],
+      "hechos": ["Espadas en azadones", "Belén Efrata", "Un gobernante desde la eternidad"]
+    },
+    {
+      "titulo": "El juicio de Dios y su perdón",
+      "capitulos": "6 al 7",
+      "parrafos": [
+        "Dios presenta su caso contra el pueblo como en un juicio, recordando todo lo que hizo por ellos. El pueblo pregunta qué ofrenda puede agradar a Dios.",
+        "La respuesta: hacer justicia, amar misericordia y humillarse ante Dios.",
+        "Miqueas lamenta la corrupción, pero declara que mirará a Jehová y esperará en Él. Termina alabando: \"¿Qué Dios como tú, que perdona la maldad?\". Dios echará en lo profundo del mar todos sus pecados."
+      ],
+      "hechos": ["El pleito de Dios", "Qué pide Jehová de ti", "¿Qué Dios como tú?", "Los pecados en lo profundo del mar"]
+    }
+  ],
+  "cierre": "Miqueas termina con la seguridad del perdón de Dios. Le sigue Nahúm, que anuncia la caída de Nínive.",
+  "temas": [
+    { "nombre": "Justicia", "descripcion": "Dios condena a quienes abusan de su poder.", "donde": "Caps. 2–3" },
+    { "nombre": "Lo que Dios pide", "descripcion": "Justicia, misericordia y humildad, más que ofrendas.", "donde": "Cap. 6" },
+    { "nombre": "El Mesías", "descripcion": "Nacerá en Belén y su origen es eterno.", "donde": "Cap. 5" },
+    { "nombre": "Paz futura", "descripcion": "Un tiempo sin guerra bajo el reinado de Dios.", "donde": "Cap. 4" },
+    { "nombre": "El perdón", "descripcion": "Dios se deleita en la misericordia y borra el pecado.", "donde": "Cap. 7" }
+  ],
+  "personajes": [
+    { "nombre": "Miqueas", "tipo": "principal", "quien": "Profeta de Moreset", "hizo": "Denunció la corrupción y anunció el nacimiento del Mesías en Belén.", "tambien": ["Jeremías", "Mateo"] }
+  ]
+}

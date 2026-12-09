@@ -1,0 +1,114 @@
+{
+  "id": "mateo",
+  "nombre": "Mateo",
+  "autor": "Mateo (Leví), cobrador de impuestos y apóstol",
+  "capitulos": 28,
+  "abarca": "La vida, enseñanzas, muerte y resurrección de Jesús, presentado como el Rey prometido",
+  "versiculo": { "texto": "Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo.", "cita": "Mateo 28:19" },
+  "introduccion": [
+    "Mateo es el primer libro del Nuevo Testamento y el puente con el Antiguo. Fue escrito pensando en lectores judíos, para mostrar que Jesús es el Mesías prometido, el hijo de David.",
+    "Cita muchas profecías con la frase \"para que se cumpliese\". Presenta a Jesús como el Rey, y su tema central es el reino de los cielos.",
+    "Reúne las enseñanzas de Jesús en cinco grandes discursos, entre ellos el famoso Sermón del Monte."
+  ],
+  "partes": [
+    {
+      "titulo": "El nacimiento del Rey",
+      "capitulos": "1 al 2",
+      "parrafos": [
+        "Comienza con la genealogía de Jesús desde Abraham, pasando por David. María está comprometida con José y queda embarazada por obra del Espíritu Santo. Un ángel le dice a José en sueños que no tema recibirla, y que el niño se llamará Jesús porque salvará a su pueblo de sus pecados.",
+        "Jesús nace en Belén. Unos magos de oriente siguen una estrella y lo adoran con oro, incienso y mirra. El rey Herodes, celoso, manda matar a los niños de Belén.",
+        "José huye con María y el niño a Egipto. Tras la muerte de Herodes vuelven y se establecen en Nazaret."
+      ],
+      "hechos": ["La genealogía de Jesús", "El ángel habla a José", "Nacimiento en Belén", "La visita de los magos", "Huida a Egipto"]
+    },
+    {
+      "titulo": "El comienzo del ministerio",
+      "capitulos": "3 al 4",
+      "parrafos": [
+        "Juan el Bautista predica en el desierto: \"Arrepentíos, porque el reino de los cielos se ha acercado\". Jesús se bautiza, el Espíritu desciende como paloma y una voz del cielo dice: \"Este es mi Hijo amado\".",
+        "En el desierto, Jesús ayuna cuarenta días y es tentado por el diablo. Responde cada tentación con la Escritura: \"Escrito está\".",
+        "Comienza a predicar en Galilea y llama a los pescadores Pedro, Andrés, Jacobo y Juan: \"Venid en pos de mí, y os haré pescadores de hombres\"."
+      ],
+      "hechos": ["Juan el Bautista", "El bautismo de Jesús", "Las tentaciones", "Pescadores de hombres"]
+    },
+    {
+      "titulo": "El Sermón del Monte",
+      "capitulos": "5 al 7",
+      "parrafos": [
+        "Jesús enseña desde un monte. Comienza con las bienaventuranzas: dichosos los pobres en espíritu, los que lloran, los mansos, los misericordiosos, los de limpio corazón y los pacificadores.",
+        "Llama a sus discípulos sal de la tierra y luz del mundo. Explica que no vino a abolir la ley sino a cumplirla, y que Dios mira el corazón: el enojo y la mirada con deseo también son pecado. Enseña a amar a los enemigos.",
+        "Enseña a dar, orar y ayunar sin buscar aplausos, y les da el Padre Nuestro. Les dice que no se afanen por el mañana: \"buscad primeramente el reino de Dios y su justicia\".",
+        "Termina con la regla de oro y la parábola de las dos casas: el que oye y obedece edifica sobre la roca."
+      ],
+      "hechos": ["Las bienaventuranzas", "Sal y luz", "Amad a vuestros enemigos", "El Padre Nuestro", "Buscad primero el reino", "La casa sobre la roca"]
+    },
+    {
+      "titulo": "Milagros y misión",
+      "capitulos": "8 al 12",
+      "parrafos": [
+        "Jesús sana a un leproso, al siervo de un centurión que lo asombra por su fe, y a la suegra de Pedro. Calma una tempestad en el mar y libera a dos endemoniados.",
+        "Perdona y sana a un paralítico. Llama a Mateo, el cobrador de impuestos, y come con pecadores: \"no he venido a llamar a justos, sino a pecadores\". Resucita a la hija de un dirigente y sana a una mujer que tocó su manto.",
+        "Envía a los doce apóstoles a predicar y les advierte que serán perseguidos. Invita: \"Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar\". Los fariseos lo acusan de echar demonios por el poder de Beelzebú."
+      ],
+      "hechos": ["Sanidades y la fe del centurión", "Calma la tempestad", "El llamado de Mateo", "Envío de los doce", "Venid a mí"]
+    },
+    {
+      "titulo": "Parábolas y la identidad de Jesús",
+      "capitulos": "13 al 18",
+      "parrafos": [
+        "Jesús enseña con parábolas del reino: el sembrador, el trigo y la cizaña, la semilla de mostaza, la levadura, el tesoro escondido y la perla de gran precio.",
+        "Herodes Antipas manda decapitar a Juan el Bautista. Jesús alimenta a cinco mil con cinco panes y dos peces, y luego camina sobre el agua. Pedro camina hacia Él, pero se hunde al dudar.",
+        "Jesús pregunta quién dicen que es Él. Pedro responde: \"Tú eres el Cristo, el Hijo del Dios viviente\". Jesús anuncia que edificará su iglesia y que debe morir y resucitar.",
+        "En un monte se transfigura delante de Pedro, Jacobo y Juan, junto a Moisés y Elías. Enseña a ser como niños y a perdonar hasta setenta veces siete."
+      ],
+      "hechos": ["Parábola del sembrador", "Muerte de Juan el Bautista", "Alimenta a cinco mil", "Camina sobre el agua", "Tú eres el Cristo", "La transfiguración"]
+    },
+    {
+      "titulo": "Camino a Jerusalén",
+      "capitulos": "19 al 25",
+      "parrafos": [
+        "Un joven rico se va triste cuando Jesús le pide dejar sus riquezas. Jesús entra en Jerusalén montado en un asno, y la multitud grita \"¡Hosanna al Hijo de David!\". Echa a los mercaderes del templo.",
+        "Discute con los líderes religiosos y resume la ley: amar a Dios con todo el corazón y al prójimo como a uno mismo. Pronuncia siete \"ayes\" contra los escribas y fariseos hipócritas.",
+        "Anuncia la destrucción del templo y las señales de su segunda venida. Enseña con las parábolas de las diez vírgenes, los talentos y el juicio de las ovejas y los cabritos: lo que hicieron a uno de estos pequeños, a Él lo hicieron."
+      ],
+      "hechos": ["El joven rico", "La entrada triunfal", "Limpieza del templo", "El gran mandamiento", "Las diez vírgenes", "Las ovejas y los cabritos"]
+    },
+    {
+      "titulo": "Muerte y resurrección",
+      "capitulos": "26 al 28",
+      "parrafos": [
+        "Una mujer unge a Jesús en Betania. Judas acuerda entregarlo por treinta piezas de plata. En la última cena, Jesús parte el pan y comparte la copa como su cuerpo y su sangre del nuevo pacto.",
+        "En Getsemaní ora: \"no sea como yo quiero, sino como tú\". Judas lo entrega con un beso. Jesús es juzgado por el concilio, y Pedro lo niega tres veces antes de que cante el gallo. Judas, arrepentido, se ahorca.",
+        "Pilato lo interroga y el pueblo pide liberar a Barrabás y crucificar a Jesús. Es azotado, coronado de espinas y crucificado. Al morir, el velo del templo se rasga y la tierra tiembla. José de Arimatea lo sepulta.",
+        "Al tercer día, un ángel anuncia a las mujeres: \"No está aquí, pues ha resucitado\". Jesús se aparece a sus discípulos en Galilea y les da la Gran Comisión: ir y hacer discípulos a todas las naciones, prometiendo estar con ellos todos los días."
+      ],
+      "hechos": ["La última cena", "Getsemaní", "Las negaciones de Pedro", "La crucifixión", "La resurrección", "La Gran Comisión"]
+    }
+  ],
+  "cierre": "Mateo termina con la promesa de Jesús de estar con los suyos hasta el fin. Marcos cuenta la misma historia de forma breve y llena de acción.",
+  "temas": [
+    { "nombre": "Jesús, el Mesías prometido", "descripcion": "Cumple las profecías del Antiguo Testamento.", "donde": "Todo el libro" },
+    { "nombre": "El reino de los cielos", "descripcion": "Jesús anuncia y trae el reino de Dios.", "donde": "Caps. 4, 13" },
+    { "nombre": "Vida del discípulo", "descripcion": "El Sermón del Monte muestra cómo vive quien sigue a Jesús.", "donde": "Caps. 5–7" },
+    { "nombre": "Fe", "descripcion": "Jesús responde a la fe de los que se acercan a Él.", "donde": "Caps. 8–9, 15" },
+    { "nombre": "La cruz y la resurrección", "descripcion": "Jesús muere por los pecados y vence la muerte.", "donde": "Caps. 26–28" },
+    { "nombre": "La misión", "descripcion": "Los discípulos deben llevar el evangelio a todas las naciones.", "donde": "Cap. 28" }
+  ],
+  "personajes": [
+    { "nombre": "Jesús", "tipo": "principal", "quien": "El Cristo, Hijo de Dios, hijo de David", "hizo": "Enseñó el reino, sanó, murió en la cruz, resucitó y envió a sus discípulos al mundo.", "tambien": ["Marcos", "Lucas", "Juan", "Hechos", "Hebreos", "Apocalipsis"] },
+    { "nombre": "Pedro", "tipo": "principal", "quien": "Pescador y apóstol", "hizo": "Confesó que Jesús es el Cristo, caminó sobre el agua y lo negó tres veces.", "tambien": ["Marcos", "Lucas", "Juan", "Hechos", "1 Pedro"] },
+    { "nombre": "Juan el Bautista", "tipo": "principal", "quien": "Profeta, precursor de Jesús", "hizo": "Predicó el arrepentimiento, bautizó a Jesús y fue decapitado por Herodes.", "tambien": ["Marcos", "Lucas", "Juan", "Malaquías"] },
+    { "nombre": "María", "tipo": "principal", "quien": "Madre de Jesús", "hizo": "Concibió a Jesús por obra del Espíritu Santo.", "tambien": ["Lucas", "Juan", "Hechos"] },
+    { "nombre": "José", "tipo": "principal", "quien": "Esposo de María, carpintero", "hizo": "Obedeció a Dios en sueños y protegió al niño llevándolo a Egipto.", "tambien": ["Lucas"] },
+    { "nombre": "Judas Iscariote", "tipo": "principal", "quien": "Uno de los doce", "hizo": "Entregó a Jesús por treinta piezas de plata y luego se ahorcó.", "tambien": ["Marcos", "Lucas", "Juan", "Hechos"] },
+    { "nombre": "Poncio Pilato", "tipo": "principal", "quien": "Gobernador romano de Judea", "hizo": "Se lavó las manos y entregó a Jesús para ser crucificado.", "tambien": ["Marcos", "Lucas", "Juan"] },
+    { "nombre": "Mateo", "tipo": "secundario", "quien": "Cobrador de impuestos", "hizo": "Dejó su trabajo para seguir a Jesús y escribió este evangelio." },
+    { "nombre": "Herodes el Grande", "tipo": "secundario", "quien": "Rey de Judea", "hizo": "Mandó matar a los niños de Belén." },
+    { "nombre": "Los magos", "tipo": "secundario", "quien": "Sabios de oriente", "hizo": "Siguieron la estrella y adoraron al niño Jesús." },
+    { "nombre": "Caifás", "tipo": "secundario", "quien": "Sumo sacerdote", "hizo": "Presidió el juicio contra Jesús." },
+    { "nombre": "Barrabás", "tipo": "secundario", "quien": "Preso famoso", "hizo": "Fue liberado en lugar de Jesús." },
+    { "nombre": "María Magdalena", "tipo": "secundario", "quien": "Discípula de Jesús", "hizo": "Estuvo en la cruz y fue a la tumba el día de la resurrección." },
+    { "nombre": "José de Arimatea", "tipo": "secundario", "quien": "Hombre rico y discípulo", "hizo": "Sepultó a Jesús en su propio sepulcro." },
+    { "nombre": "Jacobo y Juan", "tipo": "secundario", "quien": "Hijos de Zebedeo, apóstoles", "hizo": "Fueron llamados junto a Pedro y vieron la transfiguración." }
+  ]
+}

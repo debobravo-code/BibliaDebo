@@ -1,0 +1,103 @@
+{
+  "id": "isaias",
+  "nombre": "Isaías",
+  "autor": "Isaías",
+  "capitulos": 66,
+  "abarca": "Profecías dadas a Judá durante unos 60 años, con mensajes de juicio y de salvación",
+  "versiculo": { "texto": "Mas él herido fue por nuestras rebeliones, molido por nuestros pecados; el castigo de nuestra paz fue sobre él, y por su llaga fuimos nosotros curados.", "cita": "Isaías 53:5" },
+  "introduccion": [
+    "Isaías profetizó en Jerusalén durante los reinados de Uzías, Jotam, Acaz y Ezequías. Su nombre significa \"Jehová es salvación\", y ese es el mensaje del libro.",
+    "La primera parte (capítulos 1 al 39) anuncia juicio sobre Judá y las naciones por su pecado. La segunda (capítulos 40 al 66) trae consuelo, el regreso del exilio y la promesa del Mesías.",
+    "Es el profeta más citado en el Nuevo Testamento. Anuncia el nacimiento virginal, el Siervo sufriente que muere por los pecados y los cielos nuevos y la tierra nueva."
+  ],
+  "partes": [
+    {
+      "titulo": "Juicio y esperanza para Judá",
+      "capitulos": "1 al 12",
+      "parrafos": [
+        "Dios acusa a su pueblo de ser rebelde y de tener una religión vacía. Pero invita: \"si vuestros pecados fueren como la grana, como la nieve serán emblanquecidos\".",
+        "En el año en que muere el rey Uzías, Isaías ve al Señor en su trono, y los serafines proclaman: \"Santo, santo, santo, Jehová de los ejércitos\". Isaías se siente impuro, un serafín toca sus labios con un carbón encendido, y él responde: \"Heme aquí, envíame a mí\".",
+        "Al rey Acaz le anuncia la señal: \"la virgen concebirá, y dará a luz un hijo, y llamará su nombre Emanuel\". Luego profetiza: \"Porque un niño nos es nacido\", que será llamado Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz.",
+        "Anuncia también que de la raíz de Isaí saldrá un rey sobre quien reposará el Espíritu de Dios, y que traerá un reino de paz."
+      ],
+      "hechos": ["Si vuestros pecados fueren como la grana", "Santo, santo, santo", "Heme aquí, envíame a mí", "Emanuel", "Un niño nos es nacido"]
+    },
+    {
+      "titulo": "Mensajes a las naciones",
+      "capitulos": "13 al 23",
+      "parrafos": [
+        "Isaías anuncia el juicio de Dios sobre Babilonia, Asiria, los filisteos, Moab, Damasco, Etiopía, Egipto, Edom y Tiro.",
+        "El mensaje es que Dios gobierna sobre todas las naciones, y que su pueblo no debe poner su confianza en ellas sino en Él."
+      ],
+      "hechos": ["Caída de Babilonia", "Juicio sobre las naciones"]
+    },
+    {
+      "titulo": "Juicio final y canto de victoria",
+      "capitulos": "24 al 35",
+      "parrafos": [
+        "Isaías describe un juicio sobre toda la tierra, pero también un banquete para todos los pueblos donde Dios destruirá la muerte para siempre y enjugará toda lágrima.",
+        "Pronuncia \"ayes\" contra los líderes que buscan ayuda en Egipto en lugar de confiar en Dios.",
+        "Termina con una imagen de esperanza: el desierto florecerá, los ciegos verán, los sordos oirán y los redimidos volverán a Sion con alegría."
+      ],
+      "hechos": ["Dios destruirá la muerte", "No confiar en Egipto", "El desierto florecerá"]
+    },
+    {
+      "titulo": "La historia de Ezequías",
+      "capitulos": "36 al 39",
+      "parrafos": [
+        "Senaquerib, rey de Asiria, rodea Jerusalén. Ezequías ora, e Isaías anuncia la liberación. El ángel de Jehová destruye al ejército asirio.",
+        "Ezequías enferma y Dios le da quince años más. Luego muestra sus tesoros a Babilonia, e Isaías anuncia el futuro exilio."
+      ],
+      "hechos": ["Asiria rodea Jerusalén", "Liberación de Jerusalén", "Sanidad de Ezequías"]
+    },
+    {
+      "titulo": "Consolad a mi pueblo",
+      "capitulos": "40 al 48",
+      "parrafos": [
+        "Comienza la segunda parte: \"Consolaos, consolaos, pueblo mío\". Una voz clama en el desierto para preparar el camino del Señor, palabras que luego se cumplen en Juan el Bautista.",
+        "Dios es incomparable: \"los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas\". Los ídolos no pueden hacer nada, pero Dios conoce el futuro.",
+        "Dios llama por nombre a Ciro, rey de Persia, más de cien años antes, como el que liberará a su pueblo. Les dice: \"No temas, porque yo te redimí; te puse nombre, mío eres tú\"."
+      ],
+      "hechos": ["Consolaos, pueblo mío", "Voz que clama en el desierto", "Alas como las águilas", "Ciro anunciado", "No temas, mío eres tú"]
+    },
+    {
+      "titulo": "El Siervo sufriente",
+      "capitulos": "49 al 57",
+      "parrafos": [
+        "Isaías presenta al Siervo de Jehová, que será luz para las naciones. Aunque es rechazado, cumplirá la misión de Dios.",
+        "El capítulo 53 lo describe como \"varón de dolores\", despreciado por los hombres. Fue herido por nuestras rebeliones y llevado como cordero al matadero. Dios cargó en él el pecado de todos. El Nuevo Testamento ve aquí la muerte de Jesús.",
+        "Luego Dios invita: \"A todos los sedientos: Venid a las aguas\", y declara que sus pensamientos son más altos que los nuestros."
+      ],
+      "hechos": ["Luz para las naciones", "Varón de dolores", "Por su llaga fuimos curados", "Venid a las aguas"]
+    },
+    {
+      "titulo": "La gloria futura",
+      "capitulos": "58 al 66",
+      "parrafos": [
+        "Dios explica cuál es el ayuno verdadero: soltar cadenas de injusticia, compartir el pan con el hambriento y vestir al desnudo.",
+        "El ungido proclama: \"El Espíritu de Jehová el Señor está sobre mí\" para dar buenas nuevas a los abatidos. Jesús leyó este texto en la sinagoga de Nazaret y dijo que se cumplía en Él.",
+        "Jerusalén es llamada a levantarse y resplandecer. El libro termina con la promesa de cielos nuevos y tierra nueva, donde no habrá más llanto."
+      ],
+      "hechos": ["El ayuno verdadero", "El Espíritu de Jehová sobre mí", "Levántate, resplandece", "Cielos nuevos y tierra nueva"]
+    }
+  ],
+  "cierre": "Isaías termina mirando hacia la nueva creación. Le sigue Jeremías, que profetiza durante los últimos años de Judá antes del exilio.",
+  "temas": [
+    { "nombre": "La santidad de Dios", "descripcion": "Isaías llama a Dios \"el Santo de Israel\" más de 25 veces.", "donde": "Caps. 1, 6" },
+    { "nombre": "El Mesías", "descripcion": "Anuncia su nacimiento, su reino, su sufrimiento y su gloria.", "donde": "Caps. 7, 9, 11, 53, 61" },
+    { "nombre": "Juicio por el pecado", "descripcion": "Dios no ignora la injusticia ni la idolatría.", "donde": "Caps. 1–35" },
+    { "nombre": "Consuelo y esperanza", "descripcion": "Dios promete perdón, regreso y restauración.", "donde": "Caps. 40–66" },
+    { "nombre": "Confiar en Dios", "descripcion": "No en ejércitos ni en alianzas humanas.", "donde": "Caps. 30–31, 36–37" },
+    { "nombre": "Salvación para las naciones", "descripcion": "El Siervo será luz para todos los pueblos.", "donde": "Caps. 42, 49, 60" }
+  ],
+  "personajes": [
+    { "nombre": "Isaías", "tipo": "principal", "quien": "Profeta de Jerusalén", "hizo": "Vio la gloria de Dios en el templo y anunció juicio, consuelo y la venida del Mesías.", "tambien": ["2 Reyes", "Mateo", "Lucas", "Hechos"] },
+    { "nombre": "El Siervo de Jehová", "tipo": "principal", "quien": "El Mesías anunciado", "hizo": "Sufre en lugar del pueblo y lleva sus pecados. El Nuevo Testamento lo aplica a Jesús.", "tambien": ["Mateo", "Hechos", "1 Pedro"] },
+    { "nombre": "Ezequías", "tipo": "principal", "quien": "Rey de Judá", "hizo": "Oró ante la amenaza de Asiria y fue sanado de su enfermedad.", "tambien": ["2 Reyes", "2 Crónicas"] },
+    { "nombre": "Acaz", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "No quiso confiar en Dios y recibió la señal de Emanuel." },
+    { "nombre": "Uzías", "tipo": "secundario", "quien": "Rey de Judá", "hizo": "El año de su muerte Isaías tuvo la visión del trono." },
+    { "nombre": "Senaquerib", "tipo": "secundario", "quien": "Rey de Asiria", "hizo": "Rodeó Jerusalén y su ejército fue destruido." },
+    { "nombre": "Ciro", "tipo": "secundario", "quien": "Rey de Persia", "hizo": "Fue anunciado por nombre como el libertador del pueblo." },
+    { "nombre": "Los serafines", "tipo": "secundario", "quien": "Seres celestiales", "hizo": "Proclamaron la santidad de Dios y purificaron los labios de Isaías." }
+  ]
+}

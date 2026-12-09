@@ -1,0 +1,98 @@
+{
+  "id": "marcos",
+  "nombre": "Marcos",
+  "autor": "Juan Marcos, compañero de Pedro",
+  "capitulos": 16,
+  "abarca": "El ministerio de Jesús desde su bautismo hasta su resurrección",
+  "versiculo": { "texto": "Porque el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos.", "cita": "Marcos 10:45" },
+  "introduccion": [
+    "Marcos es el evangelio más corto y probablemente el primero en escribirse. Según la tradición, Marcos recogió los recuerdos del apóstol Pedro.",
+    "Es un relato rápido, lleno de acción: usa muchas veces la palabra \"luego\". Más que largos discursos, muestra lo que Jesús hizo.",
+    "Presenta a Jesús como el Siervo que vino a servir y a dar su vida. Casi un tercio del libro está dedicado a su última semana."
+  ],
+  "partes": [
+    {
+      "titulo": "El comienzo",
+      "capitulos": "1",
+      "parrafos": [
+        "Marcos comienza directo: \"Principio del evangelio de Jesucristo, Hijo de Dios\". Juan el Bautista prepara el camino, Jesús es bautizado y es tentado en el desierto.",
+        "Jesús llama a Simón, Andrés, Jacobo y Juan. En Capernaúm enseña con autoridad, libera a un endemoniado en la sinagoga, sana a la suegra de Pedro y a muchos enfermos. De madrugada se aparta a orar."
+      ],
+      "hechos": ["Juan el Bautista", "Bautismo y tentación", "Los primeros discípulos", "Sanidades en Capernaúm"]
+    },
+    {
+      "titulo": "El ministerio en Galilea",
+      "capitulos": "2 al 6",
+      "parrafos": [
+        "Cuatro amigos bajan a un paralítico por el techo, y Jesús perdona sus pecados y lo sana. Llama a Leví y come con pecadores. Dice que el día de reposo fue hecho por causa del hombre.",
+        "Elige a los doce apóstoles. Enseña con parábolas, como la del sembrador y la semilla de mostaza. Calma la tempestad con un \"Calla, enmudece\".",
+        "Libera a un hombre poseído por una legión de demonios en Gadara. Una mujer enferma por doce años es sanada al tocar su manto, y Jesús resucita a la hija de Jairo diciendo \"Talita cumi\".",
+        "Es rechazado en Nazaret. Envía a los doce de dos en dos. Herodes decapita a Juan. Jesús alimenta a cinco mil y camina sobre el mar."
+      ],
+      "hechos": ["El paralítico por el techo", "Elección de los doce", "Calla, enmudece", "El endemoniado gadareno", "Talita cumi", "Alimenta a cinco mil"]
+    },
+    {
+      "titulo": "Más allá de Galilea",
+      "capitulos": "7 al 9",
+      "parrafos": [
+        "Jesús enseña que lo que contamina sale del corazón. Una mujer sirofenicia, extranjera, insiste con fe y su hija es liberada. Sana a un sordomudo y alimenta a cuatro mil.",
+        "Sana a un ciego en Betsaida en dos etapas. Pedro confiesa: \"Tú eres el Cristo\". Jesús anuncia por primera vez que debe sufrir, morir y resucitar, y que quien quiera seguirlo debe tomar su cruz.",
+        "Se transfigura ante tres discípulos. Al bajar libera a un muchacho, cuyo padre clama: \"Creo; ayuda mi incredulidad\"."
+      ],
+      "hechos": ["La fe de la sirofenicia", "Alimenta a cuatro mil", "Tú eres el Cristo", "Toma tu cruz", "La transfiguración", "Ayuda mi incredulidad"]
+    },
+    {
+      "titulo": "Camino a Jerusalén",
+      "capitulos": "10",
+      "parrafos": [
+        "Jesús bendice a los niños: de los tales es el reino de Dios. Un joven rico se va triste porque tenía muchas posesiones.",
+        "Jacobo y Juan piden los mejores puestos en su reino. Jesús enseña que el que quiera ser grande debe ser servidor, como Él, que vino a dar su vida en rescate por muchos.",
+        "En Jericó, el ciego Bartimeo grita \"¡Hijo de David, ten misericordia de mí!\", recibe la vista y sigue a Jesús."
+      ],
+      "hechos": ["Jesús bendice a los niños", "El joven rico", "Vino a servir", "El ciego Bartimeo"]
+    },
+    {
+      "titulo": "La última semana",
+      "capitulos": "11 al 13",
+      "parrafos": [
+        "Jesús entra en Jerusalén montado en un pollino entre gritos de \"¡Hosanna!\". Maldice una higuera sin fruto y echa a los mercaderes del templo, que debía ser casa de oración para todas las naciones.",
+        "Los líderes religiosos intentan atraparlo con preguntas sobre su autoridad, los impuestos y la resurrección. Él responde con sabiduría y resume la ley en amar a Dios y al prójimo.",
+        "Alaba a una viuda pobre que echó en la ofrenda todo lo que tenía. En el monte de los Olivos anuncia la destrucción del templo y su regreso, y pide velar."
+      ],
+      "hechos": ["Entrada en Jerusalén", "La higuera seca", "Limpieza del templo", "La ofrenda de la viuda", "Velad"]
+    },
+    {
+      "titulo": "Pasión y resurrección",
+      "capitulos": "14 al 16",
+      "parrafos": [
+        "Una mujer derrama un perfume muy caro sobre Jesús. En la última cena instituye la Santa Cena. En Getsemaní ora \"Abba, Padre… no lo que yo quiero, sino lo que tú\", mientras los discípulos duermen.",
+        "Judas lo entrega y todos huyen. Ante el concilio, Jesús declara que Él es el Cristo. Pedro lo niega tres veces. Pilato lo entrega para ser crucificado.",
+        "Simón de Cirene carga su cruz. Jesús clama \"Dios mío, Dios mío, ¿por qué me has desamparado?\" y muere. El centurión dice: \"Verdaderamente este hombre era Hijo de Dios\".",
+        "El domingo, las mujeres encuentran la tumba vacía y un joven les anuncia que ha resucitado. Jesús se aparece y envía a sus discípulos: \"Id por todo el mundo y predicad el evangelio a toda criatura\"."
+      ],
+      "hechos": ["El perfume derramado", "La Santa Cena", "Getsemaní", "La crucifixión", "El centurión reconoce a Jesús", "La tumba vacía", "Id por todo el mundo"]
+    }
+  ],
+  "cierre": "Marcos termina con los discípulos predicando por todas partes. Lucas ofrece un relato más detallado de la vida de Jesús.",
+  "temas": [
+    { "nombre": "Jesús, el Siervo", "descripcion": "Jesús vino a servir y a dar su vida.", "donde": "Cap. 10" },
+    { "nombre": "El poder de Jesús", "descripcion": "Tiene autoridad sobre la enfermedad, la naturaleza, los demonios y la muerte.", "donde": "Caps. 1–6" },
+    { "nombre": "El discipulado", "descripcion": "Seguir a Jesús significa negarse a sí mismo y tomar la cruz.", "donde": "Caps. 8–10" },
+    { "nombre": "La fe", "descripcion": "Jesús responde aun a la fe pequeña y que duda.", "donde": "Caps. 5, 9" },
+    { "nombre": "La cruz", "descripcion": "El centro del evangelio es la muerte y resurrección de Jesús.", "donde": "Caps. 14–16" }
+  ],
+  "personajes": [
+    { "nombre": "Jesús", "tipo": "principal", "quien": "Hijo de Dios y Siervo", "hizo": "Sanó, enseñó, sirvió y dio su vida en rescate por muchos.", "tambien": ["Mateo", "Lucas", "Juan"] },
+    { "nombre": "Pedro", "tipo": "principal", "quien": "Apóstol", "hizo": "Confesó que Jesús es el Cristo y luego lo negó tres veces.", "tambien": ["Mateo", "Juan", "Hechos", "1 Pedro"] },
+    { "nombre": "Juan el Bautista", "tipo": "principal", "quien": "Precursor", "hizo": "Preparó el camino y bautizó a Jesús.", "tambien": ["Mateo", "Lucas", "Juan"] },
+    { "nombre": "Bartimeo", "tipo": "secundario", "quien": "Ciego de Jericó", "hizo": "Clamó a Jesús, recibió la vista y lo siguió." },
+    { "nombre": "Jairo", "tipo": "secundario", "quien": "Dirigente de la sinagoga", "hizo": "Pidió por su hija, y Jesús la resucitó." },
+    { "nombre": "El endemoniado gadareno", "tipo": "secundario", "quien": "Hombre poseído por Legión", "hizo": "Fue liberado y contó lo que Jesús hizo por él." },
+    { "nombre": "La mujer sirofenicia", "tipo": "secundario", "quien": "Mujer extranjera", "hizo": "Insistió con fe y su hija fue sanada." },
+    { "nombre": "La viuda pobre", "tipo": "secundario", "quien": "Mujer del templo", "hizo": "Dio todo lo que tenía como ofrenda." },
+    { "nombre": "Simón de Cirene", "tipo": "secundario", "quien": "Hombre que pasaba", "hizo": "Fue obligado a cargar la cruz de Jesús." },
+    { "nombre": "El centurión", "tipo": "secundario", "quien": "Oficial romano", "hizo": "Reconoció a Jesús como Hijo de Dios al verlo morir." },
+    { "nombre": "José de Arimatea", "tipo": "secundario", "quien": "Miembro del concilio", "hizo": "Pidió el cuerpo de Jesús y lo sepultó." },
+    { "nombre": "María Magdalena", "tipo": "secundario", "quien": "Discípula", "hizo": "Encontró la tumba vacía y fue la primera en ver a Jesús resucitado." }
+  ]
+}
